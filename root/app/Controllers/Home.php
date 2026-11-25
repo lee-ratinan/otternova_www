@@ -2,6 +2,7 @@
 
 namespace App\Controllers;
 
+use CodeIgniter\Exceptions\PageNotFoundException;
 use CodeIgniter\HTTP\ResponseInterface;
 
 class Home extends BaseController
@@ -271,31 +272,84 @@ class Home extends BaseController
     }
 
     /**
-     * Terms page
+     * Terms of Service page: the version in effect, or the earlier one named by $label (/terms-of-service/v/2025-12-01)
+     * @param string $label
      * @return string
      */
-    public function termsOfService(): string
+    public function termsOfService(string $label = ''): string
     {
-        $locale = $this->request->getLocale();
-        $data   = [
-            'locale' => $locale,
-            'slug'   => 'terms-of-service',
-        ];
-        return view('termsOfService', $data);
+        return $this->legalPage('T', 'terms-of-service', $label);
     }
 
     /**
-     * Privacy policy page
+     * Privacy policy page: the version in effect, or the earlier one named by $label
+     * @param string $label
      * @return string
      */
-    public function privacyPolicy(): string
+    public function privacyPolicy(string $label = ''): string
+    {
+        return $this->legalPage('P', 'privacy-policy', $label);
+    }
+
+    /**
+     * A Terms of Service or Privacy Policy page from LINK_INTERNAL_API v1/legal/document: one version, in the
+     * visitor's language where it has one, with links to every version that was in effect. When the API cannot be
+     * reached, the current page falls back to the copy in Views/docs (which may be out of date); an earlier version
+     * then, or a label the API does not know, is not found.
+     * @param string $type  T or P
+     * @param string $slug  terms-of-service or privacy-policy
+     * @param string $label '' for the version in effect
+     * @return string
+     */
+    private function legalPage(string $type, string $slug, string $label): string
     {
         $locale = $this->request->getLocale();
-        $data   = [
-            'locale' => $locale,
-            'slug'   => 'privacy-policy',
-        ];
-        return view('privacyPolicy', $data);
+        $data   = ['locale' => $locale, 'slug' => $slug, 'document' => null, 'versions' => [], 'fallback' => null];
+        try {
+            $response = service('curlrequest')->get(getenv('LINK_INTERNAL_API') . 'v1/legal/document', [
+                'query'       => array_filter(['type' => $type, 'label' => $label], 'strlen'),
+                'timeout'     => 5,
+                'http_errors' => false,
+                'headers'     => ['Accept' => 'application/json', 'Accept-Language' => $locale],
+            ]);
+            $status = $response->getStatusCode();
+            $body   = json_decode($response->getBody(), true);
+        } catch (\Exception $e) {
+            log_message('error', 'Legal document not loaded: ' . $e->getMessage());
+            $status = 0;
+            $body   = null;
+        }
+        if ($status === 200 && is_array($body['data']['document'] ?? null)) {
+            $data['document'] = $body['data']['document'];
+            $data['versions'] = (array) ($body['data']['versions'] ?? []);
+            return view('legalDocument', $data);
+        }
+        if ($status !== 404) {
+            log_message('error', 'Legal document not loaded: HTTP ' . $status);
+        }
+        if ($label !== '') {
+            throw PageNotFoundException::forPageNotFound();
+        }
+        $data['fallback'] = $this->legalFallback($slug, $locale);
+        return view('legalDocument', $data);
+    }
+
+    /**
+     * The copy of a document kept with the site, for when the API cannot be reached: the visitor's language, else English
+     * @param string $slug
+     * @param string $locale
+     * @return string Markdown
+     */
+    private function legalFallback(string $slug, string $locale): string
+    {
+        $name = 'terms-of-service' === $slug ? 'generic-terms-' : 'generic-privacy-policy-';
+        foreach ([strtolower($locale), 'en-us'] as $candidate) {
+            $file = APPPATH . 'Views/docs/' . $name . $candidate . '.md';
+            if (is_file($file)) {
+                return (string) file_get_contents($file);
+            }
+        }
+        return '';
     }
 
     public function siteMap(): ResponseInterface
