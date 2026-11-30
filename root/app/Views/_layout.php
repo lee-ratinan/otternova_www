@@ -31,7 +31,7 @@
     <link href="<?= assets_url('vendor/glightbox/css/glightbox.min.css') ?>" rel="stylesheet">
     <link href="<?= assets_url('vendor/swiper11.2.10/swiper-bundle.min.css') ?>" rel="stylesheet">
     <link href="<?= assets_url('vendor/aos/aos.css') ?>" rel="stylesheet">
-    <link href="<?= assets_url('vendor/flag-icon/css/flag-icons.min.css') ?>" rel="stylesheet">
+    <link href="<?= assets_url('vendor/flag-icons/css/flag-icons.min.css') ?>" rel="stylesheet">
     <!-- Main CSS File -->
     <link href="<?= assets_url('themes/www/css/main.css') ?>" rel="stylesheet">
     <!-- Link Languages -->
@@ -204,11 +204,6 @@
                 <h4><?= lang('Meta.page-title.contact') ?></h4>
                 <p><i class="bi bi-envelope"></i> <span><a href="mailto:<?= getenv('OTTER_EMAIL') ?>"><?= getenv('OTTER_EMAIL') ?></a></span></p>
                 <hr/>
-                <p>ทะเบียนพาณิชย์เลขที่ XXXXXXXXXXXXX</p>
-                <div>
-                    <h6 style="color:#440066;"><em class="display-6"><b>DBD</b></em> registered</h6>
-                    <p>!!!to be REPLACED by the official script!!!</p>
-                </div>
             </div>
         </div>
     </div>
@@ -217,6 +212,8 @@
             <span>Copyright © 2025-<?= date('Y') ?></span> <strong class="px-1 sitename"><?= lang('Meta.site-title') ?></strong> <span>All Rights Reserved</span> |
             <a href="<?= base_url($locale . '/terms-of-service') ?>"><?= lang('Meta.page-title.terms-of-service') ?></a> | <a href="<?= base_url($locale . '/privacy-policy') ?>"><?= lang('Meta.page-title.privacy-policy') ?></a>
         </p>
+        <p class="small">OtterNova plans to register as a sole proprietor with <abbr title="Department of Business Development Ministry of Commerce">DBD</abbr>, Thailand in early 2027.</p>
+        <p class="small">OtterNova มีการวางแผนไว้ว่าจะจดทะเบียนพาณิชย์กับกรมพัฒนาธุรกิจการค้า ช่วงต้นปี 2570</p>
     </div>
 </footer>
 <!-- Scroll Top -->
