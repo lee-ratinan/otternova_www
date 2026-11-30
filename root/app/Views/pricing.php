@@ -67,14 +67,14 @@
                 <div class="col-12 p-5 text-center" data-aos="fade-left" data-aos-duration="800">
                     <h1 id="typing-target" data-text="More regional pricing coming soon!;各国向けの料金プランを近日公開！;Harga khusus untuk negara Anda akan segera tersedia!;即將推出各地區專屬價格！;Harga mengikut negara akan datang tidak lama lagi!" style="min-height:105px;"></h1>
                 </div>
-                <div class="col col-lg-10 col-xl-8">
+                <div class="col">
                     <div class="table-responsive">
-                        <table class="table table-hover table-striped table-pricing" data-aos="fade-right" data-aos-duration="800">
+                        <table class="table table-striped table-hover table-borderless table-pricing" data-aos="fade-right" data-aos-duration="800">
                             <thead>
                             <tr>
-                                <th class="text-center" style="min-width:300px;"><?= lang('Pricing.features.name') ?></th>
+                                <th class="text-center" style="min-width:300px;"><?= lang('Pricing.price') ?></th>
                                 <?php foreach ($plans as $planSlug => $data): ?>
-                                    <th class="text-center" style="min-width:100px;">
+                                    <th class="text-center" style="min-width:120px;">
                                         <i class="bi bi-<?= $data['icon'] ?>"></i><br/>
                                         <?= lang('Pricing.plans.' . $planSlug . '.name') ?>
                                     </th>
@@ -83,27 +83,30 @@
                             </thead>
                             <tbody>
                             <tr>
-                                <th colspan="<?= count($limits['keys']) + 1 ?>" class="text-center">
-                                    <b><?= lang('Pricing.price') ?></b>
-                                </th>
-                            </tr>
-                            <tr>
                                 <td><?= lang('Pricing.price-per-month') ?></td>
                                 <?php foreach ($plans as $planSlug => $data): ?>
-                                    <td class="text-center"><?= formatCurrency($data['price'][0], $pricing[$countryCode]['iso4217']) ?></td>
+                                    <td class="text-center"><?= 0 < $data['price'][0] ? formatCurrency($data['price'][0], $pricing[$countryCode]['iso4217']) : '-' ?></td>
                                 <?php endforeach; ?>
                             </tr>
                             <tr>
                                 <td><?= lang('Pricing.price-per-year') ?></td>
                                 <?php foreach ($plans as $planSlug => $data): ?>
-                                    <td class="text-center"><?= formatCurrency($data['price'][1], $pricing[$countryCode]['iso4217']) ?></td>
+                                    <td class="text-center"><?= 0 < $data['price'][1] ? formatCurrency($data['price'][1], $pricing[$countryCode]['iso4217']) : '-' ?></td>
                                 <?php endforeach; ?>
                             </tr>
+                            </tbody>
+                            <thead>
                             <tr>
-                                <th colspan="<?= count($limits['keys']) + 1 ?>" class="text-center">
-                                    <b><?= lang('Pricing.features.limits') ?></b>
-                                </th>
+                                <th class="text-center" style="min-width:300px;"><?= lang('Pricing.features.name') ?></th>
+                                <?php foreach ($plans as $planSlug => $data): ?>
+                                    <th class="text-center" style="min-width:120px;">
+                                        <i class="bi bi-<?= $data['icon'] ?>"></i><br/>
+                                        <?= lang('Pricing.plans.' . $planSlug . '.name') ?>
+                                    </th>
+                                <?php endforeach; ?>
                             </tr>
+                            </thead>
+                            <tbody>
                             <?php foreach ($limits['keys'] as $feature_key => $icon): ?>
                             <tr>
                                 <td><?= $icon  . ' &nbsp; ' . lang('Pricing.features.' . $feature_key) ?></td>
