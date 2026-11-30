@@ -22,7 +22,7 @@
                     <?php foreach ($supported as $languageCode) : ?>
                         <a class="btn btn-link mx-5 btn-minimal rounded-0 mb-3" href="<?= base_url($languageCode . '/home') ?>" data-aos="fade-up" data-aos-duration="1000">
                             <?php
-                            $flag = substr($languageCode, -2);
+                            $flag = ['ja' => 'jp', 'ms' => 'my'][$languageCode] ?? substr($languageCode, -2);
                             echo '<i class="fi fi-' . strtolower($flag) . ' me-3"></i>';
                             ?>
                             <?= $helper[$languageCode]; ?>

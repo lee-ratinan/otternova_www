@@ -147,7 +147,7 @@
                         <ul>
                             <?php
                             foreach ($languages as $key => $value) {
-                                $flag = strtolower(substr($key, -2));
+                                $flag = ['ja' => 'jp', 'ms' => 'my'][$key] ?? strtolower(substr($key, -2));
                                 echo '<li><a href="' . base_url($key . '/home') . '">' . $value . ' <span class="fi fi-' . $flag . '"></i></a></li>';
                             }
                             ?>

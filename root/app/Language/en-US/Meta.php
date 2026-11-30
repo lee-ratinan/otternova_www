@@ -18,7 +18,7 @@ return [
         'pricing'          => 'Simple, affordable OtterNova plans for every stage of growth, from a free-forever plan to Quantum. Compare features and choose the plan that fits.',
         'about-us'         => 'Meet the team behind OtterNova, a local team in Southeast Asia making it easy and affordable for small businesses to get online with AI.',
         'contact'          => 'Have questions about OtterNova? Get in touch with our team or request a consultation to see how our platform can support your business.',
-        'change-language'  => 'Choose your preferred language for OtterNova and browse our website, plans, and services in English or Thai.',
+        'change-language'  => 'Choose your preferred language for OtterNova and browse our website, plans, and services in the language of your choice.',
         'terms-of-service' => 'Read the terms that apply when you use OtterNova’s platform, including the website builder, service booking, and product-selling features.',
         'privacy-policy'   => 'Learn how OtterNova collects, uses, and protects your personal information when you use our website and platform services.',
     ],
