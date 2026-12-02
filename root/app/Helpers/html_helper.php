@@ -83,23 +83,38 @@ if (!function_exists('formatDate')) {
      */
     function formatDate($date, $locale): false|string
     {
-        $locale = match ($locale) {
-            'th' => 'th_TH',
-            default => 'en_US',
-        };
+        // ['en-US', 'id', '', '', 'ms', 'th',
+        // Validate $date
         $time = strtotime($date);
         if (false === $time) {
             return $date;
         }
-        if ('th_TH' == $locale) {
-            $month = date('n', $time);
-            $monthNames = [
-                'ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.',
-                'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'
-            ];
-            return date('j', $time) . ' ' . $monthNames[$month - 1] . ' ' . (date('Y', $time) + 543);
+        $monthNames = [
+            'id' => ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'],
+            'ms' => ['Jan', 'Feb', 'Mac', 'Apr', 'Mei', 'Jun', 'Jul', 'Ogo', 'Sep', 'Okt', 'Nov', 'Dis'],
+            'th' => ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'],
+        ];
+        $month = intval(date('n', $time));
+        switch ($locale) {
+            case 'ja':
+            case 'zh-TW':
+            case 'zh-SG':
+                return date("Y年 m月 d日", $time);
+            case 'ko':
+                return date("Y년 m월 d일", $time);
+            case 'id':
+            case 'ms':
+            case 'th':
+                $j = date("j", $time);
+                $m = $monthNames[$locale][$month-1];
+                $y = intval(date('Y', $time));
+                if ('th' == $locale) {
+                    $y += 543;
+                }
+                return "{$j} {$m} {$y}";
+            default:
+                return date('M j, Y', $time);
         }
-        return date('M j, Y', $time);
     }
 }
 
