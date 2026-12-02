@@ -24,6 +24,8 @@
         <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@400..700&family=Prompt:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
     <?php elseif ('ja' == $locale): ?>
         <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Serif+JP:wght@400..700&display=swap" rel="stylesheet">
+    <?php elseif ('ko' == $locale): ?>
+        <link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400..700&family=Noto+Serif+KR:wght@400..700&display=swap" rel="stylesheet">
     <?php elseif ('zh-TW' == $locale): ?>
         <link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400..700&family=Noto+Serif+TC:wght@400..700&display=swap" rel="stylesheet">
     <?php elseif ('zh-SG' == $locale): ?>
@@ -40,6 +42,9 @@
     <link href="<?= assets_url('vendor/flag-icons/css/flag-icons.min.css') ?>" rel="stylesheet">
     <!-- Main CSS File -->
     <link href="<?= assets_url('themes/www/css/main.css') ?>" rel="stylesheet">
+    <style>
+        :root {<?php foreach ($css as $key => $values) : ?><?= $key . ': ' . $values ?>;<?php endforeach; ?>}
+    </style>
     <!-- Link Languages -->
     <?php
     $languages = listSupportedLanguages();
@@ -153,7 +158,7 @@
                         <ul>
                             <?php
                             foreach ($languages as $key => $value) {
-                                $flag = ['ja' => 'jp', 'ms' => 'my'][$key] ?? strtolower(substr($key, -2));
+                                $flag = ['ja' => 'jp', 'ms' => 'my', 'ko' => 'kr'][$key] ?? strtolower(substr($key, -2));
                                 echo '<li><a href="' . base_url($key . '/home') . '">' . $value . ' <span class="fi fi-' . $flag . '"></i></a></li>';
                             }
                             ?>

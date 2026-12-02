@@ -40,12 +40,13 @@ if (!function_exists("listSupportedLanguages")) {
     {
         return [
             "en-US" => "English (US)",
-            "id"    => "Bahasa Indonesia",
-            "ja"    => "日本語 (Japanese)",
-            "ms"    => "Bahasa Malaysia",
             "th"    => "ภาษาไทย (Thai)",
-            "zh-SG" => "华语 (Huayu)",
+            "id"    => "Bahasa Indonesia",
+            "ms"    => "Bahasa Malaysia",
+            "ja"    => "日本語 (Japanese)",
+            "ko"    => "한국어 (Korean)",
             "zh-TW" => "國語 (Mandarin)",
+            "zh-SG" => "华语 (Huayu)",
         ];
     }
 }
@@ -862,5 +863,49 @@ if (!function_exists('listSupportedTelephoneCountryCodes')) {
             "JP" => "+81",
             "KR" => "+82",
         ];
+    }
+}
+
+if (!function_exists('listTypefaces')) {
+    /**
+     * Note: need to fix website.php startingFonts() in Views/scripts when update the typefaces here
+     * @param string $locale
+     * @return array
+     */
+    function listTypefaces(string $locale): array
+    {
+        $fonts = [
+            'en-US' => [
+                '--default-font' => 'Raleway, system-ui, -apple-system, "Noto Sans", sans-serif',
+                '--heading-font' => 'Oswald, sans-serif',
+                '--nav-font'     => 'Oswald, sans-serif'
+            ],
+            'ja'    => [
+                '--default-font' => '"Noto Serif JP", system-ui, -apple-system, "Noto Sans", sans-serif',
+                '--heading-font' => '"M PLUS Rounded 1c", sans-serif',
+                '--nav-font'     => '"M PLUS Rounded 1c", sans-serif'
+            ],
+            'th'    => [
+                '--default-font' => '"Noto Serif Thai", Sarabun, system-ui, -apple-system, "Noto Sans", sans-serif',
+                '--heading-font' => 'Prompt, sans-serif',
+                '--nav-font'     => 'Prompt, sans-serif'
+            ],
+            'zh-SG' => [
+                '--default-font' => '"Noto Serif SC", system-ui, -apple-system, "Noto Sans", sans-serif',
+                '--heading-font' => '"Noto Sans SC", sans-serif',
+                '--nav-font'     => '"Noto Sans SC", sans-serif'
+            ],
+            'zh-TW' => [
+                '--default-font' => '"Noto Serif TC", system-ui, -apple-system, "Noto Sans", sans-serif',
+                '--heading-font' => '"Chiron GoRound TC", sans-serif',
+                '--nav-font'     => '"Chiron GoRound TC", sans-serif'
+            ],
+            'ko'    => [
+                '--default-font' => '"Noto Serif KR", system-ui, -apple-system, "Noto Sans", sans-serif',
+                '--heading-font' => '"Chiron GoRound TC", sans-serif',
+                '--nav-font'     => '"Chiron GoRound TC", sans-serif'
+            ]
+        ];
+        return $fonts[$locale] ?? $fonts['en-US'];
     }
 }

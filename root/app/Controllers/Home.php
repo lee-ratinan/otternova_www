@@ -17,6 +17,7 @@ class Home extends BaseController
         $locale = $this->request->getLocale();
         $data   = [
             'locale' => $locale,
+            'css'    => listTypefaces($locale),
             'slug'   => 'home'
         ];
         return view('home', $data);
@@ -30,7 +31,8 @@ class Home extends BaseController
     {
         $locale = $this->request->getLocale();
         $data   = [
-            'locale' => $locale
+            'locale' => $locale,
+            'css'    => listTypefaces($locale),
         ];
         return view('underConstruction', $data);
     }
@@ -44,6 +46,7 @@ class Home extends BaseController
         $locale = $this->request->getLocale();
         $data   = [
             'locale' => $locale,
+            'css'    => listTypefaces($locale),
             'slug'   => 'solutions'
         ];
         return view('solutions', $data);
@@ -157,6 +160,7 @@ class Home extends BaseController
         ];
         $data    = [
             'locale'      => $locale,
+            'css'         => listTypefaces($locale),
             'countryCode' => $countryCode,
             'slug'        => 'pricing',
             'uri'         => $uri,
@@ -176,6 +180,7 @@ class Home extends BaseController
         $locale = $this->request->getLocale();
         $data   = [
             'locale'    => $locale,
+            'css'       => listTypefaces($locale),
             'slug'      => 'contact',
             'formToken' => $this->contactFormToken(),
         ];
@@ -231,6 +236,7 @@ class Home extends BaseController
         $locale = $this->request->getLocale();
         $data   = [
             'locale'         => $locale,
+            'css'            => listTypefaces($locale),
             'slug'           => 'about-us',
             'defaultSocials' => [],
             'teamMembers'    => [
@@ -264,6 +270,7 @@ class Home extends BaseController
         $locale = $this->request->getLocale();
         $data   = [
             'locale'    => $locale,
+            'css'    => listTypefaces($locale),
             'slug'      => 'locale',
             'supported' => config('App')->supportedLocales ?? ['en'],
             'helper'    => listSupportedLanguages()
@@ -304,7 +311,14 @@ class Home extends BaseController
     private function legalPage(string $type, string $slug, string $label): string
     {
         $locale = $this->request->getLocale();
-        $data   = ['locale' => $locale, 'slug' => $slug, 'document' => null, 'versions' => [], 'fallback' => null];
+        $data   = [
+            'locale' => $locale,
+            'css'    => listTypefaces($locale),
+            'slug'   => $slug,
+            'document' => null,
+            'versions' => [],
+            'fallback' => null
+        ];
         try {
             $response = service('curlrequest')->get(getenv('LINK_INTERNAL_API') . 'v1/legal/document', [
                 'query'       => array_filter(['type' => $type, 'label' => $label], 'strlen'),
