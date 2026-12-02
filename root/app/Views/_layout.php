@@ -48,7 +48,12 @@
     <!-- Link Languages -->
     <?php
     $languages = listSupportedLanguages();
-    $url_part  = $uri ?? $slug;
+    // Current path without the leading locale segment, so switching language keeps the user on the same page
+    $segments = service('uri')->getSegments();
+    if (!empty($segments) && array_key_exists($segments[0], $languages)) {
+        array_shift($segments);
+    }
+    $url_part = !empty($segments) ? implode('/', $segments) : ($uri ?? $slug);
     ?>
     <?php foreach ($languages as $key => $value): ?>
         <link rel="alternate" hreflang="<?= $key ?>" href="<?= base_url($key . '/' . $url_part) ?>">
@@ -159,7 +164,7 @@
                             <?php
                             foreach ($languages as $key => $value) {
                                 $flag = ['ja' => 'jp', 'ms' => 'my', 'ko' => 'kr'][$key] ?? strtolower(substr($key, -2));
-                                echo '<li><a href="' . base_url($key . '/home') . '">' . $value . ' <span class="fi fi-' . $flag . '"></i></a></li>';
+                                echo '<li><a href="' . base_url($key . '/' . $url_part) . '">' . $value . ' <span class="fi fi-' . $flag . '"></i></a></li>';
                             }
                             ?>
                             <li><a href="<?= base_url($locale . '/locale') ?>"><?= lang('Meta.page-title.locale') ?></a></li>
