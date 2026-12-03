@@ -71,7 +71,6 @@ if (!function_exists("listLanguages")) {
             "ko"    => "한국어 (Korean)",
             "zh-TW" => "國語 (Mandarin)",
             "ta"    => "தமிழ் (Tamil)",
-            "su"    => "ᮘᮞ ᮞᮥᮔ᮪ᮓ / Basa Sunda (Sundanese)",
             "jv"    => "ꦧꦱꦗꦮ / Basa Jawa (Javanese)"
         ];
     }
