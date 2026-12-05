@@ -1,11 +1,16 @@
 ---
 title: Getting started
-description: Create your account and get your business online.
+description: Create your account, set up your business and add your stores.
 order: 10
 updated: 2026-12-05
 ---
 
-New to OtterNova? Start here. These guides take you from signing up to your first booking.
+New to OtterNova? Follow these three guides in order:
+
+1. [[getting-started/create-your-account]]: you, the person who signs in. Always free.
+2. [[getting-started/setting-your-business]]: the business you sell for, and its plan.
+3. [[getting-started/setting-your-stores]]: where your business serves customers, and when it opens.
 
 > [!NOTE]
-> Sample content: replace it with your real guides.
+> Your user account and your business are separate. The plan and every payment belong to the business,
+> never to your account.

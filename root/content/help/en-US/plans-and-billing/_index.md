@@ -1,8 +1,11 @@
 ---
 title: Plans and billing
-description: Compare plans, upgrade, and manage payments.
+description: Compare the plans, subscribe, pay, and change or cancel your business's plan.
 order: 20
 updated: 2026-12-05
 ---
 
-Everything about your OtterNova plan.
+Your plan, subscription and invoices belong to your **business**, never to your user account. Only the
+owners of a business can manage them, under **Business** → **Plans** in the Client System.
+
+Start with [[plans-and-billing/choose-a-plan]].
