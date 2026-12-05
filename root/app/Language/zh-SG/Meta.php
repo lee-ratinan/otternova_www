@@ -11,6 +11,7 @@ return [
         'locale'           => '语言',
         'terms-of-service' => '服务条款',
         'privacy-policy'   => '隐私政策',
+        'help'           => '帮助中心',
     ],
     'description'             => [
         'home'             => '用AI建立网上曝光。OtterNova让您在一个实惠的平台上推出网站、接受预约和销售产品。免费开始。',
@@ -21,6 +22,7 @@ return [
         'change-language'  => '为OtterNova选择您偏好的语言，以您选择的语言浏览我们的网站、配套和服务。',
         'terms-of-service' => '阅读使用OtterNova平台时适用的条款，包括网站建设、服务预约和产品销售功能。',
         'privacy-policy'   => '了解OtterNova在您使用我们的网站和平台服务时，如何收集、使用和保护您的个人资料。',
+        'help'           => '在 OtterNova 上设置和经营业务的分步指南：网站、预约、产品、付款和方案。',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, 企业AI, 网上曝光, 网站建设, 网上预约系统, 电子商务平台, 小型企业平台, 网上卖产品, 服务预约',
@@ -31,6 +33,7 @@ return [
         'change-language'  => '更改语言, 语言设置, 华语, 中文, 英语, OtterNova',
         'terms-of-service' => '服务条款, 条款与条件, 用户协议, 平台条款, OtterNova条款',
         'privacy-policy'   => '隐私政策, 数据保护, 个人资料, 数据隐私, OtterNova隐私',
+        'help'           => 'OtterNova 帮助, 帮助中心, 用户指南, 使用方法, 教程, 入门, 常见问题',
     ],
     'useful-links'            => '实用链接',
     'site-footer-description' => '<b>更聪明的生意，更简单的成长。</b><br/>值得您信赖的新一代商业解决方案。',

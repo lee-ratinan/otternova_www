@@ -11,6 +11,7 @@ return [
         'locale'           => '語言',
         'terms-of-service' => '服務條款',
         'privacy-policy'   => '隱私權政策',
+        'help'           => '說明中心',
     ],
     'description'             => [
         'home'             => '用 AI 建立線上能見度。OtterNova 讓您在一個實惠的平台上推出網站、接受預約並販售商品。免費開始使用。',
@@ -21,6 +22,7 @@ return [
         'change-language'  => '為 OtterNova 選擇您偏好的語言，以您選擇的語言瀏覽我們的網站、方案與服務。',
         'terms-of-service' => '閱讀使用 OtterNova 平台時適用的條款，包括網站架設、服務預約與商品販售功能。',
         'privacy-policy'   => '了解 OtterNova 在您使用我們的網站與平台服務時，如何蒐集、使用及保護您的個人資料。',
+        'help'           => '在 OtterNova 上設定並經營業務的逐步指南：網站、預約、商品、付款與方案。',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, 企業 AI, 線上能見度, 網站架設, 線上預約系統, 電商平台, 小型企業平台, 網路販售商品, 服務預約',
@@ -31,6 +33,7 @@ return [
         'change-language'  => '變更語言, 語言設定, 繁體中文, 英文, OtterNova',
         'terms-of-service' => '服務條款, 使用條款, 使用者協議, 平台條款, OtterNova 條款',
         'privacy-policy'   => '隱私權政策, 資料保護, 個人資料, 資料隱私, OtterNova 隱私權',
+        'help'           => 'OtterNova 說明, 說明中心, 使用者指南, 使用方法, 教學, 入門, 常見問題',
     ],
     'useful-links'            => '實用連結',
     'site-footer-description' => '<b>更聰明的事業，更輕鬆的成長。</b><br/>值得您信賴的新世代商業解決方案。',

@@ -19,6 +19,17 @@ use CodeIgniter\Config\BaseService;
  */
 class Services extends BaseService
 {
+    /**
+     * The help center's Markdown pages under content/help; see App\Libraries\HelpRepository
+     */
+    public static function helpRepository(bool $getShared = true): \App\Libraries\HelpRepository
+    {
+        if ($getShared) {
+            return static::getSharedInstance('helpRepository');
+        }
+        return new \App\Libraries\HelpRepository();
+    }
+
     /*
      * public static function example($getShared = true)
      * {

@@ -11,6 +11,7 @@ return [
         'locale'           => 'Bahasa',
         'terms-of-service' => 'Ketentuan Layanan',
         'privacy-policy'   => 'Kebijakan Privasi',
+        'help'           => 'Pusat Bantuan',
     ],
     'description'             => [
         'home'             => 'Bangun kehadiran online dengan AI. OtterNova memungkinkan Anda meluncurkan situs web, menerima pemesanan, dan menjual produk dari satu platform yang terjangkau. Mulai gratis.',
@@ -21,6 +22,7 @@ return [
         'change-language'  => 'Pilih bahasa yang Anda inginkan untuk OtterNova dan jelajahi situs web, paket, dan layanan kami dalam bahasa pilihan Anda.',
         'terms-of-service' => 'Baca ketentuan yang berlaku saat Anda menggunakan platform OtterNova, termasuk fitur pembuat situs web, pemesanan layanan, dan penjualan produk.',
         'privacy-policy'   => 'Pelajari bagaimana OtterNova mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda saat Anda menggunakan situs web dan layanan platform kami.',
+        'help'           => 'Panduan langkah demi langkah untuk menyiapkan dan menjalankan bisnis Anda di OtterNova: situs web, pemesanan, produk, pembayaran, dan paket.',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, AI untuk bisnis, kehadiran online, pembuat situs web, sistem pemesanan online, platform e-commerce, platform usaha kecil, jual produk online, pemesanan layanan',
@@ -31,6 +33,7 @@ return [
         'change-language'  => 'ganti bahasa, pengaturan bahasa, Bahasa Indonesia, Inggris, OtterNova',
         'terms-of-service' => 'ketentuan layanan, syarat dan ketentuan, perjanjian pengguna, ketentuan platform, ketentuan OtterNova',
         'privacy-policy'   => 'kebijakan privasi, perlindungan data, data pribadi, privasi data, privasi OtterNova',
+        'help'           => 'bantuan OtterNova, pusat bantuan, panduan pengguna, cara, tutorial, memulai, FAQ',
     ],
     'useful-links'            => 'Tautan Berguna',
     'site-footer-description' => '<b>Bisnis lebih cerdas. Tumbuh lebih mudah.</b><br/>Solusi bisnis generasi baru yang dapat Anda percaya.',

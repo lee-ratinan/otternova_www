@@ -14,6 +14,9 @@ $routes->get('/terms-of-service', 'Home::termsOfService');
 $routes->get('/terms-of-service/v/(:segment)', 'Home::termsOfService/$1');
 $routes->get('/privacy-policy', 'Home::privacyPolicy');
 $routes->get('/privacy-policy/v/(:segment)', 'Home::privacyPolicy/$1');
+$routes->get('/help', 'Help::index');
+$routes->get('/help/(:segment)', 'Help::show/$1');
+$routes->get('/help/(:segment)/(:segment)', 'Help::show/$1/$2');
 $routes->get('/sitemap.xml', 'Home::siteMap');
 
 // POST
@@ -31,6 +34,9 @@ $routes->group('{locale}', ['filter' => 'localeGuard'], static function($routes)
     $routes->get('terms-of-service/v/(:segment)', 'Home::termsOfService/$1');
     $routes->get('privacy-policy', 'Home::privacyPolicy');
     $routes->get('privacy-policy/v/(:segment)', 'Home::privacyPolicy/$1');
+    $routes->get('help', 'Help::index');
+    $routes->get('help/(:segment)', 'Help::show/$1');
+    $routes->get('help/(:segment)/(:segment)', 'Help::show/$1/$2');
 });
 $routes->get('/', 'Home::underConstruction');
 $routes->set404Override('App\Controllers\Home::show404');

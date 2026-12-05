@@ -3,13 +3,18 @@
 <head>
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <title><?= lang('Meta.page-title.' . $slug) ?> | <?= lang('Meta.site-title') ?></title>
-    <meta name="description" content="<?= lang('Meta.description.' . $slug) ?>">
+    <?php
+    // A page may set its own title and description (help articles do); otherwise they come from Meta.<key>.<slug>
+    $metaTitle       = isset($pageTitle) ? esc($pageTitle) : lang('Meta.page-title.' . $slug);
+    $metaDescription = isset($pageDescription) ? esc($pageDescription, 'attr') : lang('Meta.description.' . $slug);
+    ?>
+    <title><?= $metaTitle ?> | <?= lang('Meta.site-title') ?></title>
+    <meta name="description" content="<?= $metaDescription ?>">
     <meta name="keywords" content="<?= lang('Meta.keywords.' . $slug) ?>">
     <meta name="author" content="OtterNova Team">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="<?= lang('Meta.page-title.' . $slug) ?> | <?= lang('Meta.site-title') ?>">
-    <meta property="og:description" content="<?= lang('Meta.description.' . $slug) ?>">
+    <meta property="og:title" content="<?= $metaTitle ?> | <?= lang('Meta.site-title') ?>">
+    <meta property="og:description" content="<?= $metaDescription ?>">
     <meta property="og:image" content="<?= assets_url('img/otternova-greeting.webp') ?>">
     <meta property="og:url" content="<?= current_url() ?>">
     <meta property="og:type" content="website" />
@@ -158,6 +163,7 @@
                     <li><a href="<?= base_url($locale . '/solutions') ?>" <?= ('solutions' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.solutions') ?></a></li>
                     <li><a href="<?= base_url($locale . '/pricing') ?>" <?= ('pricing' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.pricing') ?></a></li>
                     <li><a href="<?= base_url($locale . '/about-us') ?>" <?= ('about-us' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.about-us') ?></a></li>
+                    <li><a href="<?= base_url($locale . '/help') ?>" <?= ('help' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.help') ?></a></li>
                     <li><a href="<?= base_url($locale . '/contact') ?>" <?= ('contact' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.contact') ?></a></li>
                     <li class="dropdown"><a href="<?= base_url($locale . '/locale') ?>"><span><?= lang('Meta.change-language') ?></span> <i class="bi bi-translate toggle-dropdown"></i></a>
                         <ul>
@@ -206,6 +212,7 @@
                     <li><a href="<?= base_url($locale . '/pricing') ?>"><?= lang('Meta.page-title.pricing') ?></a></li>
                     <li><a href="<?= base_url($locale . '/about-us') ?>"><?= lang('Meta.page-title.about-us') ?></a></li>
                     <li><a href="<?= base_url($locale . '/contact') ?>"><?= lang('Meta.page-title.contact') ?></a></li>
+                    <li><a href="<?= base_url($locale . '/help') ?>"><?= lang('Meta.page-title.help') ?></a></li>
                     <li><a href="<?= base_url($locale . '/locale') ?>"><?= lang('Meta.change-language') ?></a></li>
                 </ul>
             </div>

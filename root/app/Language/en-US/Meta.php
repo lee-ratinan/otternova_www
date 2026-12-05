@@ -11,6 +11,7 @@ return [
         'locale'           => 'Locale',
         'terms-of-service' => 'Terms of Service',
         'privacy-policy'   => 'Privacy Policy',
+        'help'           => 'Help Center',
     ],
     'description'             => [
         'home'             => 'Build your online presence with AI. OtterNova lets you launch a website, take bookings, and sell products from one affordable platform. Start for free.',
@@ -21,6 +22,7 @@ return [
         'change-language'  => 'Choose your preferred language for OtterNova and browse our website, plans, and services in the language of your choice.',
         'terms-of-service' => 'Read the terms that apply when you use OtterNova’s platform, including the website builder, service booking, and product-selling features.',
         'privacy-policy'   => 'Learn how OtterNova collects, uses, and protects your personal information when you use our website and platform services.',
+        'help'           => 'Step-by-step guides to setting up and running your business on OtterNova: your website, bookings, products, payments and plans.',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, AI for business, online presence, website builder, online booking system, e-commerce platform, small business platform, sell products online, service booking',
@@ -31,6 +33,7 @@ return [
         'change-language'  => 'change language, language settings, English, Thai, OtterNova',
         'terms-of-service' => 'terms of service, terms and conditions, user agreement, platform terms, OtterNova terms',
         'privacy-policy'   => 'privacy policy, data protection, personal data, data privacy, OtterNova privacy',
+        'help'           => 'OtterNova help, help center, user guide, how to, tutorials, getting started, FAQ',
     ],
     'useful-links'            => 'Useful Links',
     'site-footer-description' => '<b>Smarter business. Simpler growth.</b><br/>Next-gen business solutions that you can trust.',

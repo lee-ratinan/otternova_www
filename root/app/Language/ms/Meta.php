@@ -11,6 +11,7 @@ return [
         'locale'           => 'Bahasa',
         'terms-of-service' => 'Terma Perkhidmatan',
         'privacy-policy'   => 'Dasar Privasi',
+        'help'           => 'Pusat Bantuan',
     ],
     'description'             => [
         'home'             => 'Bina kehadiran dalam talian dengan AI. OtterNova membolehkan anda melancarkan laman web, menerima tempahan dan menjual produk daripada satu platform yang berpatutan. Mula secara percuma.',
@@ -21,6 +22,7 @@ return [
         'change-language'  => 'Pilih bahasa pilihan anda untuk OtterNova dan layari laman web, pelan dan perkhidmatan kami dalam bahasa pilihan anda.',
         'terms-of-service' => 'Baca terma yang terpakai apabila anda menggunakan platform OtterNova, termasuk ciri pembina laman web, tempahan perkhidmatan dan jualan produk.',
         'privacy-policy'   => 'Ketahui bagaimana OtterNova mengumpul, menggunakan dan melindungi maklumat peribadi anda apabila anda menggunakan laman web dan perkhidmatan platform kami.',
+        'help'           => 'Panduan langkah demi langkah untuk menyediakan dan menjalankan perniagaan anda di OtterNova: laman web, tempahan, produk, pembayaran dan pelan.',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, AI untuk perniagaan, kehadiran dalam talian, pembina laman web, sistem tempahan dalam talian, platform e-dagang, platform perniagaan kecil, jual produk dalam talian, tempahan perkhidmatan',
@@ -31,6 +33,7 @@ return [
         'change-language'  => 'tukar bahasa, tetapan bahasa, Bahasa Melayu, Inggeris, OtterNova',
         'terms-of-service' => 'terma perkhidmatan, terma dan syarat, perjanjian pengguna, terma platform, terma OtterNova',
         'privacy-policy'   => 'dasar privasi, perlindungan data, data peribadi, privasi data, privasi OtterNova',
+        'help'           => 'bantuan OtterNova, pusat bantuan, panduan pengguna, cara, tutorial, bermula, Soalan Lazim',
     ],
     'useful-links'            => 'Pautan Berguna',
     'site-footer-description' => '<b>Perniagaan lebih bijak. Pertumbuhan lebih mudah.</b><br/>Penyelesaian perniagaan generasi baharu yang boleh anda percayai.',

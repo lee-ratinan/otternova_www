@@ -11,6 +11,7 @@ return [
         'locale'           => '언어',
         'terms-of-service' => '서비스 이용약관',
         'privacy-policy'   => '개인정보 처리방침',
+        'help'           => '고객센터',
     ],
     'description'             => [
         'home'             => 'AI로 온라인 존재감을 만드세요. OtterNova 하나로 웹사이트 오픈, 예약 접수, 상품 판매를 합리적인 비용에 시작할 수 있습니다. 무료로 시작하세요.',
@@ -21,6 +22,7 @@ return [
         'change-language'  => 'OtterNova에서 사용할 언어를 선택하고, 원하는 언어로 웹사이트, 요금제, 서비스를 둘러보세요.',
         'terms-of-service' => '웹사이트 빌더, 서비스 예약, 상품 판매 기능을 포함해 OtterNova 플랫폼을 이용할 때 적용되는 약관을 확인하세요.',
         'privacy-policy'   => '웹사이트와 플랫폼 서비스를 이용할 때 OtterNova가 개인정보를 어떻게 수집, 이용, 보호하는지 알아보세요.',
+        'help'           => 'OtterNova에서 비즈니스를 설정하고 운영하기 위한 단계별 가이드: 웹사이트, 예약, 상품, 결제, 요금제.',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, 비즈니스 AI, 온라인 존재감, 홈페이지 제작, 온라인 예약 시스템, 이커머스 플랫폼, 소상공인 플랫폼, 온라인 상품 판매, 서비스 예약',
@@ -31,6 +33,7 @@ return [
         'change-language'  => '언어 변경, 언어 설정, 한국어, 영어, OtterNova',
         'terms-of-service' => '서비스 이용약관, 이용약관, 사용자 약관, 플랫폼 약관, OtterNova 약관',
         'privacy-policy'   => '개인정보 처리방침, 데이터 보호, 개인정보, 데이터 프라이버시, OtterNova 개인정보',
+        'help'           => 'OtterNova 도움말, 고객센터, 사용자 가이드, 사용법, 튜토리얼, 시작하기, 자주 묻는 질문',
     ],
     'useful-links'            => '유용한 링크',
     'site-footer-description' => '<b>더 스마트한 비즈니스, 더 쉬운 성장.</b><br/>믿을 수 있는 차세대 비즈니스 솔루션.',
