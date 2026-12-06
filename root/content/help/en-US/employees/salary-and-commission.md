@@ -2,7 +2,7 @@
 title: Salary and commission
 description: Record each person's salary, set how your business pays commission, and see what everyone earns in a pay period.
 order: 50
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 OtterNova works out what each person earns from two parts:
@@ -69,31 +69,6 @@ To fix a mistake in the latest salary, change it under **Latest Salary** instead
 
 ## The Salary and commission report
 
-Only owners can see it: **Salary and commission** in the main menu.
-
-1. Choose the pay cycle: **Monthly**, **Semi-monthly** or **Weekly**.
-2. It opens at the current period. Use **Previous period** and **Next period**, or pick **A day in the
-   period** and click **Show**.
-
-Each person is in the pay cycle of their salary; someone on commission only is in the cycle of the
-business's commission period. For each person the report shows their **Salary**, **Services performed**,
-**Commission** and **Total**, with a total row at the bottom.
-
-| Mark | Meaning |
-|---|---|
-| **Pro rata** | They joined, left or changed salary during the period, so they get part of it: the salary × the days covered ÷ the days in the period |
-| **Below threshold** | Their sales did not reach the threshold, so no commission is paid for the period |
-| **No salary** | No salary record covers the period |
-
-Click a person for their **Breakdown**: each service they performed, the customer, the amount, their
-share and what they earned.
-
-### How a service's commission is shared
-
-- The amount is the line's price **after** its discount and **without** tax.
-- When a session has several time slots or several people working it, the amount is shared evenly between
-  them.
-- A fixed rate is paid per unit booked, shared the same way.
-- The report uses each person's **current** rates.
-
-Click **Export** for everyone's pay in the period as a table to print on A4.
+Only owners can see the report, under **Finance** → **Salary and commission**. It shows each person's
+salary, services performed, commission and total for a pay period, with a breakdown of how each amount is
+worked out. See [[finance/salary-and-commission-report]].

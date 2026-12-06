@@ -19,7 +19,7 @@ The **Employees** menu of the Client System has:
 | **Public Profiles** | The people working in the business, so colleagues can know each other | Everyone in the business |
 
 Commission settings are under **Business** → **Commission**, and the **Salary and commission** report is
-in the main menu, for owners only.
+under **Finance**, for owners only; see [[finance/salary-and-commission-report]].
 
 ## Setting up a new person
 
