@@ -1,5 +1,16 @@
 <?php $this->extend('_layout'); ?>
 <?= $this->section('content') ?>
+<?php
+$features = [
+    'website-builder'     => 'bi-globe2',
+    'appointment-booking' => 'bi-calendar-check',
+    'group-sessions'      => 'bi-people',
+    'sell-products'       => 'bi-bag-check',
+    'easy-payments'       => 'bi-bank',
+    'smart-dashboard'     => 'bi-gear-wide-connected',
+    'reports-insights'    => 'bi-graph-up-arrow',
+];
+?>
     <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img.webp') ?>);">
         <div class="container position-relative" data-aos="fade-left" data-aos-duration="800">
             <h1><?= lang('Meta.page-title.' . $slug) ?></h1>
@@ -11,43 +22,26 @@
             </nav>
         </div>
     </div>
-    <section id="about" class="about section">
+    <section id="about" class="sol-intro section">
         <div class="container">
-            <div class="row align-items-center">
+            <div class="row align-items-center gy-5">
                 <div class="col-lg-6">
-                    <div class="content" data-aos="fade-right" data-aos-duration="600">
+                    <div class="sol-intro-content" data-aos="fade-right" data-aos-duration="600">
                         <h2><?= lang('Solutions.about.title') ?></h2>
-                        <p class="lead"><?= lang('Solutions.about.lead') ?></p>
-                        <h3 class="mb-3"><?= lang('Solutions.about.features-title') ?></h3>
-                        <h4><i class="bi bi-globe2"></i> <?= lang('Solutions.about.features.website-builder.title') ?></h4>
-                        <p><?= lang('Solutions.about.features.website-builder.description') ?></p>
-                        <h4><i class="bi bi-calendar-check"></i> <?= lang('Solutions.about.features.appointment-booking.title') ?></h4>
-                        <p><?= lang('Solutions.about.features.appointment-booking.description') ?></p>
-                        <h4><i class="bi bi-people"></i> <?= lang('Solutions.about.features.group-sessions.title') ?></h4>
-                        <p><?= lang('Solutions.about.features.group-sessions.description') ?></p>
-                        <h4><i class="bi bi-bag-check"></i> <?= lang('Solutions.about.features.sell-products.title') ?></h4>
-                        <p><?= lang('Solutions.about.features.sell-products.description') ?></p>
-                        <h4><i class="bi bi-bank"></i> <?= lang('Solutions.about.features.easy-payments.title') ?></h4>
-                        <p><?= lang('Solutions.about.features.easy-payments.description') ?></p>
-                        <h4><i class="bi bi-gear-wide-connected"></i> <?= lang('Solutions.about.features.smart-dashboard.title') ?></h4>
-                        <p><?= lang('Solutions.about.features.smart-dashboard.description') ?></p>
-                        <h4><i class="bi bi-graph-up-arrow"></i> <?= lang('Solutions.about.features.reports-insights.title') ?></h4>
-                        <p><?= lang('Solutions.about.features.reports-insights.description') ?></p>
-                        <div class="cta-wrapper">
-                            <a href="<?= getenv('LINK_CLIENT') ?>" class="btn btn-primary"><?= lang('Solutions.about.create-account') ?></a>
-                        </div>
+                        <p class="sol-lead"><?= lang('Solutions.about.lead') ?></p>
+                        <a href="<?= getenv('LINK_CLIENT') ?>" class="sol-btn"><span><?= lang('Solutions.about.create-account') ?></span><i class="bi bi-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="col-lg-6">
-                    <div class="image-wrapper">
-                        <img src="<?= assets_url('img/website/hero-solutions-1.webp') ?>" alt="<?= lang('Solutions.about.image-alt') ?>" class="img-fluid main-image" data-aos="fade-right" data-aos-duration="800">
-                        <div class="floating-card" data-aos="fade-left" data-aos-duration="1200">
-                            <div class="card-content">
-                                <i class="bi bi-award"></i>
-                                <div class="text">
-                                    <h5><?= lang('Solutions.about.support-locals.title') ?></h5>
-                                    <span><?= lang('Solutions.about.support-locals.description') ?></span>
-                                </div>
+                    <div class="sol-intro-media" data-aos="fade-left" data-aos-duration="800">
+                        <div class="sol-intro-frame">
+                            <img src="<?= assets_url('img/website/hero-solutions-1.webp') ?>" alt="<?= lang('Solutions.about.image-alt') ?>" class="img-fluid">
+                        </div>
+                        <div class="sol-badge" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                            <i class="bi bi-award"></i>
+                            <div>
+                                <h5><?= lang('Solutions.about.support-locals.title') ?></h5>
+                                <span><?= lang('Solutions.about.support-locals.description') ?></span>
                             </div>
                         </div>
                     </div>
@@ -55,9 +49,30 @@
             </div>
         </div>
     </section>
-    <section id="team" class="team section">
+    <section id="features" class="services section">
+        <div class="container section-title" data-aos="fade-up" data-aos-duration="800">
+            <h2><?= lang('Solutions.about.features-title') ?></h2>
+        </div>
         <div class="container">
-            <div class="team-slider swiper init-swiper">
+            <div class="sol-feature-grid">
+                <?php $i = 0; foreach ($features as $key => $icon): ?>
+                <div class="<?= 0 === $i ? 'sol-feature-wide' : '' ?>" data-aos="fade-up" data-aos-duration="600" data-aos-delay="<?= ($i % 4) * 80 ?>">
+                    <div class="service-card <?= 0 === $i ? 'featured' : '' ?>">
+                        <div class="service-bg"></div>
+                        <div class="service-icon"><i class="bi <?= $icon ?>"></i></div>
+                        <div class="service-content">
+                            <h3><?= lang('Solutions.about.features.' . $key . '.title') ?></h3>
+                            <p><?= lang('Solutions.about.features.' . $key . '.description') ?></p>
+                        </div>
+                    </div>
+                </div>
+                <?php $i++; endforeach ?>
+            </div>
+        </div>
+    </section>
+    <section id="use-cases" class="sol-use-cases section">
+        <div class="container">
+            <div class="sol-use-case-slider swiper init-swiper" data-aos="fade-up" data-aos-duration="800">
                 <script type="application/json" class="swiper-config">
                     {
                         "loop": true,
@@ -65,8 +80,8 @@
                         "autoplay": {
                             "delay": 5000
                         },
-                        "slidesPerView": 1,
-                        "spaceBetween": 30,
+                        "slidesPerView": 1.3,
+                        "spaceBetween": 20,
                         "pagination": {
                             "el": ".swiper-pagination",
                             "type": "bullets",
@@ -78,13 +93,14 @@
                         },
                         "breakpoints": {
                             "576": {
-                                "slidesPerView": 2
+                                "slidesPerView": 2.3
                             },
                             "992": {
-                                "slidesPerView": 3
+                                "slidesPerView": 3.3
                             },
                             "1200": {
-                                "slidesPerView": 4
+                                "slidesPerView": 4,
+                                "spaceBetween": 24
                             }
                         }
                     }
@@ -92,44 +108,37 @@
                 <div class="swiper-wrapper">
                     <?php foreach (lang('Solutions.use-cases') as $key => $value): ?>
                     <div class="swiper-slide">
-                        <div class="team-card">
-                            <div class="team-image">
-                                <img src="<?= assets_url('img/solution-use-cases/' . $key . '.webp') ?>" class="img-fluid" alt="<?= $value ?>" loading="lazy">
-                                <div class="team-overlay">
-                                    <h4><?= $value ?></h4>
-                                </div>
-                            </div>
+                        <div class="sol-use-case">
+                            <img src="<?= assets_url('img/solution-use-cases/' . $key . '.webp') ?>" alt="<?= $value ?>" loading="lazy" onerror="this.remove()">
+                            <h4><?= $value ?></h4>
                         </div>
                     </div>
                     <?php endforeach ?>
                 </div>
-                <div class="swiper-pagination"></div>
-                <div class="swiper-button-prev"></div>
-                <div class="swiper-button-next"></div>
+                <div class="sol-slider-nav">
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
             </div>
         </div>
     </section>
-    <section id="featured-services" class="featured-services section light-background">
-        <div class="container section-title" data-aos="fade-up" data-aos-duration="800">
-            <h2><?= lang('Solutions.featured-services.title') ?></h2>
-            <p><?= lang('Solutions.featured-services.description') ?></p>
-        </div>
+    <section id="contact-cta" class="sol-cta section">
         <div class="container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="services-content" data-aos="fade-up" data-aos-duration="900">
-                        <h2 data-aos="fade-up" data-aos-duration="500"><?= lang('Solutions.featured-services.heading') ?></h2>
-                        <p data-aos="fade-up" data-aos-duration="800"><?= lang('Solutions.featured-services.intro') ?></p>
-                        <div class="mt-4" data-aos="fade-up" data-aos-duration="1100">
-                            <a href="<?= base_url($locale . '/contact') ?>" class="btn-consultation"><span><?= lang('Solutions.featured-services.request-consultation') ?></span><i class="bi bi-arrow-right"></i></a>
+            <div class="sol-cta-panel" data-aos="fade-up" data-aos-duration="800">
+                <div class="row align-items-center g-0">
+                    <div class="col-lg-7">
+                        <div class="sol-cta-content">
+                            <span class="sol-eyebrow"><?= lang('Solutions.featured-services.title') ?> <?= lang('Solutions.featured-services.description') ?></span>
+                            <h2><?= lang('Solutions.featured-services.heading') ?></h2>
+                            <p><?= lang('Solutions.featured-services.intro') ?></p>
+                            <a href="<?= base_url($locale . '/contact') ?>" class="sol-btn sol-btn-light"><span><?= lang('Solutions.featured-services.request-consultation') ?></span><i class="bi bi-arrow-right"></i></a>
                         </div>
                     </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="services-image">
-                        <img src="<?= assets_url('img/website/hero-solutions-2.webp') ?>" alt="<?= lang('Solutions.featured-services.image-alt') ?>" class="img-fluid" data-aos="fade-right" data-aos-duration="800">
-                        <div class="shape-circle"></div>
-                        <div class="shape-accent"></div>
+                    <div class="col-lg-5">
+                        <div class="sol-cta-media">
+                            <img src="<?= assets_url('img/website/hero-solutions-2.webp') ?>" alt="<?= lang('Solutions.featured-services.image-alt') ?>">
+                        </div>
                     </div>
                 </div>
             </div>
