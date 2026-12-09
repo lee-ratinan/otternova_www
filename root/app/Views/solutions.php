@@ -55,6 +55,60 @@
             </div>
         </div>
     </section>
+    <section id="team" class="team section">
+        <div class="container">
+            <div class="team-slider swiper init-swiper">
+                <script type="application/json" class="swiper-config">
+                    {
+                        "loop": true,
+                        "speed": 800,
+                        "autoplay": {
+                            "delay": 5000
+                        },
+                        "slidesPerView": 1,
+                        "spaceBetween": 30,
+                        "pagination": {
+                            "el": ".swiper-pagination",
+                            "type": "bullets",
+                            "clickable": true
+                        },
+                        "navigation": {
+                            "nextEl": ".swiper-button-next",
+                            "prevEl": ".swiper-button-prev"
+                        },
+                        "breakpoints": {
+                            "576": {
+                                "slidesPerView": 2
+                            },
+                            "992": {
+                                "slidesPerView": 3
+                            },
+                            "1200": {
+                                "slidesPerView": 4
+                            }
+                        }
+                    }
+                </script>
+                <div class="swiper-wrapper">
+                    <?php foreach (lang('Solutions.use-cases') as $key => $value): ?>
+                    <div class="swiper-slide">
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="<?= assets_url('img/solution-use-cases/' . $key . '.webp') ?>" class="img-fluid" alt="<?= $value ?>" loading="lazy">
+                                <div class="team-overlay">
+                                    <h4><?= $value ?></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <?php endforeach ?>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </div>
+    </section>
     <section id="featured-services" class="featured-services section light-background">
         <div class="container section-title" data-aos="fade-up" data-aos-duration="800">
             <h2><?= lang('Solutions.featured-services.title') ?></h2>
