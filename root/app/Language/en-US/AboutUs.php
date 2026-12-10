@@ -2,33 +2,51 @@
 
 return [
     // ------------------------------------------------------------------
-    // Call to action section
+    // Our story
     // ------------------------------------------------------------------
-    'call-to-action' => [
-        'badge'       => 'Built for Small Businesses',
-        'title'       => 'Your Business Deserves a Smarter Start',
-        'description' => [
-            'Small businesses deserve big opportunities.',
-            'We know what it takes to run a small business - because we’re right there with you. From serving customers across the counter to navigating the challenges behind the scenes, we’ve experienced firsthand how much it takes to keep a business going.',
-            'Today, having an online presence is no longer optional, and AI is changing the way businesses work. But getting started shouldn’t be complicated, overwhelming, or expensive.',
-            'At OtterNova, we believe every small business deserves the opportunity to grow in the digital world. That’s why we’re making it easier, more affordable, and more accessible to bring your business online - with the guidance and AI-powered tools you need, every step of the way.'
+    'story'          => [
+        'intro'      => 'We’re a small team scattered across Southeast Asia, and we work together entirely online. What brought us together was a shared frustration with broken systems and unfair pricing.',
+        'shape'      => 'OtterNova took shape bit by bit, one idea at a time.',
+        'milestones' => [
+            ['date' => 'April 2025', 'event' => 'We first talked about it'],
+            ['date' => 'November 2025', 'event' => 'We registered the domain'],
+            ['date' => 'October 2026', 'event' => 'We opened beta testing'],
+            ['date' => 'Early 2027', 'event' => 'Our official launch'],
         ],
+    ],
+
+    // ------------------------------------------------------------------
+    // Why OtterNova
+    // ------------------------------------------------------------------
+    'why'            => [
+        'title'       => 'Why OtterNova?',
+        'lead'        => 'Small businesses deserve big opportunities.',
+        'description' => [
+            'It started with our own bad experiences trying to book everyday services. We wanted to do something about it. When we looked into it, we found that small businesses were frustrated too: they wanted a system, but nothing on the market really fit their needs.',
+            'Meanwhile, being online is no longer optional, and AI is changing how businesses work. Getting started shouldn’t be complicated, overwhelming, or expensive.',
+        ],
+        'image-alt'   => 'A shop owner struggling to keep up with bookings on a board full of sticky notes',
+    ],
+
+    // ------------------------------------------------------------------
+    // Where we come in
+    // ------------------------------------------------------------------
+    'offer'          => [
+        'title'       => 'Where We Come In',
+        'description' => 'We’re making it easier and more affordable to bring your business online. You get AI-powered tools to help with the work, and guidance whenever you’re not sure what to do next.',
         'benefits'    => [
             'quick-setup'   => [
                 'title'       => 'Quick Setup',
-                'description' => 'Follow our step-by-step guide to set up your business in no time. Easy-peasy!',
+                'description' => 'Follow our step-by-step guide and have your business set up in no time. Easy-peasy!',
             ],
             'full-security' => [
                 'title'       => 'Full Security',
-                'description' => 'Grow your business worry-free. Everything we build follows industry-standard security practices.',
+                'description' => 'Focus on your business and leave the security to us. Everything we build follows industry-standard practices.',
             ],
         ],
         'start-now'   => 'Start for Free',
         'learn-more'  => 'Learn More',
         'guarantee'   => 'All basic features are free, forever!',
-        'image-alt'   => 'Managing your business with OtterNova',
-        'rating'      => 'AI-Assisted',
-        'users'       => 'Human-Tested',
     ],
 
     // ------------------------------------------------------------------
@@ -39,8 +57,6 @@ return [
     'team'           => [
         'title'          => 'Meet the Leadership',
         'description'    => 'The people building OtterNova to make going online simple for every business.',
-        'previous-slide' => 'Previous slide',
-        'next-slide'     => 'Next slide',
         'members'        => [
             'eikin' => [
                 'name' => 'Eikin',
@@ -49,7 +65,6 @@ return [
                     'Chief Technology Officer'
                 ],
                 'bio'  => [
-                    'Eikin is the Founder, CEO, and CTO of OtterNova.',
                     'Before founding OtterNova in late 2025, Eikin worked across regional FinTech and leading e-commerce companies, where he built and led high-impact engineering teams that helped modernize the financial sector across South and Southeast Asia. In 2023, he led a Financial AI initiative that won an award at the Singapore FinTech Festival.',
                     'Eikin holds an MSc in Information Systems from Nanyang Technological University and a BSc in Computer Science (First Class Honours) from Thammasat University. He is also a Certified ScrumMaster (CSM), Professional Scrum Master II (PSM II), and Professional Scrum Product Owner II (PSPO II).'
                 ],

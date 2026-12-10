@@ -2,33 +2,51 @@
 
 return [
     // ------------------------------------------------------------------
-    // Call to action section
+    // Our story
     // ------------------------------------------------------------------
-    'call-to-action' => [
-        'badge'       => 'Dibina untuk Perniagaan Kecil',
-        'title'       => 'Perniagaan Anda Layak Mendapat Permulaan yang Lebih Bijak',
-        'description' => [
-            'Perniagaan kecil layak mendapat peluang besar.',
-            'Kami tahu apa yang diperlukan untuk menjalankan perniagaan kecil - kerana kami juga berada di situ bersama anda. Daripada melayan pelanggan di kaunter hingga menghadapi pelbagai cabaran di sebalik tabir, kami sendiri telah merasai betapa besarnya usaha untuk memastikan perniagaan terus berjalan.',
-            'Hari ini, kehadiran dalam talian bukan lagi satu pilihan, dan AI sedang mengubah cara perniagaan beroperasi. Namun, untuk bermula tidak sepatutnya rumit, membebankan atau mahal.',
-            'Di OtterNova, kami percaya setiap perniagaan kecil berhak mendapat peluang untuk berkembang dalam dunia digital. Itulah sebabnya kami menjadikannya lebih mudah, lebih berpatutan dan lebih mudah dicapai untuk membawa perniagaan anda ke dalam talian - dengan bimbingan serta alatan berkuasa AI yang anda perlukan, di setiap langkah.'
+    'story'          => [
+        'intro'      => 'Kami pasukan kecil yang berada di serata Asia Tenggara dan bekerja bersama sepenuhnya dalam talian. Kami disatukan oleh rasa kecewa yang sama terhadap sistem yang bermasalah dan harga yang tidak adil.',
+        'shape'      => 'OtterNova terbentuk sedikit demi sedikit, satu idea demi satu idea.',
+        'milestones' => [
+            ['date' => 'April 2025', 'event' => 'Kali pertama kami berbincang mengenainya'],
+            ['date' => 'November 2025', 'event' => 'Kami mendaftarkan domain'],
+            ['date' => 'Oktober 2026', 'event' => 'Kami membuka ujian beta'],
+            ['date' => 'Awal 2027', 'event' => 'Pelancaran rasmi kami'],
         ],
+    ],
+
+    // ------------------------------------------------------------------
+    // Why OtterNova
+    // ------------------------------------------------------------------
+    'why'            => [
+        'title'       => 'Mengapa OtterNova?',
+        'lead'        => 'Perniagaan kecil layak mendapat peluang besar.',
+        'description' => [
+            'Semuanya bermula daripada pengalaman buruk kami sendiri ketika cuba menempah perkhidmatan harian. Kami mahu melakukan sesuatu. Apabila kami menyelidikinya, rupa-rupanya perniagaan kecil juga kecewa: mereka mahukan sebuah sistem, tetapi tiada yang benar-benar memenuhi keperluan mereka.',
+            'Pada masa yang sama, berada dalam talian bukan lagi satu pilihan, dan AI sedang mengubah cara perniagaan beroperasi. Untuk bermula tidak sepatutnya rumit, membebankan atau mahal.',
+        ],
+        'image-alt'   => 'Pemilik kedai bergelut menguruskan tempahan pada papan yang penuh dengan nota pelekat',
+    ],
+
+    // ------------------------------------------------------------------
+    // Where we come in
+    // ------------------------------------------------------------------
+    'offer'          => [
+        'title'       => 'Di Sinilah Kami Membantu',
+        'description' => 'Kami menjadikan usaha membawa perniagaan anda ke dalam talian lebih mudah dan lebih berpatutan. Anda mendapat alatan berkuasa AI untuk membantu kerja anda, serta bimbingan setiap kali anda tidak pasti langkah seterusnya.',
         'benefits'    => [
             'quick-setup'   => [
                 'title'       => 'Persediaan Pantas',
-                'description' => 'Ikuti panduan langkah demi langkah kami untuk menyediakan perniagaan anda dalam masa singkat. Senang sahaja!',
+                'description' => 'Ikuti panduan langkah demi langkah kami, dan perniagaan anda siap dalam masa singkat. Senang sahaja!',
             ],
             'full-security' => [
                 'title'       => 'Keselamatan Penuh',
-                'description' => 'Kembangkan perniagaan anda tanpa bimbang. Semua yang kami bina mematuhi amalan keselamatan standard industri.',
+                'description' => 'Fokus pada perniagaan anda dan serahkan soal keselamatan kepada kami. Semua yang kami bina mematuhi amalan standard industri.',
             ],
         ],
         'start-now'   => 'Mula Secara Percuma',
         'learn-more'  => 'Ketahui Lebih Lanjut',
         'guarantee'   => 'Semua ciri asas percuma, selama-lamanya!',
-        'image-alt'   => 'Menguruskan perniagaan anda dengan OtterNova',
-        'rating'      => 'Dibantu AI',
-        'users'       => 'Diuji Manusia',
     ],
 
     // ------------------------------------------------------------------
@@ -39,8 +57,6 @@ return [
     'team'           => [
         'title'          => 'Kenali Barisan Kepimpinan',
         'description'    => 'Individu yang membina OtterNova untuk memudahkan setiap perniagaan beralih ke dalam talian.',
-        'previous-slide' => 'Slaid sebelumnya',
-        'next-slide'     => 'Slaid seterusnya',
         'members'        => [
             'eikin' => [
                 'name' => 'Eikin',
@@ -49,9 +65,8 @@ return [
                     'Ketua Pegawai Teknologi'
                 ],
                 'bio'  => [
-                    'Eikin ialah Pengasas, CEO dan CTO OtterNova.',
                     'Sebelum mengasaskan OtterNova pada akhir 2025, Eikin bekerja di syarikat FinTech serantau dan syarikat e-dagang terkemuka, di mana beliau membina dan memimpin pasukan kejuruteraan berimpak tinggi yang membantu memodenkan sektor kewangan di seluruh Asia Selatan dan Asia Tenggara. Pada 2023, beliau mengetuai inisiatif Financial AI yang memenangi anugerah di Singapore FinTech Festival.',
-                    'Eikin memiliki MSc dalam Sistem Maklumat dari Nanyang Technological University dan BSc dalam Sains Komputer (Kepujian Kelas Pertama) dari Thammasat University. Beliau juga merupakan Certified ScrumMaster (CSM), Professional Scrum Master II (PSM II) dan Professional Scrum Product Owner II (PSPO II).'
+                    'Eikin memiliki MSc dalam Sistem Maklumat dari Universiti Teknologi Nanyang dan BSc dalam Sains Komputer (Kepujian Kelas Pertama) dari Universiti Thammasat. Beliau juga merupakan Certified ScrumMaster (CSM), Professional Scrum Master II (PSM II) dan Professional Scrum Product Owner II (PSPO II).'
                 ],
             ],
             'jate'  => [

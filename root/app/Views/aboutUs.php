@@ -11,118 +11,106 @@
             </nav>
         </div>
     </div>
-    <section id="call-to-action" class="call-to-action section light-background">
+    <section id="story" class="about-v2 about-story section">
         <div class="container">
-            <div class="cta-wrapper">
-                <div class="cta-shapes">
-                    <div class="shape shape-1"></div>
-                    <div class="shape shape-2"></div>
-                    <div class="shape shape-3"></div>
+            <p class="about-intro" data-aos="fade-up" data-aos-duration="600"><?= lang('AboutUs.story.intro') ?></p>
+            <p class="about-shape" data-aos="fade-up" data-aos-duration="600"><?= lang('AboutUs.story.shape') ?></p>
+            <ol class="about-timeline">
+                <?php foreach (lang('AboutUs.story.milestones') as $i => $milestone): ?>
+                    <li data-aos="fade-up" data-aos-duration="600" data-aos-delay="<?= $i * 120 ?>">
+                        <span class="about-date"><?= $milestone['date'] ?></span>
+                        <span class="about-event"><?= $milestone['event'] ?></span>
+                    </li>
+                <?php endforeach; ?>
+            </ol>
+        </div>
+    </section>
+    <section id="why" class="about-v2 about-why section light-background">
+        <div class="container">
+            <div class="row align-items-center gy-5 gx-lg-5">
+                <div class="col-lg-6">
+                    <div class="about-why-media" data-aos="fade-up" data-aos-duration="800">
+                        <img src="<?= assets_url('img/website/hero-about-us.webp') ?>" alt="<?= lang('AboutUs.why.image-alt') ?>" width="1200" height="800" class="img-fluid">
+                    </div>
                 </div>
-                <div class="row g-0">
-                    <div class="col-lg-7">
-                        <div class="cta-content p-5">
-                            <span class="badge-custom" data-aos="fade-left" data-aos-duration="500"><?= lang('AboutUs.call-to-action.badge') ?></span>
-                            <h2 class="mt-4 mb-4" data-aos="fade-left" data-aos-duration="800"><?= lang('AboutUs.call-to-action.title') ?></h2>
-                            <?php foreach (lang('AboutUs.call-to-action.description') as $line) : ?>
-                                <p data-aos="fade-left" data-aos-duration="900"><?= $line ?></p>
-                            <?php endforeach; ?>
-                            <div class="row benefits-row mt-4 mb-5" data-aos="fade-left" data-aos-duration="1200">
-                                <div class="col-md-6">
-                                    <div class="benefit-item">
-                                        <div class="icon-box">
-                                            <i class="bi bi-lightning-charge-fill"></i>
-                                        </div>
-                                        <div class="benefit-content">
-                                            <h5><?= lang('AboutUs.call-to-action.benefits.quick-setup.title') ?></h5>
-                                            <p><?= lang('AboutUs.call-to-action.benefits.quick-setup.description') ?></p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="benefit-item">
-                                        <div class="icon-box">
-                                            <i class="bi bi-shield-check"></i>
-                                        </div>
-                                        <div class="benefit-content">
-                                            <h5><?= lang('AboutUs.call-to-action.benefits.full-security.title') ?></h5>
-                                            <p><?= lang('AboutUs.call-to-action.benefits.full-security.description') ?></p>
-                                        </div>
-                                    </div>
-                                </div>
+                <div class="col-lg-6">
+                    <div class="about-why-content" data-aos="fade-up" data-aos-duration="600">
+                        <h2><?= lang('AboutUs.why.title') ?></h2>
+                        <p class="about-lead"><?= lang('AboutUs.why.lead') ?></p>
+                        <?php foreach (lang('AboutUs.why.description') as $line): ?>
+                            <p><?= $line ?></p>
+                        <?php endforeach; ?>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="offer" class="about-v2 about-offer section">
+        <div class="container">
+            <div class="sol-cta-panel" data-aos="fade-up" data-aos-duration="800">
+                <div class="row align-items-center g-0">
+                    <div class="col-lg-6">
+                        <div class="sol-cta-content">
+                            <h2><?= lang('AboutUs.offer.title') ?></h2>
+                            <p><?= lang('AboutUs.offer.description') ?></p>
+                            <div class="about-actions">
+                                <a href="<?= getenv('LINK_CLIENT') ?>" class="sol-btn"><span><?= lang('AboutUs.offer.start-now') ?></span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                                <a href="<?= base_url($locale . '/solutions') ?>" class="about-btn-outline"><?= lang('AboutUs.offer.learn-more') ?></a>
                             </div>
-                            <div class="action-buttons" data-aos="fade-right" data-aos-duration="1000">
-                                <a href="<?= getenv('LINK_CLIENT') ?>" class="btn btn-primary"><?= lang('AboutUs.call-to-action.start-now') ?></a>
-                                <a href="<?= base_url($locale . '/solutions') ?>" class="btn btn-outline"><?= lang('AboutUs.call-to-action.learn-more') ?></a>
-                                <div class="guarantee-badge">
-                                    <i class="bi bi-patch-check-fill"></i>
-                                    <span><?= lang('AboutUs.call-to-action.guarantee') ?></span>
-                                </div>
-                            </div>
+                            <p class="about-guarantee"><i class="bi bi-patch-check-fill" aria-hidden="true"></i><span><?= lang('AboutUs.offer.guarantee') ?></span></p>
                         </div>
                     </div>
-                    <div class="col-lg-5">
-                        <div class="cta-image-container" data-aos="fade-right" data-aos-duration="800">
-                            <img src="<?= assets_url('img/website/hero-about-us.webp') ?>" alt="<?= lang('AboutUs.call-to-action.image-alt') ?>" class="img-fluid main-image">
-                            <div class="floating-element element-1">
-                                <i class="bi bi-star-fill"></i>
-                                <span><?= lang('AboutUs.call-to-action.rating') ?></span>
-                            </div>
-                            <div class="floating-element element-2">
-                                <i class="bi bi-people-fill"></i>
-                                <span><?= lang('AboutUs.call-to-action.users') ?></span>
-                            </div>
-                            <div class="pattern-dots"></div>
+                    <div class="col-lg-6">
+                        <div class="about-benefits">
+                            <?php foreach (['quick-setup' => 'bi-lightning-charge-fill', 'full-security' => 'bi-shield-check'] as $key => $icon): ?>
+                                <div class="about-benefit">
+                                    <i class="bi <?= $icon ?>" aria-hidden="true"></i>
+                                    <div>
+                                        <h3><?= lang('AboutUs.offer.benefits.' . $key . '.title') ?></h3>
+                                        <p><?= lang('AboutUs.offer.benefits.' . $key . '.description') ?></p>
+                                    </div>
+                                </div>
+                            <?php endforeach; ?>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <section id="team" class="team section d-none">
-        <div class="container section-title">
+    <section id="team" class="about-v2 about-team section light-background d-none">
+        <div class="container section-title" data-aos="fade-up" data-aos-duration="600">
             <h2><?= lang('AboutUs.team.title') ?></h2>
             <p><?= lang('AboutUs.team.description') ?></p>
         </div>
         <div class="container">
-            <div class="team-slider swiper init-swiper">
-                <script type="application/json" class="swiper-config">{"loop":true,"loopAdditionalSlides":0,"speed":800,"autoplay":{"delay":5000},"slidesPerView":1,"spaceBetween":30,"pagination":{"el":".swiper-pagination","type":"bullets","clickable":true},"navigation":{"nextEl":".swiper-button-next","prevEl":".swiper-button-prev"},"breakpoints":{"576":{"slidesPerView":2},"992":{"slidesPerView":3},"1200":{"slidesPerView":4}}}</script>
-                <div class="swiper-wrapper">
-                    <?php foreach ($teamMembers as $slug => $member): ?>
-                        <?php $socials = $member['socials'] ?? $defaultSocials; ?>
-                        <div class="swiper-slide">
-                            <div class="team-card">
-                                <div class="team-image">
-                                    <img src="<?= assets_url('img/website/' . $member['image']) ?>" class="img-fluid" alt="" loading="lazy">
-                                    <div class="team-overlay">
-                                        <div class="social-links">
-                                            <?php foreach ($socials as $icon => $url): ?>
-                                                <?php if (! empty($url)): ?>
-                                                    <a href="<?= esc($url, 'attr') ?>"><i class="bi bi-<?= esc($icon, 'attr') ?>"></i></a>
-                                                <?php endif; ?>
-                                            <?php endforeach; ?>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="team-content">
-                                    <h3><?= lang('AboutUs.team.members.' . $slug . '.name') ?></h3>
-                                    <span>
-                                        <?php foreach (lang('AboutUs.team.members.' . $slug . '.role') as $role): ?>
-                                            <?= $role ?><br/>
-                                        <?php endforeach; ?>
-                                    </span>
-                                    <?php foreach (lang('AboutUs.team.members.' . $slug . '.bio') as $bio): ?>
-                                        <p class="mb-3"><?= $bio ?></p>
+            <?php foreach ($teamMembers as $key => $member): ?>
+                <?php $socials = array_filter($member['socials'] ?? $defaultSocials); ?>
+                <div class="about-member-row" data-aos="fade-up" data-aos-duration="600">
+                    <article class="about-member">
+                        <div class="about-member-photo">
+                            <img src="<?= assets_url('img/website/' . $member['image']) ?>" alt="" width="500" height="500" loading="lazy">
+                            <?php if ($socials !== []): ?>
+                                <div class="about-member-socials">
+                                    <?php foreach ($socials as $icon => $url): ?>
+                                        <a href="<?= esc($url, 'attr') ?>" aria-label="<?= esc(parse_url($url, PHP_URL_HOST), 'attr') ?>"><i class="bi bi-<?= esc($icon, 'attr') ?>" aria-hidden="true"></i></a>
                                     <?php endforeach; ?>
                                 </div>
-                            </div><!-- End Team Card -->
+                            <?php endif; ?>
                         </div>
-                    <?php endforeach; ?>
+                        <div class="about-member-content">
+                            <h3><?= lang('AboutUs.team.members.' . $key . '.name') ?></h3>
+                            <ul class="about-member-roles">
+                                <?php foreach (lang('AboutUs.team.members.' . $key . '.role') as $role): ?>
+                                    <li><?= $role ?></li>
+                                <?php endforeach; ?>
+                            </ul>
+                            <?php foreach (lang('AboutUs.team.members.' . $key . '.bio') as $bio): ?>
+                                <p><?= $bio ?></p>
+                            <?php endforeach; ?>
+                        </div>
+                    </article>
                 </div>
-                <div class="swiper-pagination"></div>
-                <div class="swiper-button-prev" aria-label="<?= lang('AboutUs.team.previous-slide') ?>"></div>
-                <div class="swiper-button-next" aria-label="<?= lang('AboutUs.team.next-slide') ?>"></div>
-            </div>
+            <?php endforeach; ?>
         </div>
     </section>
 <?php $this->endSection() ?>
