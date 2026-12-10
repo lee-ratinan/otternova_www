@@ -67,7 +67,7 @@
                     </div><!-- End <?= esc($planSlug) ?> plan -->
                 <?php endforeach; ?>
                 <div class="col-12" data-aos="fade-up" data-aos-duration="800">
-                    <p class="pricing-note"><i class="bi bi-info-circle"></i> * <?= lang('Pricing.tax-info') ?></p>
+                    <p class="pricing-note"><i class="bi bi-info-circle"></i> <?= lang('Pricing.tax-info') ?></p>
                 </div>
             </div>
 
