@@ -20,11 +20,11 @@ return [
             ],
             'sell-products'       => [
                 'title'       => 'Sell Products',
-                'description' => 'Sell physical or digital products alongside your services. Boost your revenue with add-ons, upgrades, merchandise, or downloads offered right during booking.',
+                'description' => 'Sell physical products alongside your services. Customers can pick up add-ons, merchandise, or a souvenir to take home after their visit, or have their order shipped straight to their door. It’s a simple way to bring in extra revenue.',
             ],
             'easy-payments'       => [
                 'title'       => 'Easy Payments',
-                'description' => 'Connect your preferred payment provider and let customers pay securely. Funds go straight into your account, with clear tracking for every transaction.',
+                'description' => 'Let customers pay by PromptPay, bank transfer, or cash. PromptPay and bank transfers go straight into your account, and you can keep track of every transaction in one place. More ways to pay are coming soon.',
             ],
             'smart-dashboard'     => [
                 'title'       => 'Smart Dashboard',

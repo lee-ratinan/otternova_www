@@ -20,11 +20,11 @@ return [
             ],
             'sell-products'       => [
                 'title'       => 'Jual Produk',
-                'description' => 'Jual produk fizikal atau digital bersama perkhidmatan anda. Tingkatkan pendapatan dengan tambahan, naik taraf, barangan atau muat turun yang ditawarkan terus semasa tempahan.',
+                'description' => 'Jual produk fizikal bersama perkhidmatan anda. Pelanggan boleh membeli produk tambahan, barangan jenama atau cenderamata untuk dibawa pulang selepas kunjungan mereka, atau meminta pesanan dihantar terus ke rumah. Cara mudah untuk menambah pendapatan anda.',
             ],
             'easy-payments'       => [
                 'title'       => 'Pembayaran Mudah',
-                'description' => 'Sambungkan penyedia pembayaran pilihan anda dan benarkan pelanggan membayar dengan selamat. Dana terus masuk ke akaun anda, dengan penjejakan yang jelas bagi setiap transaksi.',
+                'description' => 'Terima bayaran daripada pelanggan melalui PromptPay, pindahan bank atau tunai. Bayaran melalui PromptPay dan pindahan bank terus masuk ke akaun anda, dan semua transaksi boleh dipantau di satu tempat. Lebih banyak kaedah pembayaran akan datang tidak lama lagi.',
             ],
             'smart-dashboard'     => [
                 'title'       => 'Papan Pemuka Pintar',

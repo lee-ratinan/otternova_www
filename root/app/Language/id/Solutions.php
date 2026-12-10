@@ -20,11 +20,11 @@ return [
             ],
             'sell-products'       => [
                 'title'       => 'Jual Produk',
-                'description' => 'Jual produk fisik atau digital bersama layanan Anda. Tingkatkan pendapatan dengan add-on, upgrade, merchandise, atau unduhan yang ditawarkan langsung saat pemesanan.',
+                'description' => 'Jual produk fisik bersama layanan Anda. Pelanggan bisa membeli add-on, merchandise, atau oleh-oleh untuk dibawa pulang setelah kunjungan mereka, atau meminta pesanan dikirim langsung ke rumah. Cara mudah untuk menambah pendapatan Anda.',
             ],
             'easy-payments'       => [
                 'title'       => 'Pembayaran Mudah',
-                'description' => 'Hubungkan penyedia pembayaran pilihan Anda dan biarkan pelanggan membayar dengan aman. Dana langsung masuk ke rekening Anda, dengan pelacakan yang jelas untuk setiap transaksi.',
+                'description' => 'Terima pembayaran dari pelanggan lewat PromptPay, transfer bank, atau tunai. Pembayaran melalui PromptPay dan transfer bank langsung masuk ke rekening Anda, dan semua transaksi bisa dipantau di satu tempat. Metode pembayaran lainnya segera hadir.',
             ],
             'smart-dashboard'     => [
                 'title'       => 'Dasbor Cerdas',
