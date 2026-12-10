@@ -47,5 +47,10 @@ return [
     'coming-soon'          => [
         'title'     => 'Coming Soon',
         'paragraph' => 'Our otters are working hard to bring you the great product!'
-    ]
+    ],
+    'not-found'            => [
+        'title'     => 'Page Not Found',
+        'paragraph' => 'Our otters could not find the page you are looking for...',
+        'action'    => 'Please check the address or go back to the <a href="{0}">home page</a>.',
+    ],
 ];

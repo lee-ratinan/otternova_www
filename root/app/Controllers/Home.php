@@ -470,6 +470,17 @@ class Home extends BaseController
         if ('post' == $method) {
             return $this->response->setStatusCode(404)->setJSON(json_encode(['status' => 404, 'message' => 'Page not found.']));
         }
-        return view('_404');
+        // Work the locale out again: the {locale} routes also match an unknown first segment (e.g. /typo),
+        // which resets the request to the default locale. The URL's locale wins, then the browser's language.
+        $supported = config('App')->supportedLocales;
+        $segment   = explode('/', trim($this->request->getPath(), '/'))[0];
+        $locale    = in_array($segment, $supported, true) ? $segment : $this->request->negotiate('language', $supported);
+        $this->request->setLocale($locale);
+        service('language')->setLocale($locale); // may already be loaded with the previous locale
+        $data   = [
+            'locale' => $locale,
+            'css'    => listTypefaces($locale),
+        ];
+        return view('_404', $data);
     }
 }

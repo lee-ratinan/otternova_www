@@ -47,5 +47,10 @@ return [
     'coming-soon'             => [
         'title'     => 'Akan Datang',
         'paragraph' => 'Memerang kami sedang bertungkus-lumus untuk membawakan produk hebat kepada anda!'
-    ]
+    ],
+    'not-found'            => [
+        'title'     => 'Halaman Tidak Ditemui',
+        'paragraph' => 'Memerang kami tidak dapat menemui halaman yang anda cari...',
+        'action'    => 'Sila semak semula alamat atau kembali ke <a href="{0}">laman utama</a>.',
+    ],
 ];

@@ -10,8 +10,8 @@
     <link href="<?= assets_url('img/logo.webp') ?>" rel="icon">
     <link href="<?= assets_url('img/logo.webp') ?>" rel="apple-touch-icon">
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
     <?php if ('th' == $locale): ?>
         <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@400..700&family=Prompt:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
     <?php elseif ('ja' == $locale): ?>
@@ -28,6 +28,9 @@
     <!-- CSS -->
     <link href="<?= assets_url('vendor/bootstrap5.3.8/css/bootstrap.min.css') ?>" rel="stylesheet">
     <link href="<?= assets_url('themes/www/css/main.css') ?>" rel="stylesheet">
+    <style>
+        :root {<?php foreach ($css as $key => $values) : ?><?= $key . ': ' . $values ?>;<?php endforeach; ?>}
+    </style>
     <!-- =======================================================
     * Template Name: Passion
     * Template URL: https://bootstrapmade.com/passion-bootstrap-template/

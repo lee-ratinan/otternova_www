@@ -1,21 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="<?= $locale ?>">
 <head>
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <title>Coming Soon | OtterNova</title>
+    <title><?= lang('Meta.not-found.title') ?> | OtterNova</title>
     <meta name="description" content="">
     <meta name="keywords" content="">
     <!-- Favicons -->
     <link href="<?= assets_url('img/logo.webp') ?>" rel="icon">
     <link href="<?= assets_url('img/logo.webp') ?>" rel="apple-touch-icon">
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <?php if ('th' == $locale): ?>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@400..700&family=Prompt:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <?php elseif ('ja' == $locale): ?>
+        <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Serif+JP:wght@400..700&display=swap" rel="stylesheet">
+    <?php elseif ('ko' == $locale): ?>
+        <link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400..700&family=Noto+Serif+KR:wght@400..700&display=swap" rel="stylesheet">
+    <?php elseif ('zh-TW' == $locale): ?>
+        <link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400..700&family=Noto+Serif+TC:wght@400..700&display=swap" rel="stylesheet">
+    <?php elseif ('zh-SG' == $locale): ?>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400..700&family=Noto+Serif+SC:wght@400..700&display=swap" rel="stylesheet">
+    <?php else: ?>
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <?php endif; ?>
     <!-- CSS -->
     <link href="<?= assets_url('vendor/bootstrap5.3.8/css/bootstrap.min.css') ?>" rel="stylesheet">
     <link href="<?= assets_url('themes/www/css/main.css') ?>" rel="stylesheet">
+    <style>
+        :root {<?php foreach ($css as $key => $values) : ?><?= $key . ': ' . $values ?>;<?php endforeach; ?>}
+    </style>
     <!-- =======================================================
     * Template Name: Passion
     * Template URL: https://bootstrapmade.com/passion-bootstrap-template/
@@ -45,12 +60,12 @@
 <body class="index-page">
 <div class="container">
     <section class="section text-center align-items-center justify-content-center mt-5 p-5">
-        <img src="<?= assets_url('img/website/not-found.webp')?>" alt="Coming Soon" class="img-fluid under-construction-img" />
+        <img src="<?= assets_url('img/website/not-found.webp')?>" alt="<?= lang('Meta.not-found.title') ?>" class="img-fluid under-construction-img" />
         <h1 class="pt-5 text-danger display-1">[404]</h1>
         <h2 class="text-danger">
-            Our Otters could not find the page you are looking for...
+            <?= lang('Meta.not-found.paragraph') ?>
             <br />
-            Please check again or go back to <a href="<?= base_url() ?>">Home Page</a>.
+            <?= lang('Meta.not-found.action', [base_url($locale)]) ?>
         </h2>
     </section>
 </div>

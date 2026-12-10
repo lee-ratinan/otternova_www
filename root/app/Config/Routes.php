@@ -37,6 +37,7 @@ $routes->group('{locale}', ['filter' => 'localeGuard'], static function($routes)
     $routes->get('help', 'Help::index');
     $routes->get('help/(:segment)', 'Help::show/$1');
     $routes->get('help/(:segment)/(:segment)', 'Help::show/$1/$2');
+    $routes->get('/', 'Home::underConstruction');
 });
 $routes->get('/', 'Home::underConstruction');
 $routes->set404Override('App\Controllers\Home::show404');

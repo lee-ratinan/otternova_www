@@ -47,5 +47,10 @@ return [
     'coming-soon'             => [
         'title'     => '即將推出',
         'paragraph' => '我們的水獺們正在努力為您打造超棒的產品！'
-    ]
+    ],
+    'not-found'            => [
+        'title'     => '找不到頁面',
+        'paragraph' => '我們的水獺們找不到您要的頁面……',
+        'action'    => '請檢查網址，或返回<a href="{0}">首頁</a>。',
+    ],
 ];

@@ -47,5 +47,10 @@ return [
     'coming-soon'             => [
         'title'     => '即将推出',
         'paragraph' => '我们的水獭们正在努力为您打造出色的产品！'
-    ]
+    ],
+    'not-found'            => [
+        'title'     => '找不到页面',
+        'paragraph' => '我们的水獭们找不到您要的页面……',
+        'action'    => '请检查网址，或返回<a href="{0}">首页</a>。',
+    ],
 ];
