@@ -154,7 +154,8 @@
     <div class="branding d-flex align-items-cente">
         <div class="container position-relative d-flex align-items-center justify-content-between">
             <a href="<?= base_url($locale . '/home') ?>" class="logo d-flex align-items-center">
-                <img src="<?= assets_url('img/logo-dark.webp') ?>" alt="<?= lang('Meta.site-title') ?>">
+                <?php $festiveLogo = trim((string) env('FESTIVE_LOGO')); // empty: the usual logo ?>
+                <img src="<?= assets_url($festiveLogo !== '' ? 'img/festive-logos/' . $festiveLogo . '.webp' : 'img/logo-dark.webp') ?>" alt="<?= lang('Meta.site-title') ?>">
                 <h1 class="sitename"><?= lang('Meta.site-title') ?></h1>
             </a>
             <nav id="navmenu" class="navmenu">
