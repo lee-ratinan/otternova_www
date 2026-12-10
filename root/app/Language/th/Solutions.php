@@ -55,6 +55,9 @@ return [
         'yoga-instructors'  => 'ครูสอนโยคะ',
         'culinary-teachers' => 'ครูสอนทำอาหาร',
         'personal-trainers' => 'เทรนเนอร์ส่วนตัว',
+        'tour-operators'    => 'ผู้ประกอบการนำเที่ยว',
+        'pet-groomers'      => 'ช่างตัดขนสัตว์เลี้ยง',
+        'chiropractors'     => 'นักไคโรแพรคติก',
     ],
     'featured-services' => [
         'title'                => 'ยังมีคำถามอยู่ใช่ไหม?',

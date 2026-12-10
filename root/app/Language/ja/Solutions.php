@@ -55,6 +55,9 @@ return [
         'yoga-instructors'  => 'ヨガインストラクター',
         'culinary-teachers' => '料理講師',
         'personal-trainers' => 'パーソナルトレーナー',
+        'tour-operators'    => 'ツアーオペレーター',
+        'pet-groomers'      => 'トリマー',
+        'chiropractors'     => 'カイロプラクター',
     ],
     'featured-services' => [
         'title'                => 'まだご質問がありますか？',

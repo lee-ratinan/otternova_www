@@ -55,6 +55,9 @@ return [
         'yoga-instructors'  => '요가 강사',
         'culinary-teachers' => '요리 강사',
         'personal-trainers' => '퍼스널 트레이너',
+        'tour-operators'    => '여행사',
+        'pet-groomers'      => '반려동물 미용사',
+        'chiropractors'     => '카이로프랙터',
     ],
     'featured-services' => [
         'title'                => '아직 궁금한 점이 있으신가요?',

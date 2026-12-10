@@ -55,6 +55,9 @@ return [
         'yoga-instructors'  => 'Yoga Instructors',
         'culinary-teachers' => 'Culinary Teachers',
         'personal-trainers' => 'Personal Trainers',
+        'tour-operators'    => 'Tour Operators',
+        'pet-groomers'      => 'Pet Groomers',
+        'chiropractors'     => 'Chiropractors',
     ],
     'featured-services' => [
         'title'                => 'Still Have Questions?',

@@ -55,6 +55,9 @@ return [
         'yoga-instructors'  => 'Pengajar Yoga',
         'culinary-teachers' => 'Guru Masakan',
         'personal-trainers' => 'Jurulatih Peribadi',
+        'tour-operators'    => 'Pengendali Pelancongan',
+        'pet-groomers'      => 'Pendandan Haiwan Peliharaan',
+        'chiropractors'     => 'Kiropraktor',
     ],
     'featured-services' => [
         'title'                => 'Masih Ada Soalan?',

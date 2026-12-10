@@ -55,6 +55,9 @@ return [
         'yoga-instructors'  => '瑜伽教练',
         'culinary-teachers' => '烹饪老师',
         'personal-trainers' => '私人教练',
+        'tour-operators'    => '旅游业者',
+        'pet-groomers'      => '宠物美容师',
+        'chiropractors'     => '脊椎矫正师',
     ],
     'featured-services' => [
         'title'                => '还有疑问吗？',

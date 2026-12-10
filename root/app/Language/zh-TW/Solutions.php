@@ -55,6 +55,9 @@ return [
         'yoga-instructors'  => '瑜伽老師',
         'culinary-teachers' => '烹飪老師',
         'personal-trainers' => '私人教練',
+        'tour-operators'    => '旅遊業者',
+        'pet-groomers'      => '寵物美容師',
+        'chiropractors'     => '整脊師',
     ],
     'featured-services' => [
         'title'                => '還有疑問嗎？',
