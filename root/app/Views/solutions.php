@@ -106,10 +106,11 @@ $features = [
                     }
                 </script>
                 <div class="swiper-wrapper">
+                    <?php // Slides without an image are removed. Don't lazy-load these: the removal must finish before Swiper starts on window load. ?>
                     <?php foreach (lang('Solutions.use-cases') as $key => $value): ?>
                     <div class="swiper-slide">
                         <div class="sol-use-case">
-                            <img src="<?= assets_url('img/solution-use-cases/' . $key . '.webp') ?>" alt="<?= $value ?>" loading="lazy" onerror="this.remove()">
+                            <img src="<?= assets_url('img/solution-use-cases/' . $key . '.webp') ?>" alt="<?= $value ?>" fetchpriority="low" onerror="this.closest('.swiper-slide').remove()">
                             <h4><?= $value ?></h4>
                         </div>
                     </div>
