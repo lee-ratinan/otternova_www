@@ -53,4 +53,8 @@ return [
         'paragraph' => 'Our otters could not find the page you are looking for...',
         'action'    => 'Please check the address or go back to the <a href="{0}">home page</a>.',
     ],
+    'errors-message'       => [
+        'whoops'     => 'Eh, something is not looking good.',
+        'weHitASnag' => 'Sorry about that! Our otters are already fixing it, and we will be back soon.',
+    ],
 ];

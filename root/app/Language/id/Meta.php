@@ -53,4 +53,8 @@ return [
         'paragraph' => 'Para otter kami tidak dapat menemukan halaman yang Anda cari...',
         'action'    => 'Silakan periksa kembali alamatnya atau kembali ke <a href="{0}">beranda</a>.',
     ],
+    'errors-message'       => [
+        'whoops'     => 'Eh, sepertinya ada yang tidak beres.',
+        'weHitASnag' => 'Maaf ya! Para otter kami sedang memperbaikinya, dan kami akan segera kembali.',
+    ],
 ];

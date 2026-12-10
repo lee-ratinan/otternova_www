@@ -53,4 +53,8 @@ return [
         'paragraph' => 'Memerang kami tidak dapat menemui halaman yang anda cari...',
         'action'    => 'Sila semak semula alamat atau kembali ke <a href="{0}">laman utama</a>.',
     ],
+    'errors-message'       => [
+        'whoops'     => 'Eh, macam ada yang tak kena.',
+        'weHitASnag' => 'Maaf ya! Memerang kami sedang membaikinya, dan kami akan kembali tidak lama lagi.',
+    ],
 ];
