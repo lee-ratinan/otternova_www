@@ -43,9 +43,9 @@ return [
         'image-alt'      => 'Menyederhanakan bisnis Anda dengan OtterNova',
     ],
     'use-cases'         => [
-        'masseurs'          => 'Terapis Pijat',
+        'massage-therapists' => 'Terapis Pijat',
         'tutors'            => 'Tutor',
-        'tattoo-artists'    => 'Seniman Tato',
+        'tattoo-artists'    => 'Artis Tato',
         'nail-stylists'     => 'Penata Kuku',
         'hair-stylists'     => 'Penata Rambut',
         'ac-technicians'    => 'Teknisi AC',

@@ -106,11 +106,10 @@ $features = [
                     }
                 </script>
                 <div class="swiper-wrapper">
-                    <?php // Slides without an image are removed. Don't lazy-load these: the removal must finish before Swiper starts on window load. ?>
                     <?php foreach (lang('Solutions.use-cases') as $key => $value): ?>
                     <div class="swiper-slide">
                         <div class="sol-use-case">
-                            <img src="<?= assets_url('img/solution-use-cases/' . $key . '.webp') ?>" alt="<?= $value ?>" fetchpriority="low" onerror="this.closest('.swiper-slide').remove()">
+                            <img src="<?= assets_url('img/solution-use-cases/' . $key . '.webp') ?>" alt="<?= $value ?>" loading="lazy">
                             <h4><?= $value ?></h4>
                         </div>
                     </div>
@@ -145,4 +144,26 @@ $features = [
             </div>
         </div>
     </section>
+    <script>
+        // Occupation images stay lazy until the carousel is about to scroll into view.
+        // Then load them all, drop the occupations without an image, and rebuild the carousel.
+        window.addEventListener('load', () => setTimeout(() => {
+            const slider = document.querySelector('.sol-use-case-slider');
+            const observer = new IntersectionObserver(async (entries) => {
+                if (!entries.some((entry) => entry.isIntersecting)) return;
+                observer.disconnect();
+                const images = [...slider.querySelectorAll('.sol-use-case img')];
+                await Promise.all(images.map((img) => {
+                    img.loading = 'eager';
+                    return img.decode().catch(() => {});
+                }));
+                const missing = images.filter((img) => img.naturalWidth === 0);
+                if (missing.length === 0) return;
+                slider.swiper.destroy();
+                missing.forEach((img) => img.closest('.swiper-slide').remove());
+                new Swiper(slider, JSON.parse(slider.querySelector('.swiper-config').textContent));
+            }, {rootMargin: '800px 0px'});
+            observer.observe(slider);
+        }));
+    </script>
 <?php $this->endSection() ?>

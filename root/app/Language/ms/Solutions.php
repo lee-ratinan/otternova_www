@@ -43,7 +43,7 @@ return [
         'image-alt'      => 'Memperkemas perniagaan anda dengan OtterNova',
     ],
     'use-cases'         => [
-        'masseurs'          => 'Tukang Urut',
+        'massage-therapists' => 'Tukang Urut',
         'tutors'            => 'Tutor',
         'tattoo-artists'    => 'Artis Tatu',
         'nail-stylists'     => 'Penggaya Kuku',

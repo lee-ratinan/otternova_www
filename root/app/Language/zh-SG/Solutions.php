@@ -43,7 +43,7 @@ return [
         'image-alt'      => '使用OtterNova简化您的生意',
     ],
     'use-cases'         => [
-        'masseurs'          => '按摩师',
+        'massage-therapists' => '按摩师',
         'tutors'            => '家教',
         'tattoo-artists'    => '纹身师',
         'nail-stylists'     => '美甲师',

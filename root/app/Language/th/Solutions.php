@@ -43,7 +43,7 @@ return [
         'image-alt'      => 'ทำให้ธุรกิจของคุณราบรื่นด้วย OtterNova',
     ],
     'use-cases'         => [
-        'masseurs'          => 'นักนวด',
+        'massage-therapists' => 'หมอนวด',
         'tutors'            => 'ติวเตอร์',
         'tattoo-artists'    => 'ช่างสัก',
         'nail-stylists'     => 'ช่างทำเล็บ',

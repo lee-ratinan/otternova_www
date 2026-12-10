@@ -43,7 +43,7 @@ return [
         'image-alt'      => 'Streamlining your business with OtterNova',
     ],
     'use-cases'         => [
-        'masseurs'          => 'Masseurs',
+        'massage-therapists' => 'Massage Therapists',
         'tutors'            => 'Tutors',
         'tattoo-artists'    => 'Tattoo Artists',
         'nail-stylists'     => 'Nail Stylists',
