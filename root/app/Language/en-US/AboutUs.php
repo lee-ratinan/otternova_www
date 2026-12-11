@@ -25,7 +25,7 @@ return [
             'It started with our own bad experiences trying to book everyday services. We wanted to do something about it. When we looked into it, we found that small businesses were frustrated too: they wanted a system, but nothing on the market really fit their needs.',
             'Meanwhile, being online is no longer optional, and AI is changing how businesses work. Getting started shouldn’t be complicated, overwhelming, or expensive.',
         ],
-        'image-alt'   => 'A shop owner struggling to keep up with bookings on a board full of sticky notes',
+        'image-alt'   => 'Six people standing together in a bright office, holding a laptop and papers',
     ],
 
     // ------------------------------------------------------------------

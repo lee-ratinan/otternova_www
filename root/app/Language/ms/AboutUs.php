@@ -25,7 +25,7 @@ return [
             'Semuanya bermula daripada pengalaman buruk kami sendiri ketika cuba menempah perkhidmatan harian. Kami mahu melakukan sesuatu. Apabila kami menyelidikinya, rupa-rupanya perniagaan kecil juga kecewa: mereka mahukan sebuah sistem, tetapi tiada yang benar-benar memenuhi keperluan mereka.',
             'Pada masa yang sama, berada dalam talian bukan lagi satu pilihan, dan AI sedang mengubah cara perniagaan beroperasi. Untuk bermula tidak sepatutnya rumit, membebankan atau mahal.',
         ],
-        'image-alt'   => 'Pemilik kedai bergelut menguruskan tempahan pada papan yang penuh dengan nota pelekat',
+        'image-alt'   => 'Enam orang berdiri bersama di pejabat yang cerah sambil memegang komputer riba dan kertas',
     ],
 
     // ------------------------------------------------------------------

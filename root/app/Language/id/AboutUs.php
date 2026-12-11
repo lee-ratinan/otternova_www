@@ -25,7 +25,7 @@ return [
             'Semuanya berawal dari pengalaman buruk kami sendiri saat mencoba memesan layanan sehari-hari. Kami ingin berbuat sesuatu. Setelah kami telusuri, ternyata usaha kecil pun sama frustrasinya: mereka menginginkan sebuah sistem, tetapi tidak ada yang benar-benar cocok dengan kebutuhan mereka.',
             'Sementara itu, hadir secara online bukan lagi pilihan, dan AI sedang mengubah cara bisnis bekerja. Memulainya tidak seharusnya rumit, membingungkan, atau mahal.',
         ],
-        'image-alt'   => 'Pemilik toko kewalahan mengatur pesanan di papan yang penuh catatan tempel',
+        'image-alt'   => 'Enam orang berdiri bersama di kantor yang terang sambil memegang laptop dan kertas',
     ],
 
     // ------------------------------------------------------------------
