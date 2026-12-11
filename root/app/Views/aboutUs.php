@@ -54,7 +54,7 @@
                             <h2><?= lang('AboutUs.offer.title') ?></h2>
                             <p><?= lang('AboutUs.offer.description') ?></p>
                             <div class="about-actions">
-                                <a href="<?= getenv('LINK_CLIENT') ?>" class="sol-btn"><span><?= lang('AboutUs.offer.start-now') ?></span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                                <button type="button" class="sol-btn" disabled><span><?= lang('AboutUs.offer.start-now') ?></span><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
                                 <a href="<?= base_url($locale . '/solutions') ?>" class="about-btn-outline"><?= lang('AboutUs.offer.learn-more') ?></a>
                             </div>
                             <p class="about-guarantee"><i class="bi bi-patch-check-fill" aria-hidden="true"></i><span><?= lang('AboutUs.offer.guarantee') ?></span></p>

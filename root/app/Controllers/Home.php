@@ -187,21 +187,38 @@ class Home extends BaseController
             'locale'    => $locale,
             'css'       => listTypefaces($locale),
             'slug'      => 'contact',
-            'formToken' => $this->contactFormToken(),
+            'formToken' => $this->formToken(getenv('CONTACT_FORM_TOKEN_URL')),
         ];
         return view('contact', $data);
     }
 
     /**
-     * A single-use token from the API for one submission of the contact form; '' when the API cannot be reached,
-     * in which case the submission is refused by the API and the visitor is asked to reload the page.
-     * The API refuses a token sent back within a few seconds, so it is fetched when the form is shown.
+     * Notify me page: leave an email address to hear when sign-ups open
      * @return string
      */
-    private function contactFormToken(): string
+    public function notifyMe(): string
+    {
+        $locale = $this->request->getLocale();
+        $data   = [
+            'locale'    => $locale,
+            'css'       => listTypefaces($locale),
+            'slug'      => 'notify-me',
+            'formToken' => $this->formToken(getenv('LINK_INTERNAL_API') . 'v1/notify-me-token'),
+        ];
+        return view('notifyMe', $data);
+    }
+
+    /**
+     * A single-use token from the API for one submission of a form; '' when the API cannot be reached,
+     * in which case the submission is refused by the API and the visitor is asked to reload the page.
+     * The API refuses a token sent back within a few seconds, so it is fetched when the form is shown.
+     * @param string $url
+     * @return string
+     */
+    private function formToken(string $url): string
     {
         try {
-            $response = service('curlrequest')->get(getenv('CONTACT_FORM_TOKEN_URL'), [
+            $response = service('curlrequest')->get($url, [
                 'timeout'     => 5,
                 'http_errors' => false,
                 'headers'     => ['Accept' => 'application/json'],
@@ -210,9 +227,9 @@ class Home extends BaseController
             if ($response->getStatusCode() === 200 && is_string($body['data']['form_token'] ?? null)) {
                 return $body['data']['form_token'];
             }
-            log_message('error', 'Contact form token not issued: HTTP ' . $response->getStatusCode());
+            log_message('error', 'Form token not issued: HTTP ' . $response->getStatusCode());
         } catch (\Exception $e) {
-            log_message('error', 'Contact form token not issued: ' . $e->getMessage());
+            log_message('error', 'Form token not issued: ' . $e->getMessage());
         }
         return '';
     }
@@ -381,6 +398,7 @@ class Home extends BaseController
             ['/pricing', '2026-10-28', 'monthly', '0.9'],
             ['/pricing/TH', '2026-10-28', 'monthly', '0.9'],
             ['/contact', '2026-10-28', 'monthly', '0.8'],
+            ['/notify-me', '2026-12-11', 'monthly', '0.8'],
             ['/about-us', '2026-10-28', 'monthly', '0.8'],
             ['/locale', '2026-10-28', 'monthly', '0.7'],
             ['/terms-of-service', '2026-10-28', 'monthly', '0.5'],
@@ -410,8 +428,7 @@ class Home extends BaseController
     }
 
     /**
-     * Submit contact form to the API (POST /v1/contact), which stores it and runs the spam and bot checks.
-     * Answers 'OK' on success, otherwise the message to show, as assets/vendor/php-email-form/validate.js expects.
+     * Submit contact form to the API (POST /v1/contact), which stores it and runs the spam and bot checks
      * @return ResponseInterface
      */
     public function submitContactForm(): ResponseInterface
@@ -434,13 +451,47 @@ class Home extends BaseController
             'form_token' => (string) $this->request->getPost('form_token'),
             'website'    => (string) $this->request->getPost('website'), // the honeypot; the API decides what to do
         ];
+        return $this->submitToApi(getenv('CONTACT_FORM_SUBMISSION_URL'), $payload, lang('Contact.form.error'));
+    }
+
+    /**
+     * Submit the notify-me form to the API (POST /v1/notify-me), which stores the email address and runs the bot checks
+     * @return ResponseInterface
+     */
+    public function submitNotifyMe(): ResponseInterface
+    {
+        $locale = (string) $this->request->getPost('locale');
+        if (in_array($locale, config('App')->supportedLocales, true)) {
+            $this->request->setLocale($locale);
+        }
+        $payload = [
+            'email'      => (string) $this->request->getPost('email'),
+            'purpose'    => '2027-launch', // one of the API's Config\NotifyMe::$purposes
+            'locale'     => $locale,
+            'form_token' => (string) $this->request->getPost('form_token'),
+            'website'    => (string) $this->request->getPost('website'), // the honeypot; the API decides what to do
+        ];
+        return $this->submitToApi(getenv('LINK_INTERNAL_API') . 'v1/notify-me', $payload, lang('NotifyMe.error'));
+    }
+
+    /**
+     * Send a form to the API. Answers 'OK' on success, otherwise the message to show, as
+     * assets/vendor/php-email-form/validate.js expects.
+     * @param string $url
+     * @param array  $payload
+     * @param string $error The message when the API cannot be reached or fails
+     * @return ResponseInterface
+     */
+    private function submitToApi(string $url, array $payload, string $error): ResponseInterface
+    {
         try {
-            $response = service('curlrequest')->post(getenv('CONTACT_FORM_SUBMISSION_URL'), [
+            $response = service('curlrequest')->post($url, [
                 'json'        => $payload,
                 'timeout'     => 10,
                 'http_errors' => false,
                 'headers'     => [
                     'Accept'          => 'application/json',
+                    'Accept-Language' => $payload['locale'], // the language of the API's messages
                     // the API counts messages per visitor, so it needs the visitor's address, not this server's;
                     // it trusts this header only from the addresses in its PROXY_IPS
                     'X-Forwarded-For' => $this->request->getIPAddress(),
@@ -448,8 +499,8 @@ class Home extends BaseController
                 ],
             ]);
         } catch (\Exception $e) {
-            log_message('error', 'Contact form not sent to the API: ' . $e->getMessage());
-            return $this->response->setBody(lang('Contact.form.error'));
+            log_message('error', 'Form not sent to the API: ' . $e->getMessage());
+            return $this->response->setBody($error);
         }
         $status = $response->getStatusCode();
         if ($status === 201) {
@@ -457,11 +508,11 @@ class Home extends BaseController
         }
         $body = json_decode($response->getBody(), true);
         if ($status >= 500 || ! is_array($body)) {
-            log_message('error', "Contact form refused by the API: HTTP $status");
-            return $this->response->setBody(lang('Contact.form.error'));
+            log_message('error', "Form refused by the API: HTTP $status");
+            return $this->response->setBody($error);
         }
         // 400 (form expired), 422 (fields to fix) or 429 (too many): the API's message is meant for the visitor
-        $lines = array_merge([$body['message'] ?? lang('Contact.form.error')], array_values($body['errors'] ?? []));
+        $lines = array_merge([$body['message'] ?? $error], array_values($body['errors'] ?? []));
         return $this->response->setBody(esc(implode(' ', $lines)));
     }
 

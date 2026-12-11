@@ -151,6 +151,19 @@
         </div>
     </div><!-- End Top Bar --> */ ?>
     <?php $social = listOtterSocialMedia(); ?>
+    <?php if (service('request')->getCookie('beta_bar_closed') === null): ?>
+        <div id="beta-bar" class="beta-bar">
+            <a href="<?= base_url($locale . '/notify-me') ?>"><?= lang('Meta.beta-bar.text') ?> <i class="bi bi-arrow-right"></i></a>
+            <button type="button" id="beta-bar-close" aria-label="<?= lang('Meta.beta-bar.close') ?>" title="<?= lang('Meta.beta-bar.close') ?>"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </div>
+        <script>
+            // Closed for 30 days
+            document.getElementById('beta-bar-close').addEventListener('click', function () {
+                document.cookie = 'beta_bar_closed=1; max-age=' + 30 * 24 * 60 * 60 + '; path=/; SameSite=Lax';
+                document.getElementById('beta-bar').remove();
+            });
+        </script>
+    <?php endif; ?>
     <div class="branding d-flex align-items-cente">
         <div class="container position-relative d-flex align-items-center justify-content-between">
             <a href="<?= base_url($locale . '/home') ?>" class="logo d-flex align-items-center">
@@ -227,7 +240,6 @@
             <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
                 <h4><?= lang('Meta.page-title.contact') ?></h4>
                 <p><i class="bi bi-envelope"></i> <span><a href="mailto:<?= getenv('OTTER_EMAIL') ?>"><?= getenv('OTTER_EMAIL') ?></a></span></p>
-                <hr/>
             </div>
         </div>
     </div>

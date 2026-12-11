@@ -8,6 +8,7 @@ $routes->get('/solutions', 'Home::solutions');
 $routes->get('/pricing', 'Home::pricing');
 $routes->get('/pricing/(:any)', 'Home::pricing/$1');
 $routes->get('/contact', 'Home::contact');
+$routes->get('/notify-me', 'Home::notifyMe');
 $routes->get('/about-us', 'Home::aboutUs');
 $routes->get('/locale', 'Home::locale');
 $routes->get('/terms-of-service', 'Home::termsOfService');
@@ -21,6 +22,7 @@ $routes->get('/sitemap.xml', 'Home::siteMap');
 
 // POST
 $routes->post('/submit-contact-form', 'Home::submitContactForm');
+$routes->post('/submit-notify-me', 'Home::submitNotifyMe');
 // LOCALE
 $routes->group('{locale}', ['filter' => 'localeGuard'], static function($routes) {
     $routes->get('home', 'Home::index');
@@ -28,6 +30,7 @@ $routes->group('{locale}', ['filter' => 'localeGuard'], static function($routes)
     $routes->get('pricing', 'Home::pricing');
     $routes->get('pricing/(:any)', 'Home::pricing/$1');
     $routes->get('contact', 'Home::contact');
+    $routes->get('notify-me', 'Home::notifyMe');
     $routes->get('about-us', 'Home::aboutUs');
     $routes->get('locale', 'Home::locale');
     $routes->get('terms-of-service', 'Home::termsOfService');

@@ -17,7 +17,7 @@
                         <p data-aos="fade-up" data-aos-duration="900"><?= lang('Home.hero.description') ?></p>
                         <div class="hero-actions" data-aos="fade-up" data-aos-duration="1000">
                             <a href="<?= base_url($locale . '/solutions') ?>" class="btn-primary"><span><?= lang('Home.hero.explore-services') ?></span><i class="bi bi-arrow-right"></i></a>
-                            <a href="<?= getenv('LINK_CLIENT') ?>" class="btn-secondary"><span><?= lang('Home.hero.count-me-in') ?></span></a>
+                            <button type="button" class="btn-secondary" disabled><span><?= lang('Home.hero.count-me-in') ?></span></button>
                             <!-- TODO: add the video -->
                             <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="btn-secondary glightbox d-none">
                                 <i class="bi bi-play-circle"></i>

@@ -60,7 +60,7 @@
                                 <?php if ('nova' == $planSlug): ?>
                                     <a class="btn-pricing" href="<?= base_url($locale . '/contact') ?>"><?= lang('Contact.form.title') ?> <i class="bi bi-arrow-right"></i></a>
                                 <?php else: ?>
-                                    <a href="<?= getenv('LINK_CLIENT') ?>" class="btn-pricing"><?= lang('Pricing.buy-now') ?> <i class="bi bi-arrow-right"></i></a>
+                                    <button type="button" class="btn-pricing" disabled><?= lang('Pricing.buy-now') ?> <i class="bi bi-arrow-right"></i></button>
                                 <?php endif; ?>
                             </div>
                         </div>

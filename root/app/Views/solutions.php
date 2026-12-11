@@ -30,7 +30,7 @@ $reasons  = ['ai-limits', 'reviewing', 'hosting', 'payments', 'upkeep', 'time'];
                     <div class="sol-intro-content" data-aos="fade-right" data-aos-duration="600">
                         <h2><?= lang('Solutions.about.title') ?></h2>
                         <p class="sol-lead"><?= lang('Solutions.about.lead') ?></p>
-                        <a href="<?= getenv('LINK_CLIENT') ?>" class="sol-btn"><span><?= lang('Solutions.about.create-account') ?></span><i class="bi bi-arrow-right"></i></a>
+                        <button type="button" class="sol-btn" disabled><span><?= lang('Solutions.about.create-account') ?></span><i class="bi bi-arrow-right"></i></button>
                     </div>
                 </div>
                 <div class="col-lg-6">
