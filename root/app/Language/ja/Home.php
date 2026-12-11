@@ -9,6 +9,7 @@ return [
         'title'            => 'AIの力で、あなたのビジネスをオンラインへ',
         'description'      => 'オンラインでの存在感づくり、商品の販売、予約の受付を、シンプルなAI搭載プラットフォームひとつで。複雑なホスティングも、高額な請求も、技術的な悩みもありません。',
         'explore-services' => 'サービスを見る',
+        'count-me-in'      => '私も始める',
         'watch-demo'       => 'デモを見る',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => '稼働率目標'],

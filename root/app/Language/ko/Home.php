@@ -9,6 +9,7 @@ return [
         'title'            => 'AI의 힘으로 비즈니스를 온라인으로',
         'description'      => '온라인 존재감 구축, 상품 판매, 예약 접수까지 간편한 AI 플랫폼 하나로 해결하세요. 복잡한 호스팅도, 부담스러운 요금도, 기술적인 골칫거리도 없습니다.',
         'explore-services' => '서비스 둘러보기',
+        'count-me-in'      => '저도 함께할래요',
         'watch-demo'       => '데모 보기',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => '가동률 목표'],

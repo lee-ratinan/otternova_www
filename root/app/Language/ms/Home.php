@@ -9,6 +9,7 @@ return [
         'title'            => 'Bawa Perniagaan Anda ke Dalam Talian dengan Kuasa AI',
         'description'      => 'Bina kehadiran dalam talian, jual produk dan terima tempahan, semuanya daripada satu platform berkuasa AI yang ringkas. Tiada pengehosan yang rumit, tiada bil yang tinggi, tiada pening kepala teknikal.',
         'explore-services' => 'Terokai Perkhidmatan',
+        'count-me-in'      => 'Saya Nak Sertai',
         'watch-demo'       => 'Tonton Demo',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => 'Sasaran Masa Operasi'],

@@ -9,6 +9,7 @@ return [
         'title'            => '借助AI的力量，让您的生意上网',
         'description'      => '建立网上曝光、销售产品、接受预约，全都在一个简单的AI平台上完成。没有复杂的网站托管，没有高昂的账单，也没有技术上的烦恼。',
         'explore-services' => '探索服务',
+        'count-me-in'      => '算我一个',
         'watch-demo'       => '观看演示',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => '正常运行时间目标'],

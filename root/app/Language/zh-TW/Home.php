@@ -9,6 +9,7 @@ return [
         'title'            => '運用 AI 的力量，讓您的事業上線',
         'description'      => '建立線上能見度、販售商品、接受預約，全都在一個簡單的 AI 平台上完成。沒有複雜的主機架設，沒有高額帳單，也沒有技術上的煩惱。',
         'explore-services' => '探索服務',
+        'count-me-in'      => '算我一個',
         'watch-demo'       => '觀看示範',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => '服務穩定度目標'],

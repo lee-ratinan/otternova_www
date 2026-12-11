@@ -9,6 +9,7 @@ return [
         'title'            => 'Bawa Bisnis Anda Online dengan Kekuatan AI',
         'description'      => 'Bangun kehadiran online, jual produk, dan terima pemesanan, semuanya dari satu platform bertenaga AI yang sederhana. Tanpa hosting yang rumit, tanpa tagihan besar, tanpa pusing urusan teknis.',
         'explore-services' => 'Jelajahi Layanan',
+        'count-me-in'      => 'Saya Ikut',
         'watch-demo'       => 'Tonton Demo',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => 'Target Uptime'],

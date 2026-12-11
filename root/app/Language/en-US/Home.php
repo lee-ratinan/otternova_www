@@ -9,6 +9,7 @@ return [
         'title'            => 'Take Your Business Online with the Power of AI',
         'description'      => 'Build your online presence, sell your products, and take bookings, all from one simple, AI-powered platform. No complex hosting, no hefty bills, no tech headaches.',
         'explore-services' => 'Explore Services',
+        'count-me-in'      => 'Count Me In',
         'watch-demo'       => 'Watch Demo',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => 'Uptime Target'],
