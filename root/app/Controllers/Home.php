@@ -14,6 +14,11 @@ class Home extends BaseController
      */
     public function index(): string
     {
+        $live   = getenv('LIVE');
+        $bypass = $this->request->getGet('bypass');
+        if ('live' != $live && '1' != $bypass) {
+            return $this->underConstruction();
+        }
         $locale = $this->request->getLocale();
         $data   = [
             'locale' => $locale,
