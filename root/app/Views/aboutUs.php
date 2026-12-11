@@ -29,8 +29,8 @@
         <div class="container">
             <div class="row align-items-center gy-5 gx-lg-5">
                 <div class="col-lg-6">
-                    <div class="about-why-media" data-aos="fade-up" data-aos-duration="800">
-                        <img src="<?= assets_url('img/website/hero-about-us.webp') ?>" alt="<?= lang('AboutUs.why.image-alt') ?>" width="1200" height="800" class="img-fluid">
+                    <div class="about-why-media p-0" data-aos="fade-up" data-aos-duration="800">
+                        <img src="<?= assets_url('img/website/hero-about-us.webp') ?>" alt="<?= lang('AboutUs.why.image-alt') ?>" width="1200" height="800" class="img-fluid img-soft-edges">
                     </div>
                 </div>
                 <div class="col-lg-6">
