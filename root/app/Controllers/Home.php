@@ -15,7 +15,7 @@ class Home extends BaseController
     public function index(): string
     {
         $live   = getenv('LIVE');
-        $bypass = $this->request->getGet('bypass');
+        $bypass = $this->request->getGet('dv');
         if ('live' != $live && '1' != $bypass) {
             return $this->underConstruction();
         }
