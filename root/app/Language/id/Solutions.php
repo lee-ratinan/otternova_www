@@ -61,6 +61,46 @@ return [
         'martial-arts-instructors' => 'Instruktur Bela Diri',
         'dog-walkers'              => 'Pengajak Jalan Anjing',
     ],
+    'why-us'            => [
+        'title'       => 'Mengapa Kami?',
+        'lead'        => 'Anda paling memahami bisnis Anda. Urusan teknisnya, serahkan kepada kami. Ikuti panduan langkah demi langkah untuk menyiapkan semuanya, lalu buka halaman Progres Penyiapan kapan saja untuk melihat apa yang sudah selesai dan apa langkah berikutnya. Semudah itu!',
+        'question'    => 'Bukankah Lebih Baik Saya Buat Sendiri dengan AI?',
+        'answer'      => 'Pertanyaan bagus! AI memang alat yang hebat, dan kami juga memakainya. Tapi, pernahkah Anda mencoba membangun seluruh sistem pemesanan dengan AI? Inilah yang harus Anda tangani, lengkap dengan istilah-istilah teknisnya.',
+        'on-your-own' => 'Buat sendiri',
+        'with-us'     => 'Dengan OtterNova',
+        'reasons'     => [
+            'ai-limits' => [
+                'title'       => 'Context Window, Batas Pemakaian, dan Biaya Langganan',
+                'on-your-own' => 'Pertama, ada “context window”, yaitu seberapa banyak yang bisa diingat AI sekaligus. Begitu penuh, AI mulai lupa apa yang Anda minta. Lalu ada “usage limit” atau batas pemakaian, yang bisa menghentikan Anda saat aplikasi baru setengah jadi. Pilihannya: menunggu batas itu direset, atau membayar langganan, dari beberapa dolar hingga ratusan dolar per bulan. Dan itu baru permulaan.',
+                'with-us'     => '<strong>Sistemnya sudah jadi</strong>, dan tidak ada istilah teknis yang perlu dipelajari. Mulai dengan akun gratis, dan tingkatkan paket hanya saat Anda membutuhkannya.',
+            ],
+            'reviewing' => [
+                'title'       => 'Prompt Engineering dan Human-in-the-Loop',
+                'on-your-own' => 'Membuat AI membangun apa yang benar-benar Anda inginkan adalah keahlian tersendiri, namanya “prompt engineering”. Sedikit saja kurang jelas, hasilnya bisa jadi aplikasi yang tidak pernah Anda minta. Lalu ada “Human-in-the-Loop” (HITL): harus ada manusia yang meninjau kode, mengujinya, dan memikirkan “edge case”, misalnya dua pelanggan memesan slot yang sama secara bersamaan. Apakah orang itu Anda?',
+                'with-us'     => '<strong>Kami yang membangun, menguji, dan memelihara sistemnya.</strong> Anda tidak perlu membaca satu baris kode pun.',
+            ],
+            'hosting'   => [
+                'title'       => 'Hosting',
+                'on-your-own' => 'Situs web, pemesanan, dan dasbor Anda membutuhkan server agar bisa berbagi data yang sama. Begitu juga aplikasi seluler, jika Anda membuatnya. Artinya, Anda harus membayar hosting dan nama domain setiap tahun, dan server murah belum tentu sanggup saat bisnis Anda ramai.',
+                'with-us'     => '<strong>Hosting sudah termasuk.</strong> Tidak ada server yang perlu diurus, dan Anda tidak harus membeli domain.',
+            ],
+            'payments'  => [
+                'title'       => 'Menerima Pembayaran',
+                'on-your-own' => 'Inilah bagian yang sulit. Jika ingin pelanggan membayar secara online, Anda harus menghubungkan sistem pembayaran sendiri, lalu memastikan setiap pembayaran cocok dengan pesanannya.',
+                'with-us'     => 'PromptPay, transfer bank, dan tunai <strong>siap digunakan hari ini</strong>. Masukkan detail Anda, lalu pantau semua transaksi di satu tempat. Metode pembayaran lainnya segera hadir, tanpa perlu repot!',
+            ],
+            'upkeep'    => [
+                'title'       => 'Perawatan Setelah Peluncuran',
+                'on-your-own' => 'Meluncurkan aplikasi bukanlah garis akhir. Bug bermunculan, pembaruan keamanan terus berdatangan, dan alat yang Anda pakai untuk membuatnya terus berubah. Kalau pemesanan tiba-tiba macet di hari Sabtu yang ramai, siapa yang akan memperbaikinya?',
+                'with-us'     => 'Perbaikan, pembaruan, dan keamanan adalah <strong>tugas kami, bukan tugas Anda</strong>. Dan saat kami menambahkan fitur baru, Anda tidak perlu membangun apa pun.',
+            ],
+            'time'      => [
+                'title'       => 'Waktu Anda',
+                'on-your-own' => 'Kalau semuanya dijumlahkan, butuh waktu berbulan-bulan, bukan satu akhir pekan. Kami tahu karena sudah mengalaminya: OtterNova melewati berbulan-bulan coretan di kertas dan pembuatan prototipe sebelum menjadi sistem sungguhan. Sanggupkah bisnis Anda menunggu selama itu?',
+                'with-us'     => '<strong>Berbulan-bulan itu sudah kami jalani.</strong> Ikuti panduan langkah demi langkah untuk menyiapkan semuanya, dan gunakan waktu Anda untuk pelanggan.',
+            ],
+        ],
+    ],
     'featured-services' => [
         'title'                => 'Masih Punya Pertanyaan?',
         'description'          => 'Kami siap membantu!',

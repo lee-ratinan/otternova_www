@@ -10,6 +10,14 @@ $features = [
     'smart-dashboard'     => 'bi-gear-wide-connected',
     'reports-insights'    => 'bi-graph-up-arrow',
 ];
+$reasons  = [
+    'ai-limits' => 'bi-hourglass-split',
+    'reviewing' => 'bi-code-slash',
+    'hosting'   => 'bi-hdd-network',
+    'payments'  => 'bi-credit-card',
+    'upkeep'    => 'bi-tools',
+    'time'      => 'bi-calendar3',
+];
 ?>
     <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img.webp') ?>);">
         <div class="container position-relative" data-aos="fade-left" data-aos-duration="800">
@@ -120,6 +128,33 @@ $features = [
                     <div class="swiper-pagination"></div>
                     <div class="swiper-button-next"></div>
                 </div>
+            </div>
+        </div>
+    </section>
+    <section id="why-us" class="sol-why section">
+        <div class="container section-title" data-aos="fade-up" data-aos-duration="800">
+            <h2><?= lang('Solutions.why-us.title') ?></h2>
+            <p class="sol-why-lead"><?= lang('Solutions.why-us.lead') ?></p>
+        </div>
+        <div class="container">
+            <div class="sol-why-question" data-aos="fade-up" data-aos-duration="800">
+                <h3><?= lang('Solutions.why-us.question') ?></h3>
+                <p><?= lang('Solutions.why-us.answer') ?></p>
+            </div>
+            <div class="sol-why-grid">
+                <?php foreach ($reasons as $key => $icon): ?>
+                <article class="sol-why-card" data-aos="fade-up" data-aos-duration="600">
+                    <div class="sol-why-own">
+                        <h4><i class="bi <?= $icon ?>" aria-hidden="true"></i><?= lang('Solutions.why-us.reasons.' . $key . '.title') ?></h4>
+                        <h5><?= lang('Solutions.why-us.on-your-own') ?></h5>
+                        <p><?= lang('Solutions.why-us.reasons.' . $key . '.on-your-own') ?></p>
+                    </div>
+                    <div class="sol-why-with">
+                        <h5><i class="bi bi-check-circle-fill" aria-hidden="true"></i><?= lang('Solutions.why-us.with-us') ?></h5>
+                        <p><?= lang('Solutions.why-us.reasons.' . $key . '.with-us') ?></p>
+                    </div>
+                </article>
+                <?php endforeach ?>
             </div>
         </div>
     </section>
