@@ -42,6 +42,12 @@ return [
         'text'  => 'Kini dalam tahap beta. Pendaftaran segera dibuka.',
         'close' => 'Tutup pesan ini',
     ],
+    'cookie-bar'              => [
+        'label'   => 'Pemberitahuan cookie',
+        'text'    => 'Situs web ini menggunakan cookie untuk mengingat preferensi Anda dan, jika Anda setuju, untuk memahami cara pengunjung menggunakannya.',
+        'agree'   => 'Saya setuju',
+        'decline' => 'Tolak',
+    ],
     'useful-links'            => 'Tautan Berguna',
     'site-footer-description' => '<b>Bisnis lebih cerdas. Tumbuh lebih mudah.</b><br/>Solusi bisnis generasi baru yang dapat Anda percaya.',
     'toggle-mode'             => 'Ganti mode gelap/terang',

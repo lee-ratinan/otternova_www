@@ -42,6 +42,12 @@ return [
         'text'  => 'Now in beta. Sign-ups open soon.',
         'close' => 'Close this message',
     ],
+    'cookie-bar'              => [
+        'label'   => 'Cookie notice',
+        'text'    => 'This website uses cookies to remember your preferences and, if you agree, to understand how visitors use it.',
+        'agree'   => 'I agree',
+        'decline' => 'Decline',
+    ],
     'useful-links'            => 'Useful Links',
     'site-footer-description' => '<b>Smarter business. Simpler growth.</b><br/>Next-gen business solutions that you can trust.',
     'toggle-mode'             => 'Toggle dark/light mode',

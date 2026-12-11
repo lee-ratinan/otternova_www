@@ -42,6 +42,12 @@ return [
         'text'  => '目前處於 Beta 測試階段，即將開放註冊。',
         'close' => '關閉此訊息',
     ],
+    'cookie-bar'              => [
+        'label'   => 'Cookie 通知',
+        'text'    => '本網站使用 Cookie 來記住您的偏好設定，並在您同意的情況下了解訪客如何使用本網站。',
+        'agree'   => '我同意',
+        'decline' => '拒絕',
+    ],
     'useful-links'            => '實用連結',
     'site-footer-description' => '<b>更聰明的事業，更輕鬆的成長。</b><br/>值得您信賴的新世代商業解決方案。',
     'toggle-mode'             => '切換深色／淺色模式',

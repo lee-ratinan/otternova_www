@@ -42,6 +42,12 @@ return [
         'text'  => '目前处于Beta测试阶段，即将开放注册。',
         'close' => '关闭此信息',
     ],
+    'cookie-bar'              => [
+        'label'   => 'Cookie 提示',
+        'text'    => '本网站使用 Cookie 来记住您的偏好设置，并在您同意的情况下了解访客如何使用本网站。',
+        'agree'   => '我同意',
+        'decline' => '拒绝',
+    ],
     'useful-links'            => '实用链接',
     'site-footer-description' => '<b>更聪明的生意，更简单的成长。</b><br/>值得您信赖的新一代商业解决方案。',
     'toggle-mode'             => '切换深色/浅色模式',

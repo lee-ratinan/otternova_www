@@ -42,6 +42,12 @@ return [
         'text'  => 'Kini dalam fasa beta. Pendaftaran akan dibuka tidak lama lagi.',
         'close' => 'Tutup mesej ini',
     ],
+    'cookie-bar'              => [
+        'label'   => 'Notis kuki',
+        'text'    => 'Laman web ini menggunakan kuki untuk mengingati pilihan anda dan, jika anda bersetuju, untuk memahami cara pelawat menggunakannya.',
+        'agree'   => 'Saya setuju',
+        'decline' => 'Tolak',
+    ],
     'useful-links'            => 'Pautan Berguna',
     'site-footer-description' => '<b>Perniagaan lebih bijak. Pertumbuhan lebih mudah.</b><br/>Penyelesaian perniagaan generasi baharu yang boleh anda percayai.',
     'toggle-mode'             => 'Tukar mod gelap/cerah',

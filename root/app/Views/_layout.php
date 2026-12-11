@@ -272,6 +272,7 @@
 <script>AOS.init({duration: 600, easing: "ease-in-out", once: true});</script>
 <!-- Main JS File -->
 <script src="<?= assets_url('themes/www/js/main.js') ?>"></script>
-<script src="<?= getenv('LINK_API') ?>js/tracker.js" data-site="www" defer></script>
+<!-- Cookie notice, and the visitor tracker once agreed to -->
+<?= $this->include('_cookieConsent') ?>
 </body>
 </html>
