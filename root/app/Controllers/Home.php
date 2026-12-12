@@ -151,11 +151,15 @@ class Home extends BaseController
                 config('Config\PlanLimits')::SESSION_REGISTRATION    => '<i class="bi bi-pen"></i>',
                 config('Config\PlanLimits')::VARIANTS                => '<i class="bi bi-hand-index-thumb"></i>',
                 config('Config\PlanLimits')::WEBPAGES                => '<i class="bi bi-file-earmark"></i>',
+                config('Config\PlanLimits')::WEB_LANGUAGES           => '<i class="bi bi-translate"></i>',
                 config('Config\PlanLimits')::IMAGE_PER_ARTIFACT      => '<i class="bi bi-images"></i>',
                 config('Config\PlanLimits')::IMAGE_PER_WEBPAGE       => '<i class="bi bi-images"></i>',
                 config('Config\PlanLimits')::AI_CREDIT_TEXT_ATTEMPTS => '<i class="bi bi-cpu-fill bi-ai-gradient"></i>',
                 config('Config\PlanLimits')::AI_CREDIT_IMG_ATTEMPTS  => '<i class="bi bi-cpu-fill bi-ai-gradient"></i>',
+                config('Config\PlanLimits')::PROMOTION               => '<i class="bi bi-megaphone"></i>',
             ],
+            // the AI_CREDIT_* allowances are counted over this many days, rolling; shown in their labels as {0}
+            'aiCreditWindowDays' => config('Config\PlanLimits')->aiCreditWindowDays,
             'data' => [
                 'free'     => config('Config\PlanLimits')->forPlan('free'),
                 'boost'    => config('Config\PlanLimits')->forPlan('boost'),

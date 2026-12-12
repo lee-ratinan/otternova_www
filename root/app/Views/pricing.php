@@ -119,7 +119,7 @@
                                 </tr>
                                 <?php foreach ($limits['keys'] as $feature_key => $icon): ?>
                                     <tr>
-                                        <td class="compare-label"><span class="compare-icon"><?= $icon ?></span><?= lang('Pricing.features.' . $feature_key) ?></td>
+                                        <td class="compare-label"><span class="compare-icon"><?= $icon ?></span><?= lang('Pricing.features.' . $feature_key, str_starts_with($feature_key, 'ai_credit_') ? [$limits['aiCreditWindowDays']] : []) ?></td>
                                         <?php foreach ($plans as $planSlug => $dummy): ?>
                                             <?php $value = $limits['data'][$planSlug][$feature_key]; ?>
                                             <td class="compare-value<?= $dummy['recommended'] ? ' is-featured' : '' ?>">
