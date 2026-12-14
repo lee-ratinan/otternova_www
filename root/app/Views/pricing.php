@@ -28,7 +28,7 @@
                                 <div class="pricing-icon">
                                     <i class="bi bi-<?= esc($plan['icon'], 'attr') ?>"></i>
                                 </div>
-                                <h3><?= lang('Pricing.plans.' . $planSlug . '.name') ?></h3>
+                                <h2><?= lang('Pricing.plans.' . $planSlug . '.name') ?></h2>
                             </div>
                             <p class="description pricing-card-desc"><?= lang('Pricing.plans.' . $planSlug . '.description') ?></p>
                             <div class="pricing-card-price">
@@ -41,7 +41,7 @@
                                     $saving          = ($fullYearPricing - $plan['price'][1]) / $fullYearPricing * 100;
                                     ?>
                                     <div class="pricing-yearly">
-                                        <h4><?= lang('Pricing.or') ?> <?= $pricing[$countryCode]['currencyCode'] ?><?= number_format($plan['price'][1]) ?><?= lang('Pricing.per-year') ?></h4>
+                                        <p class="pricing-yearly-price"><?= lang('Pricing.or') ?> <?= $pricing[$countryCode]['currencyCode'] ?><?= number_format($plan['price'][1]) ?><?= lang('Pricing.per-year') ?></p>
                                         <p class="pricing-saving"><?= lang('Pricing.saving', [$pricing[$countryCode]['currencyCode'], number_format($fullYearPricing), number_format($saving, 2)]) ?></p>
                                     </div>
                                 <?php elseif ('nova' == $planSlug): ?>
@@ -75,8 +75,10 @@
             <div class="row mt-5 justify-content-center">
                 <div class="col-12" data-aos="fade-left" data-aos-duration="800">
                     <div class="pricing-region-banner">
-                        <i class="bi bi-globe-asia-australia"></i>
-                        <h2 id="typing-target" class="pricing-typing" data-text="More regional pricing coming soon!;各国向けの料金プランを近日公開！;Harga khusus untuk negara Anda akan segera tersedia!;即將推出各地區專屬價格！;Harga mengikut negara akan datang tidak lama lagi!"></h2>
+                        <i class="bi bi-globe-asia-australia" aria-hidden="true"></i>
+                        <h2 class="visually-hidden"><?= lang('Pricing.regional-soon') ?></h2>
+                        <?php /* the same line typed in several languages: decoration, so hidden from screen readers */ ?>
+                        <p id="typing-target" class="pricing-typing" aria-hidden="true" data-lang="en-US;ja;id;zh-TW;ms" data-text="More regional pricing coming soon!;各国向けの料金プランを近日公開！;Harga khusus untuk negara Anda akan segera tersedia!;即將推出各地區專屬價格！;Harga mengikut negara akan datang tidak lama lagi!"></p>
                     </div>
                 </div>
             </div>
@@ -89,10 +91,10 @@
                             <table class="table table-borderless table-pricing-v2">
                                 <thead>
                                 <tr>
-                                    <th class="compare-label" scope="col"></th>
+                                    <td class="compare-label"></td>
                                     <?php foreach ($plans as $planSlug => $data): ?>
                                         <th class="compare-plan<?= $data['recommended'] ? ' is-featured' : '' ?>" scope="col">
-                                            <i class="bi bi-<?= $data['icon'] ?>"></i>
+                                            <i class="bi bi-<?= esc($data['icon'], 'attr') ?>" aria-hidden="true"></i>
                                             <span><?= lang('Pricing.plans.' . $planSlug . '.name') ?></span>
                                         </th>
                                     <?php endforeach; ?>
@@ -103,13 +105,13 @@
                                     <th scope="rowgroup" colspan="<?= count($plans) + 1 ?>"><i class="bi bi-tag"></i> <?= lang('Pricing.price') ?></th>
                                 </tr>
                                 <tr>
-                                    <td class="compare-label"><?= lang('Pricing.price-per-month') ?></td>
+                                    <th class="compare-label fw-normal" scope="row"><?= lang('Pricing.price-per-month') ?></th>
                                     <?php foreach ($plans as $planSlug => $data): ?>
-                                        <td class="compare-value<?= $data['recommended'] ? ' is-featured' : '' ?>"><?= 0 < $data['price'][0] ? formatCurrency($data['price'][0], $pricing[$countryCode]['iso4217']) : '<span class="compare-none">-</span>' ?></td>
+                                        <td class="compare-value<?= $data['recommended'] ? ' is-featured' : '' ?>"><?= 0 < $data['price'][0] ? formatCurrency($data['price'][0], $pricing[$countryCode]['iso4217']) : '<span class="compare-none" aria-label="' . esc(lang('Pricing.not-included'), 'attr') . '">-</span>' ?></td>
                                     <?php endforeach; ?>
                                 </tr>
                                 <tr>
-                                    <td class="compare-label"><?= lang('Pricing.price-per-year') ?></td>
+                                    <th class="compare-label fw-normal" scope="row"><?= lang('Pricing.price-per-year') ?></th>
                                     <?php foreach ($plans as $planSlug => $data): ?>
                                         <td class="compare-value<?= $data['recommended'] ? ' is-featured' : '' ?>"><?= 0 < $data['price'][1] ? formatCurrency($data['price'][1], $pricing[$countryCode]['iso4217']) : '<span class="compare-none">-</span>' ?></td>
                                     <?php endforeach; ?>
@@ -119,14 +121,14 @@
                                 </tr>
                                 <?php foreach ($limits['keys'] as $feature_key => $icon): ?>
                                     <tr>
-                                        <td class="compare-label"><span class="compare-icon"><?= $icon ?></span><?= lang('Pricing.features.' . $feature_key, str_starts_with($feature_key, 'ai_credit_') ? [$limits['aiCreditWindowDays']] : []) ?></td>
+                                        <th class="compare-label fw-normal" scope="row"><span class="compare-icon" aria-hidden="true"><?= $icon ?></span><?= lang('Pricing.features.' . $feature_key, str_starts_with($feature_key, 'ai_credit_') ? [$limits['aiCreditWindowDays']] : []) ?></th>
                                         <?php foreach ($plans as $planSlug => $dummy): ?>
                                             <?php $value = $limits['data'][$planSlug][$feature_key]; ?>
                                             <td class="compare-value<?= $dummy['recommended'] ? ' is-featured' : '' ?>">
                                                 <?php if (!$value) : ?>
-                                                    <i class="bi bi-ban compare-no"></i>
+                                                    <i class="bi bi-ban compare-no" aria-hidden="true"></i><span class="visually-hidden"><?= lang('Pricing.not-included') ?></span>
                                                 <?php elseif (true === $value) : ?>
-                                                    <i class="bi bi-check-circle-fill compare-yes"></i>
+                                                    <i class="bi bi-check-circle-fill compare-yes" aria-hidden="true"></i><span class="visually-hidden"><?= lang('Pricing.included') ?></span>
                                                 <?php else : ?>
                                                     <?= $value ?>
                                                 <?php endif; ?>
@@ -145,7 +147,7 @@
             <div class="row mt-5 justify-content-center">
                 <div class="col-lg-8" data-aos="fade-up" data-aos-duration="800">
                     <div class="payment-methods pricing-payments">
-                        <h6><i class="bi bi-wallet2"></i> <?= lang('Pricing.payment-methods.title') ?></h6>
+                        <h2><i class="bi bi-wallet2" aria-hidden="true"></i> <?= lang('Pricing.payment-methods.title') ?></h2>
                         <div class="pricing-payment-list">
                             <span class="pricing-payment-chip"><i class="bi bi-bank"></i> <?= lang('Pricing.payment-methods.bank-transfer') ?></span>
                             <span class="pricing-payment-chip">

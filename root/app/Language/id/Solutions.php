@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'use-cases-label' => 'Untuk siapa OtterNova',
     'about'             => [
         'title'          => 'Seluruh Bisnis Anda, Disederhanakan dalam Satu Platform',
         'lead'           => 'OtterNova membantu bisnis jasa meninggalkan kekacauan dan menjalankan pesanan serta jadwal dengan lancar dan andal, tanpa lagi repot dengan obrolan, spreadsheet, atau pemesanan ganda.',

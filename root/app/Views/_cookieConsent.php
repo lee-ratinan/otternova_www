@@ -27,7 +27,7 @@ $trackerUrl = getenv('LINK_API') . 'js/tracker.js';
             </div>
         </div>
     </section>
-    <script>
+    <script <?= csp_script_nonce() ?>>
         document.getElementById('cookie-bar').addEventListener('click', function (event) {
             const button = event.target.closest('button[data-consent]');
             if (!button) {

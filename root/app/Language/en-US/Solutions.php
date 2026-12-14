@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'use-cases-label' => 'Who OtterNova is for',
     'about'             => [
         'title'          => 'Your Whole Business, Streamlined Into One Platform',
         'lead'           => 'OtterNova helps service businesses ditch the chaos and run orders and schedules smoothly and reliably, with no more juggling chats, spreadsheets, or double-bookings.',

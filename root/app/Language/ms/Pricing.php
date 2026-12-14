@@ -1,9 +1,12 @@
 <?php
 
 return [
+    'regional-soon' => 'Harga mengikut negara akan datang tidak lama lagi!',
     // ------------------------------------------------------------------
     // Shared pricing labels
     // ------------------------------------------------------------------
+    'included'            => 'Termasuk',
+    'not-included'        => 'Tidak termasuk',
     'recommended'         => 'Disyorkan',
     'or'                  => 'atau',
     'per-month'           => '/bulan',

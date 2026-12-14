@@ -1,9 +1,12 @@
 <?php
 
 return [
+    'regional-soon' => 'More regional pricing coming soon!',
     // ------------------------------------------------------------------
     // Shared pricing labels
     // ------------------------------------------------------------------
+    'included'            => 'Included',
+    'not-included'        => 'Not included',
     'recommended'         => 'Recommended',
     'or'                  => 'or',
     'per-month'           => '/month',

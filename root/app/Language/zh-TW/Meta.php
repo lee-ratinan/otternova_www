@@ -1,5 +1,6 @@
 <?php
 return [
+    'more-languages-soon' => '更多語言即將推出！',
     'site-title'              => '歐特諾瓦',
     'change-language'         => '變更語言',
     'page-title'              => [
@@ -21,7 +22,7 @@ return [
         'about-us'         => '認識 OtterNova 背後的團隊——一支立足東南亞的在地團隊，讓小型企業能輕鬆、實惠地運用 AI 上線。',
         'contact'          => '對 OtterNova 有任何疑問嗎？聯絡我們的團隊或申請諮詢，了解我們的平台如何支持您的事業。',
         'notify-me'        => 'OtterNova 目前處於 Beta 測試階段。留下您的電子郵件，開放註冊時我們會第一時間通知您。',
-        'change-language'  => '為 OtterNova 選擇您偏好的語言，以您選擇的語言瀏覽我們的網站、方案與服務。',
+        'locale'           => '為 OtterNova 選擇您偏好的語言，以您選擇的語言瀏覽我們的網站、方案與服務。',
         'terms-of-service' => '閱讀使用 OtterNova 平台時適用的條款，包括網站架設、服務預約與商品販售功能。',
         'privacy-policy'   => '了解 OtterNova 在您使用我們的網站與平台服務時，如何蒐集、使用及保護您的個人資料。',
         'help'           => '在 OtterNova 上設定並經營業務的逐步指南：網站、預約、商品、付款與方案。',
@@ -33,7 +34,7 @@ return [
         'about-us'         => '關於 OtterNova, OtterNova 團隊, 經營團隊, 東南亞, 小型企業科技, AI 平台, 線上能見度',
         'contact'          => '聯絡 OtterNova, 客戶支援, 商業諮詢, 申請諮詢, 尋求協助, 與團隊聊聊',
         'notify-me'        => 'OtterNova 上線, OtterNova 測試版, 通知我, 上線通知, 註冊',
-        'change-language'  => '變更語言, 語言設定, 繁體中文, 英文, OtterNova',
+        'locale'           => '變更語言, 語言設定, 繁體中文, 英文, OtterNova',
         'terms-of-service' => '服務條款, 使用條款, 使用者協議, 平台條款, OtterNova 條款',
         'privacy-policy'   => '隱私權政策, 資料保護, 個人資料, 資料隱私, OtterNova 隱私權',
         'help'           => 'OtterNova 說明, 說明中心, 使用者指南, 使用方法, 教學, 入門, 常見問題',
@@ -50,6 +51,9 @@ return [
     ],
     'useful-links'            => '實用連結',
     'site-footer-description' => '<b>更聰明的事業，更輕鬆的成長。</b><br/>值得您信賴的新世代商業解決方案。',
+    'open-menu'               => '開啟選單',
+    'scroll-top'              => '回到頂端',
+    'skip-to-content'         => '跳至主要內容',
     'toggle-mode'             => '切換深色／淺色模式',
     'mode'                    => '模式',
     'links'                   => [

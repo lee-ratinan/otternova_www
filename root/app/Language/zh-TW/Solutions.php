@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'use-cases-label' => 'OtterNova 適合哪些人',
     'about'             => [
         'title'          => '您的整個事業，整合在一個平台上',
         'lead'           => 'OtterNova 協助服務業擺脫混亂，順暢可靠地管理訂單與排程，不必再在聊天訊息、試算表之間手忙腳亂，也不會再重複預約。',

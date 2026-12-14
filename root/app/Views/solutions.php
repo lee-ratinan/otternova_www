@@ -41,7 +41,7 @@ $reasons  = ['ai-limits', 'reviewing', 'hosting', 'payments', 'upkeep', 'time'];
                         <div class="sol-badge" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
                             <i class="bi bi-award"></i>
                             <div>
-                                <h5><?= lang('Solutions.about.support-locals.title') ?></h5>
+                                <h3><?= lang('Solutions.about.support-locals.title') ?></h3>
                                 <span><?= lang('Solutions.about.support-locals.description') ?></span>
                             </div>
                         </div>
@@ -71,7 +71,7 @@ $reasons  = ['ai-limits', 'reviewing', 'hosting', 'payments', 'upkeep', 'time'];
             </div>
         </div>
     </section>
-    <section id="use-cases" class="sol-use-cases section">
+    <section id="use-cases" class="sol-use-cases section" aria-label="<?= esc(lang('Solutions.use-cases-label')) ?>">
         <div class="container">
             <div class="sol-use-case-slider swiper init-swiper" data-aos="fade-up" data-aos-duration="800">
                 <script type="application/json" class="swiper-config">
@@ -110,8 +110,8 @@ $reasons  = ['ai-limits', 'reviewing', 'hosting', 'payments', 'upkeep', 'time'];
                     <?php foreach (lang('Solutions.use-cases') as $key => $value): ?>
                     <div class="swiper-slide">
                         <div class="sol-use-case">
-                            <img src="<?= assets_url('img/solution-use-cases/' . $key . '.webp') ?>" alt="<?= $value ?>" loading="lazy">
-                            <h4><?= $value ?></h4>
+                            <img src="<?= assets_url('img/solution-use-cases/' . $key . '.webp') ?>" alt="" loading="lazy">
+                            <h3><?= $value ?></h3>
                         </div>
                     </div>
                     <?php endforeach ?>
@@ -173,7 +173,7 @@ $reasons  = ['ai-limits', 'reviewing', 'hosting', 'payments', 'upkeep', 'time'];
             </div>
         </div>
     </section>
-    <script>
+    <script <?= csp_script_nonce() ?>>
         // Occupation images stay lazy until the carousel is about to scroll into view.
         // Then load them all, drop the occupations without an image, and rebuild the carousel.
         window.addEventListener('load', () => setTimeout(() => {

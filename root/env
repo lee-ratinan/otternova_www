@@ -23,7 +23,10 @@
 # app.baseURL = ''
 # If you have trouble with `.`, you could also use `_`.
 # app_baseURL = ''
+# Production forces https (App::$forceGlobalSecureRequests); a local copy served over http needs:
 # app.forceGlobalSecureRequests = false
+# Behind a proxy or load balancer that ends TLS, list its addresses so its X-Forwarded-Proto is believed:
+# app.proxyIPs.10.0.0.0/8 = X-Forwarded-For
 # app.CSPEnabled = false
 
 #--------------------------------------------------------------------

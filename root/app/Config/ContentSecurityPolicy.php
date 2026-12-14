@@ -213,4 +213,55 @@ class ContentSecurityPolicy extends BaseConfig
      * Replace nonce tag automatically?
      */
     public bool $autoNonce = true;
+
+    /**
+     * The policy of every page. The origins of the assets server (LINK_ASSETS) and the API (LINK_API: the visitor
+     * tracker and where it reports) come from .env, so the same policy works locally and in production.
+     *
+     * Scripts: only files from this site, the assets server and the API, and inline <script> tags that carry this
+     * response's nonce (csp_script_nonce()). No inline event handlers (onclick=…), no eval.
+     * Styles: inline styles stay allowed ('unsafe-inline'): the pages use style="" attributes and <style> blocks.
+     */
+    public function __construct()
+    {
+        parent::__construct();
+
+        $assets = self::origin(getenv('LINK_ASSETS'));
+        $api    = self::origin(getenv('LINK_API'));
+        $own    = static fn (array $sources): array => array_values(array_unique(array_filter($sources)));
+
+        $this->defaultSrc     = 'self';
+        $this->scriptSrc      = $own(['self', $assets, $api]);
+        $this->scriptSrcElem  = []; // falls back to script-src, which gets the nonce
+        $this->scriptSrcAttr  = 'none';
+        $this->styleSrc       = $own(['self', $assets, 'https://fonts.googleapis.com', 'unsafe-inline']);
+        $this->styleSrcElem   = []; // falls back to style-src
+        $this->styleSrcAttr   = [];
+        $this->imageSrc       = $own(['self', $assets, 'data:']);
+        $this->fontSrc        = $own(['self', $assets, 'https://fonts.gstatic.com', 'data:']);
+        // the assets server too: DevTools fetches the vendor scripts' source maps (*.js.map) from it
+        $this->connectSrc     = $own(['self', $assets, $api]);
+        $this->mediaSrc       = $own(['self', $assets]);
+        $this->frameSrc       = ['https://www.youtube.com', 'https://www.youtube-nocookie.com']; // the demo video (GLightbox)
+        $this->childSrc       = 'self';
+        $this->workerSrc      = [];
+        $this->objectSrc      = 'none';
+        $this->baseURI        = 'self';
+        $this->formAction     = 'self';
+        $this->frameAncestors = 'self';
+        // with HTTPS forced, a stray http:// address in content is fetched over HTTPS instead of being blocked
+        $this->upgradeInsecureRequests = config(App::class)->forceGlobalSecureRequests;
+    }
+
+    /**
+     * scheme://host[:port] of a URL, or null
+     */
+    private static function origin(string|false $url): ?string
+    {
+        $parts = parse_url((string) $url);
+        if (! isset($parts['scheme'], $parts['host'])) {
+            return null;
+        }
+        return $parts['scheme'] . '://' . $parts['host'] . (isset($parts['port']) ? ':' . $parts['port'] : '');
+    }
 }

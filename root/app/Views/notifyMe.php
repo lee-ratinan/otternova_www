@@ -16,7 +16,7 @@
             <div class="row justify-content-center">
                 <div class="col-12 col-lg-7" data-aos="fade-up" data-aos-duration="800">
                     <div class="contact-form-container mb-3">
-                        <h3><?= lang('NotifyMe.title') ?></h3>
+                        <h2><?= lang('NotifyMe.title') ?></h2>
                         <p><?= lang('NotifyMe.subtitle') ?></p>
                         <form action="<?= base_url('submit-notify-me') ?>" method="post" class="php-email-form">
                             <div class="form-group">

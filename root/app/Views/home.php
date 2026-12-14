@@ -2,7 +2,7 @@
 <?= $this->section('content') ?>
     <section id="hero" class="hero home-v2 home-hero section dark-background">
         <div class="hero-background">
-            <img src="<?= assets_url('img/website/hero-img.webp') ?>" alt="<?= lang('Meta.site-title') ?>"
+            <img src="<?= assets_url('img/website/hero-img.webp') ?>" alt="" fetchpriority="high"
                  data-aos="fade-in" data-aos-duration="1000">
             <div class="overlay"></div>
             <div class="home-hero-grid" aria-hidden="true"></div>
@@ -129,13 +129,13 @@
                         <div class="faq-item <?= (1 == $i ? 'faq-active' : '') ?>" data-aos="fade-up" data-aos-duration="600" data-aos-delay="<?= ($i - 1) * 60 ?>">
                             <div class="faq-header">
                                 <span class="home-faq-number"><?= sprintf('%02d', $i) ?></span>
-                                <h4><?= lang('Home.faq.item-' . $i . '.question') ?></h4>
-                                <div class="faq-toggle">
+                                <h3><button type="button" class="faq-question" aria-expanded="<?= 1 == $i ? 'true' : 'false' ?>" aria-controls="faq-answer-<?= $i ?>"><?= lang('Home.faq.item-' . $i . '.question') ?></button></h3>
+                                <div class="faq-toggle" aria-hidden="true">
                                     <i class="bi bi-plus"></i>
                                     <i class="bi bi-dash"></i>
                                 </div>
                             </div>
-                            <div class="faq-content">
+                            <div class="faq-content" id="faq-answer-<?= $i ?>">
                                 <div class="content-inner">
                                     <p><?= lang('Home.faq.item-' . $i . '.answer') ?></p>
                                 </div>
@@ -147,4 +147,16 @@
             </div>
         </div>
     </section>
+    <style>
+        .faq-question { background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; text-align: inherit; cursor: pointer; }
+        .faq-question:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 4px; }
+    </style>
+    <script <?= csp_script_nonce() ?>>
+        // main.js opens and closes an answer on a click on its header; say so to screen readers
+        document.querySelector('.faq-wrapper').addEventListener('click', () => {
+            document.querySelectorAll('.faq-item').forEach((item) => {
+                item.querySelector('.faq-question').setAttribute('aria-expanded', item.classList.contains('faq-active') ? 'true' : 'false');
+            });
+        });
+    </script>
 <?php $this->endSection() ?>

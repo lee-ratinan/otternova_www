@@ -1,5 +1,6 @@
 <?php
 return [
+    'more-languages-soon' => 'Lebih banyak bahasa akan segera hadir!',
     'site-title'              => 'OtterNova',
     'change-language'         => 'Ganti Bahasa',
     'page-title'              => [
@@ -21,7 +22,7 @@ return [
         'about-us'         => 'Kenali tim di balik OtterNova, tim lokal di Asia Tenggara yang membuat usaha kecil mudah dan hemat untuk go online dengan AI.',
         'contact'          => 'Punya pertanyaan tentang OtterNova? Hubungi tim kami atau ajukan konsultasi untuk melihat bagaimana platform kami dapat mendukung bisnis Anda.',
         'notify-me'        => 'OtterNova sedang dalam uji beta. Tinggalkan alamat email Anda dan kami akan memberi tahu Anda begitu pendaftaran dibuka.',
-        'change-language'  => 'Pilih bahasa yang Anda inginkan untuk OtterNova dan jelajahi situs web, paket, dan layanan kami dalam bahasa pilihan Anda.',
+        'locale'           => 'Pilih bahasa yang Anda inginkan untuk OtterNova dan jelajahi situs web, paket, dan layanan kami dalam bahasa pilihan Anda.',
         'terms-of-service' => 'Baca ketentuan yang berlaku saat Anda menggunakan platform OtterNova, termasuk fitur pembuat situs web, pemesanan layanan, dan penjualan produk.',
         'privacy-policy'   => 'Pelajari bagaimana OtterNova mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda saat Anda menggunakan situs web dan layanan platform kami.',
         'help'           => 'Panduan langkah demi langkah untuk menyiapkan dan menjalankan bisnis Anda di OtterNova: situs web, pemesanan, produk, pembayaran, dan paket.',
@@ -33,7 +34,7 @@ return [
         'about-us'         => 'tentang OtterNova, tim OtterNova, tim pimpinan, Asia Tenggara, teknologi usaha kecil, platform AI, kehadiran online',
         'contact'          => 'hubungi OtterNova, dukungan pelanggan, konsultasi bisnis, ajukan konsultasi, minta bantuan, bicara dengan tim kami',
         'notify-me'        => 'peluncuran OtterNova, beta OtterNova, beri tahu saya, notifikasi peluncuran, pendaftaran',
-        'change-language'  => 'ganti bahasa, pengaturan bahasa, Bahasa Indonesia, Inggris, OtterNova',
+        'locale'           => 'ganti bahasa, pengaturan bahasa, Bahasa Indonesia, Inggris, OtterNova',
         'terms-of-service' => 'ketentuan layanan, syarat dan ketentuan, perjanjian pengguna, ketentuan platform, ketentuan OtterNova',
         'privacy-policy'   => 'kebijakan privasi, perlindungan data, data pribadi, privasi data, privasi OtterNova',
         'help'           => 'bantuan OtterNova, pusat bantuan, panduan pengguna, cara, tutorial, memulai, FAQ',
@@ -50,6 +51,9 @@ return [
     ],
     'useful-links'            => 'Tautan Berguna',
     'site-footer-description' => '<b>Bisnis lebih cerdas. Tumbuh lebih mudah.</b><br/>Solusi bisnis generasi baru yang dapat Anda percaya.',
+    'open-menu'               => 'Buka menu',
+    'scroll-top'              => 'Kembali ke atas',
+    'skip-to-content'         => 'Langsung ke konten utama',
     'toggle-mode'             => 'Ganti mode gelap/terang',
     'mode'                    => 'Mode',
     'links'                   => [

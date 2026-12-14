@@ -173,6 +173,8 @@ class Home extends BaseController
             'countryCode' => $countryCode,
             'slug'        => 'pricing',
             'uri'         => $uri,
+            // every /pricing/<anything> shows the same plans for now: search engines should know only /pricing
+            'canonicalPath' => 'pricing',
             'pricing'     => $pricing,
             'plans'       => $plans,
             'limits'      => $limits,
@@ -342,7 +344,9 @@ class Home extends BaseController
             'slug'   => $slug,
             'document' => null,
             'versions' => [],
-            'fallback' => null
+            'fallback' => null,
+            // an earlier version stays readable, but only the version in effect should be found in search
+            'robots'   => $label !== '' ? 'noindex, follow' : null,
         ];
         try {
             $response = service('curlrequest')->get(getenv('LINK_INTERNAL_API') . 'v1/legal/document', [
@@ -391,43 +395,50 @@ class Home extends BaseController
         return '';
     }
 
+    /**
+     * Every page in every language, each with its translations (hreflang) so search engines link them up.
+     * Only one address per page: not / (the same as /home) nor /pricing/TH (the same as /pricing).
+     * @return ResponseInterface
+     */
     public function siteMap(): ResponseInterface
     {
         $languages  = listSupportedLanguages();
         $main_pages = [
-            ['/', '2026-10-28', 'monthly', '1.0'],
-            ['/home', '2026-10-28', 'monthly', '1.0'],
-            ['/solutions', '2026-10-28', 'monthly', '0.9'],
-            ['/pricing', '2026-10-28', 'monthly', '0.9'],
-            ['/pricing/TH', '2026-10-28', 'monthly', '0.9'],
-            ['/contact', '2026-10-28', 'monthly', '0.8'],
-            ['/notify-me', '2026-12-11', 'monthly', '0.8'],
-            ['/about-us', '2026-10-28', 'monthly', '0.8'],
-            ['/locale', '2026-10-28', 'monthly', '0.7'],
-            ['/terms-of-service', '2026-10-28', 'monthly', '0.5'],
-            ['/privacy-policy', '2026-10-28', 'monthly', '0.5']
+            ['home', '2026-10-28', 'monthly', '1.0'],
+            ['solutions', '2026-10-28', 'monthly', '0.9'],
+            ['pricing', '2026-10-28', 'monthly', '0.9'],
+            ['contact', '2026-10-28', 'monthly', '0.8'],
+            ['notify-me', '2026-12-11', 'monthly', '0.8'],
+            ['about-us', '2026-10-28', 'monthly', '0.8'],
+            ['locale', '2026-10-28', 'monthly', '0.7'],
+            ['terms-of-service', '2026-10-28', 'monthly', '0.5'],
+            ['privacy-policy', '2026-10-28', 'monthly', '0.5'],
+            ['help', null, 'weekly', '0.7'],
         ];
-        $xml        = [];
-        foreach ($languages as $lang => $value) {
-            foreach ($main_pages as $page) {
-                $xml[] = [
-                    'loc'        => base_url($lang . $page[0]),
-                    'lastmod'    => $page[1],
-                    'changefreq' => $page[2],
-                    'priority'   => $page[3],
-                ];
+        // help sections and articles: the same addresses in every language (an untranslated one shows the English copy)
+        foreach (service('helpRepository')->navigation(config('App')->defaultLocale) as $section) {
+            $main_pages[] = ['help/' . $section['slug'], null, 'weekly', '0.6'];
+            foreach ($section['pages'] as $page) {
+                $main_pages[] = ['help/' . $section['slug'] . '/' . $page['slug'], null, 'weekly', '0.6'];
             }
         }
-        $final_xml = '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">';
-        foreach ($xml as $item) {
-            $final_xml .= '<url>';
-            foreach ($item as $key => $value) {
-                $final_xml .= '<' . $key . '>' . $value . '</' . $key . '>';
+        $xml = '<?xml version="1.0" encoding="UTF-8"?>'
+            . '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">';
+        foreach ($main_pages as [$path, $lastmod, $changefreq, $priority]) {
+            $alternates = '';
+            foreach ($languages as $lang => $value) {
+                $alternates .= '<xhtml:link rel="alternate" hreflang="' . esc($lang) . '" href="' . esc(base_url($lang . '/' . $path)) . '"/>';
             }
-            $final_xml .= '</url>';
+            $alternates .= '<xhtml:link rel="alternate" hreflang="x-default" href="' . esc(base_url($path)) . '"/>';
+            foreach ($languages as $lang => $value) {
+                $xml .= '<url><loc>' . esc(base_url($lang . '/' . $path)) . '</loc>'
+                    . ($lastmod !== null ? '<lastmod>' . $lastmod . '</lastmod>' : '')
+                    . '<changefreq>' . $changefreq . '</changefreq><priority>' . $priority . '</priority>'
+                    . $alternates . '</url>';
+            }
         }
-        $final_xml .= '</urlset>';
-        return $this->response->setXML($final_xml);
+        $xml .= '</urlset>';
+        return $this->response->setXML($xml);
     }
 
     /**
@@ -525,9 +536,9 @@ class Home extends BaseController
      */
     public function show404(): ResponseInterface|string
     {
-        $method       = $this->request->getMethod();
-        if ('post' == $method) {
-            return $this->response->setStatusCode(404)->setJSON(json_encode(['status' => 404, 'message' => 'Page not found.']));
+        // getMethod() is upper case since CodeIgniter 4.5; setJSON() encodes the array itself
+        if ('POST' === strtoupper($this->request->getMethod())) {
+            return $this->response->setStatusCode(404)->setJSON(['status' => 404, 'message' => 'Page not found.']);
         }
         // Work the locale out again: the {locale} routes also match an unknown first segment (e.g. /typo),
         // which resets the request to the default locale. The URL's locale wins, then the browser's language.

@@ -2,17 +2,17 @@
 
 namespace Config;
 
+use App\Filters\ForceHttps;
 use App\Filters\LocaleGuard;
+use App\Filters\SecureHeaders;
 use CodeIgniter\Config\Filters as BaseFilters;
 use CodeIgniter\Filters\Cors;
 use CodeIgniter\Filters\CSRF;
 use CodeIgniter\Filters\DebugToolbar;
-use CodeIgniter\Filters\ForceHTTPS;
 use CodeIgniter\Filters\Honeypot;
 use CodeIgniter\Filters\InvalidChars;
 use CodeIgniter\Filters\PageCache;
 use CodeIgniter\Filters\PerformanceMetrics;
-use CodeIgniter\Filters\SecureHeaders;
 
 class Filters extends BaseFilters
 {
@@ -30,9 +30,9 @@ class Filters extends BaseFilters
         'toolbar'       => DebugToolbar::class,
         'honeypot'      => Honeypot::class,
         'invalidchars'  => InvalidChars::class,
-        'secureheaders' => SecureHeaders::class,
+        'secureheaders' => SecureHeaders::class, // plus HSTS and a referrer policy for client/mart
         'cors'          => Cors::class,
-        'forcehttps'    => ForceHTTPS::class,
+        'forcehttps'    => ForceHttps::class, // 301 to https when App::$forceGlobalSecureRequests
         'pagecache'     => PageCache::class,
         'performance'   => PerformanceMetrics::class,
         'localeGuard'   => LocaleGuard::class,
@@ -80,7 +80,7 @@ class Filters extends BaseFilters
         ],
         'after' => [
             // 'honeypot',
-            // 'secureheaders',
+            'secureheaders', // X-Frame-Options, X-Content-Type-Options, Referrer-Policy… (OWASP secure headers)
         ],
     ];
 

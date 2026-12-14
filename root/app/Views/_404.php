@@ -4,8 +4,7 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title><?= lang('Meta.not-found.title') ?> | OtterNova</title>
-    <meta name="description" content="">
-    <meta name="keywords" content="">
+    <meta name="robots" content="noindex">
     <!-- Favicons -->
     <link href="<?= assets_url('img/logo.webp') ?>" rel="icon">
     <link href="<?= assets_url('img/logo.webp') ?>" rel="apple-touch-icon">
@@ -38,7 +37,7 @@
     * Author: BootstrapMade.com
     * License: https://bootstrapmade.com/license/
     ======================================================== -->
-    <script>
+    <script <?= csp_script_nonce() ?>>
         function applySystemTheme(e) {
             const isDark = e.matches;
             document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
@@ -60,7 +59,7 @@
 <body class="index-page">
 <div class="container">
     <section class="section text-center align-items-center justify-content-center mt-5 p-5">
-        <img src="<?= assets_url('img/website/not-found.webp')?>" alt="<?= lang('Meta.not-found.title') ?>" class="img-fluid under-construction-img" />
+        <img src="<?= assets_url('img/website/not-found.webp')?>" alt="" class="img-fluid under-construction-img" />
         <h1 class="pt-5 text-danger display-1">[404]</h1>
         <h2 class="text-danger">
             <?= lang('Meta.not-found.paragraph') ?>

@@ -12,6 +12,12 @@ $markdown  = $document['body'] ?? $fallback ?? '';
 $latest    = $versions[0]['version_label'] ?? null;
 $isLatest  = $document === null || $document['version_label'] === $latest;
 $pageUrl   = base_url($locale . '/' . $slug);
+// Rendered here rather than in the browser: search engines and visitors without JavaScript see the text, and no
+// script is loaded from a CDN. Raw HTML in the Markdown is escaped and unsafe links (javascript:…) dropped.
+$converter = new \League\CommonMark\GithubFlavoredMarkdownConverter(['html_input' => 'escape', 'allow_unsafe_links' => false, 'max_nesting_level' => 50]);
+$html      = (string) $converter->convert($markdown);
+// The page title is the page's only h1: a document with its own # title has its headings moved one level down
+$html      = ! str_contains($html, '<h1') ? $html : preg_replace_callback('#<(/?)h([1-5])\b#', static fn (array $m): string => '<' . $m[1] . 'h' . ($m[2] + 1), $html);
 ?>
 <?= $this->section('content') ?>
     <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img.webp') ?>);">
@@ -19,7 +25,6 @@ $pageUrl   = base_url($locale . '/' . $slug);
             <h1><?= lang('Meta.page-title.' . $slug) ?></h1>
         </div>
     </div>
-    <main class="main">
         <section id="content-section" class="starter-section section mt-5">
             <div class="container mt-5" data-aos="fade-up">
                 <div class="row">
@@ -34,8 +39,7 @@ $pageUrl   = base_url($locale . '/' . $slug);
                                 <?= lang('Legal.version', [esc($document['version_label']), esc(formatDate((string) $document['effective_from'], $locale))]) ?>
                             </p>
                         <?php endif ?>
-                        <script type="application/json" id="source"><?= json_encode($markdown, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_UNICODE) ?></script>
-                        <div id="markdown"></div>
+                        <div id="markdown"><?= $html ?></div>
                         <?php if (count($versions) > 1): ?>
                             <h2 class="h5 mt-5"><?= lang('Legal.all-versions') ?></h2>
                             <ul class="list-unstyled">
@@ -59,9 +63,4 @@ $pageUrl   = base_url($locale . '/' . $slug);
                 </div>
             </div>
         </section>
-    </main>
-    <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
-    <script>
-        document.getElementById('markdown').innerHTML = marked.parse(JSON.parse(document.getElementById('source').textContent));
-    </script>
 <?php $this->endSection() ?>

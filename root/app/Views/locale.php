@@ -71,7 +71,7 @@
                     </ul>
                 <?php endforeach; ?>
             </div>
-            <p class="locale-soon"><i class="bi bi-translate" aria-hidden="true"></i> <span id="typing-target" class="locale-typing" data-text="<?= esc(implode(';', $soon), 'attr') ?>" data-lang="<?= esc(implode(';', array_keys($soon)), 'attr') ?>"></span></p>
+            <p class="locale-soon"><i class="bi bi-translate" aria-hidden="true"></i> <span class="visually-hidden"><?= lang('Meta.more-languages-soon') ?></span><span id="typing-target" class="locale-typing" aria-hidden="true" data-text="<?= esc(implode(';', $soon), 'attr') ?>" data-lang="<?= esc(implode(';', array_keys($soon)), 'attr') ?>"></span></p>
         </div>
     </section>
     <script src="<?= assets_url('themes/www/js/typeText.js') ?>"></script>

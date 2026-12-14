@@ -6,18 +6,37 @@
     <?php
     // A page may set its own title and description (help articles do); otherwise they come from Meta.<key>.<slug>
     $metaTitle       = isset($pageTitle) ? esc($pageTitle) : lang('Meta.page-title.' . $slug);
-    $metaDescription = isset($pageDescription) ? esc($pageDescription, 'attr') : lang('Meta.description.' . $slug);
+    $metaDescription = isset($pageDescription) ? esc($pageDescription) : lang('Meta.description.' . $slug);
+    $languages = listSupportedLanguages();
+    // Current path without the leading locale segment, so switching language keeps the user on the same page.
+    // A page may name its own path ($canonicalPath) when several addresses show the same content (/pricing/TH).
+    $segments  = service('uri')->getSegments();
+    $hasLocale = !empty($segments) && array_key_exists($segments[0], $languages);
+    if ($hasLocale) {
+        array_shift($segments);
+    }
+    $url_part = $canonicalPath ?? (!empty($segments) ? implode('/', $segments) : ($uri ?? $slug));
+    // One address per page and language: /th/ and /th/home are the same page, as are / and /home
+    $canonicalUrl = base_url(($hasLocale ? $locale . '/' : '') . $url_part);
     ?>
     <title><?= $metaTitle ?> | <?= lang('Meta.site-title') ?></title>
     <meta name="description" content="<?= $metaDescription ?>">
-    <meta name="keywords" content="<?= lang('Meta.keywords.' . $slug) ?>">
+    <meta name="keywords" content="<?= esc(lang('Meta.keywords.' . $slug)) ?>">
     <meta name="author" content="OtterNova Team">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="<?= esc($robots ?? 'index, follow') ?>">
     <meta property="og:title" content="<?= $metaTitle ?> | <?= lang('Meta.site-title') ?>">
     <meta property="og:description" content="<?= $metaDescription ?>">
-    <meta property="og:image" content="<?= assets_url('img/otternova-greeting.webp') ?>">
-    <meta property="og:url" content="<?= current_url() ?>">
-    <meta property="og:type" content="website" />
+    <?php /* JPEG, not WebP: some link previews (older Facebook, LinkedIn, chat apps) do not read WebP */ ?>
+    <meta property="og:image" content="<?= esc(assets_url('img/otternova-greeting.jpg')) ?>">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="1024">
+    <meta property="og:image:alt" content="<?= esc(lang('Meta.site-title')) ?>">
+    <meta property="og:url" content="<?= esc($canonicalUrl) ?>">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="<?= esc(lang('Meta.site-title')) ?>">
+    <meta property="og:locale" content="<?= esc(['en-US' => 'en_US', 'id' => 'id_ID', 'ja' => 'ja_JP', 'ko' => 'ko_KR', 'ms' => 'ms_MY', 'th' => 'th_TH', 'zh-TW' => 'zh_TW', 'zh-SG' => 'zh_SG'][$locale] ?? 'en_US') ?>">
+    <meta name="twitter:card" content="summary"><?php /* the image is square; the large card crops to 2:1 */ ?>
     <link href="<?= assets_url() ?>" rel="preconnect">
     <!-- Favicons -->
     <link href="<?= assets_url('img/logo.webp') ?>" rel="icon">
@@ -49,22 +68,19 @@
     <link href="<?= assets_url('themes/www/css/main.css') ?>" rel="stylesheet">
     <style>
         :root {<?php foreach ($css as $key => $values) : ?><?= $key . ': ' . $values ?>;<?php endforeach; ?>}
+        /* The site name in the header is not a heading: each page has its own h1 */
+        .header .logo .sitename { font-size: 30px; margin: 0; font-weight: 700; color: var(--heading-color); line-height: 1; }
+        .header .logo .sitename img { height: 26px; width: auto; max-height: none; margin-right: 0; }
+        .mobile-nav-toggle { background: none; border: 0; padding: 0; }
+        .skip-link { position: absolute; left: 1rem; top: -100px; z-index: 100001; padding: .5rem 1rem; background: var(--surface-color, #fff); color: var(--default-color, #000); }
+        .skip-link:focus { top: 1rem; }
     </style>
     <!-- Link Languages -->
-    <?php
-    $languages = listSupportedLanguages();
-    // Current path without the leading locale segment, so switching language keeps the user on the same page
-    $segments = service('uri')->getSegments();
-    if (!empty($segments) && array_key_exists($segments[0], $languages)) {
-        array_shift($segments);
-    }
-    $url_part = !empty($segments) ? implode('/', $segments) : ($uri ?? $slug);
-    ?>
     <?php foreach ($languages as $key => $value): ?>
-        <link rel="alternate" hreflang="<?= $key ?>" href="<?= base_url($key . '/' . $url_part) ?>">
+        <link rel="alternate" hreflang="<?= esc($key) ?>" href="<?= esc(base_url($key . '/' . $url_part)) ?>">
     <?php endforeach; ?>
-    <link rel="alternate" hreflang="x-default" href="<?= base_url($url_part) ?>">
-    <link rel="canonical" href="<?= current_url() ?>">
+    <link rel="alternate" hreflang="x-default" href="<?= esc(base_url($url_part)) ?>">
+    <link rel="canonical" href="<?= esc($canonicalUrl) ?>">
     <!-- =======================================================
     * Template Name: Passion
     * Template URL: https://bootstrapmade.com/passion-bootstrap-template/
@@ -72,15 +88,15 @@
     * Author: BootstrapMade.com
     * License: https://bootstrapmade.com/license/
     ======================================================== -->
-    <script>
+    <script <?= csp_script_nonce() ?>>
         (function () {
             const COOKIE_NAME = 'theme';
             const COOKIE_DAYS = 365;
             const root = document.documentElement;
             const media = window.matchMedia('(prefers-color-scheme: dark)');
             const ICONS = {
-                light: '<i class="bi bi-brightness-high ms-0"></i>',
-                dark: '<i class="bi bi-moon ms-0"></i>',
+                light: '<i class="bi bi-brightness-high ms-0" aria-hidden="true"></i>',
+                dark: '<i class="bi bi-moon ms-0" aria-hidden="true"></i>',
             };
             function getCookie(name) {
                 const match = document.cookie.split('; ').find((row) => row.startsWith(name + '='));
@@ -103,7 +119,8 @@
                 return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
             }
             // Called by the button: toggles the mode and stores the choice in the cookie
-            function toggleTheme() {
+            function toggleTheme(event) {
+                event.preventDefault(); // the button is a link (styled as one in the menu): stay where we are
                 const next = getCurrentTheme() === 'dark' ? 'light' : 'dark';
                 applyTheme(next);
                 setCookie(COOKIE_NAME, next, COOKIE_DAYS);
@@ -114,6 +131,7 @@
                 const button = document.getElementById('theme-toggle');
                 if (button) {
                     button.addEventListener('click', toggleTheme);
+                    button.addEventListener('keydown', (e) => { if (e.key === ' ') { toggleTheme(e); } });
                 }
                 // Follow live OS/browser changes only while the user hasn't chosen manually
                 media.addEventListener('change', (e) => {
@@ -131,6 +149,7 @@
     </script>
 </head>
 <body class="index-page lang-<?= strtolower($locale) ?>">
+<a class="skip-link" href="#main-content"><?= lang('Meta.skip-to-content') ?></a>
 <header id="header" class="header fixed-top">
     <?php /* <div class="topbar d-flex align-items-center dark-background">
         <div class="container d-flex justify-content-center justify-content-md-between">
@@ -156,7 +175,7 @@
             <a href="<?= base_url($locale . '/notify-me') ?>"><?= lang('Meta.beta-bar.text') ?> <i class="bi bi-arrow-right"></i></a>
             <button type="button" id="beta-bar-close" aria-label="<?= lang('Meta.beta-bar.close') ?>" title="<?= lang('Meta.beta-bar.close') ?>"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
         </div>
-        <script>
+        <script <?= csp_script_nonce() ?>>
             // Closed for 30 days
             document.getElementById('beta-bar-close').addEventListener('click', function () {
                 document.cookie = 'beta_bar_closed=1; max-age=' + 30 * 24 * 60 * 60 + '; path=/; SameSite=Lax';
@@ -164,12 +183,12 @@
             });
         </script>
     <?php endif; ?>
-    <div class="branding d-flex align-items-cente">
+    <div class="branding d-flex align-items-center">
         <div class="container position-relative d-flex align-items-center justify-content-between">
             <a href="<?= base_url($locale . '/home') ?>" class="logo d-flex align-items-center">
                 <?php $festiveLogo = trim((string) env('FESTIVE_LOGO')); // empty: the usual logo ?>
                 <img src="<?= assets_url($festiveLogo !== '' ? 'img/festive-logos/' . $festiveLogo . '.webp' : 'img/logo-dark.webp') ?>" alt="">
-                <h1 class="sitename"><img src="<?= assets_url('img/otternova-text-logo-white.webp') ?>" alt="<?= esc(lang('Meta.site-title'), 'attr') ?>" width="2000" height="400"></h1>
+                <span class="sitename"><img src="<?= assets_url('img/otternova-text-logo-white.webp') ?>" alt="<?= esc(lang('Meta.site-title')) ?>" width="2000" height="400"></span>
             </a>
             <nav id="navmenu" class="navmenu">
                 <ul>
@@ -201,14 +220,14 @@
                             <li><a href="<?= base_url($locale . '/locale') ?>"><?= lang('Meta.page-title.locale') ?></a></li>
                         </ul>
                     </li>
-                    <li><a href="#" id="theme-toggle" class="ms-0" aria-label="<?= lang('Meta.toggle-mode') ?>" title="<?= lang('Meta.mode') ?>"></a></li>
+                    <li><a href="#" id="theme-toggle" class="ms-0" role="button" aria-label="<?= lang('Meta.toggle-mode') ?>" title="<?= lang('Meta.mode') ?>"></a></li>
                 </ul>
-                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+                <button type="button" class="mobile-nav-toggle d-xl-none bi bi-list" aria-label="<?= esc(lang('Meta.open-menu')) ?>" aria-controls="navmenu" aria-expanded="false"></button>
             </nav>
         </div>
     </div>
 </header>
-<main class="main">
+<main class="main" id="main-content" tabindex="-1">
     <?= $this->renderSection('content') ?>
 </main>
 <footer id="footer" class="footer position-relative dark-background">
@@ -223,14 +242,14 @@
                     <?php
                     foreach ($social as $key => $value) {
                         if (!empty($value)) {
-                            echo '<a href="' . $value . '" class="' . $key . '"><i class="bi bi-' . $key . '"></i></a>';
+                            echo '<a href="' . esc($value) . '" class="' . $key . '" aria-label="' . esc(lang('Contact.social-media.' . $key)) . '"><i class="bi bi-' . $key . '" aria-hidden="true"></i></a>';
                         }
                     }
                     ?>
                 </div>
             </div>
             <div class="col-lg-2 col-6 footer-links">
-                <h4><?= lang('Meta.useful-links') ?></h4>
+                <h2><?= lang('Meta.useful-links') ?></h2>
                 <ul>
                     <li><a href="<?= base_url($locale . '/home') ?>"><?= lang('Meta.page-title.home') ?></a></li>
                     <li><a href="<?= base_url($locale . '/solutions') ?>"><?= lang('Meta.page-title.solutions') ?></a></li>
@@ -242,15 +261,15 @@
                 </ul>
             </div>
             <div class="col-lg-2 col-6 footer-links">
-                <h4><?= lang('Meta.links.other-links') ?></h4>
+                <h2><?= lang('Meta.links.other-links') ?></h2>
                 <ul>
-                    <li><a href="<?= getenv('LINK_CLIENT') ?>"><?= lang('Meta.links.client') ?></a></li>
-                    <li><a href="<?= getenv('LINK_MART') ?>"><?= lang('Meta.links.marketplace') ?></a></li>
+                    <li><a href="<?= esc(getenv('LINK_CLIENT')) ?>"><?= lang('Meta.links.client') ?></a></li>
+                    <li><a href="<?= esc(getenv('LINK_MART')) ?>"><?= lang('Meta.links.marketplace') ?></a></li>
                 </ul>
             </div>
             <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
-                <h4><?= lang('Meta.page-title.contact') ?></h4>
-                <p><i class="bi bi-envelope"></i> <span><a href="mailto:<?= getenv('OTTER_EMAIL') ?>"><?= getenv('OTTER_EMAIL') ?></a></span></p>
+                <h2><?= lang('Meta.page-title.contact') ?></h2>
+                <p><i class="bi bi-envelope" aria-hidden="true"></i> <span><a href="mailto:<?= esc(getenv('OTTER_EMAIL')) ?>"><?= esc(getenv('OTTER_EMAIL')) ?></a></span></p>
             </div>
         </div>
     </div>
@@ -264,9 +283,9 @@
     </div>
 </footer>
 <!-- Scroll Top -->
-<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="<?= esc(lang('Meta.scroll-top')) ?>"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 <!-- Preloader -->
-<div id="preloader">
+<div id="preloader" aria-hidden="true">
     <div></div>
     <div></div>
     <div></div>
@@ -280,7 +299,14 @@
 <script src="<?= assets_url('vendor/swiper11.2.10/swiper-bundle.min.js') ?>"></script>
 <script src="<?= assets_url('vendor/imagesloaded/imagesloaded.pkgd.min.js') ?>"></script>
 <script src="<?= assets_url('vendor/isotope-layout3.0.6/isotope.pkgd.min.js') ?>"></script>
-<script>AOS.init({duration: 600, easing: "ease-in-out", once: true});</script>
+<script <?= csp_script_nonce() ?>>
+    // Honour reduced-motion settings: no scroll animations then
+    AOS.init({duration: 600, easing: "ease-in-out", once: true, disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches});
+    // Tell screen readers whether the mobile menu is open (main.js toggles the body class)
+    document.querySelector('.mobile-nav-toggle')?.addEventListener('click', function () {
+        setTimeout(() => this.setAttribute('aria-expanded', document.body.classList.contains('mobile-nav-active') ? 'true' : 'false'));
+    });
+</script>
 <!-- Main JS File -->
 <script src="<?= assets_url('themes/www/js/main.js') ?>"></script>
 <!-- Cookie notice, and the visitor tracker once agreed to -->

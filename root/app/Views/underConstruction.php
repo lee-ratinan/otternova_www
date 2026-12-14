@@ -38,7 +38,7 @@
     * Author: BootstrapMade.com
     * License: https://bootstrapmade.com/license/
     ======================================================== -->
-    <script>
+    <script <?= csp_script_nonce() ?>>
         function applySystemTheme(e) {
             const isDark = e.matches;
             document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');

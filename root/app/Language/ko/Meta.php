@@ -1,5 +1,6 @@
 <?php
 return [
+    'more-languages-soon' => '더 많은 언어가 곧 추가됩니다!',
     'site-title'              => '오터노바',
     'change-language'         => '언어 변경',
     'page-title'              => [
@@ -21,7 +22,7 @@ return [
         'about-us'         => 'OtterNova를 만드는 팀을 소개합니다. 동남아시아의 로컬 팀으로서 소상공인이 AI로 쉽고 저렴하게 온라인을 시작할 수 있도록 돕고 있습니다.',
         'contact'          => 'OtterNova에 대해 궁금한 점이 있으신가요? 저희 팀에 문의하거나 상담을 신청해 플랫폼이 비즈니스에 어떤 도움이 되는지 알아보세요.',
         'notify-me'        => 'OtterNova는 현재 베타 테스트 중입니다. 이메일 주소를 남겨 주시면 가입이 시작되는 대로 알려 드리겠습니다.',
-        'change-language'  => 'OtterNova에서 사용할 언어를 선택하고, 원하는 언어로 웹사이트, 요금제, 서비스를 둘러보세요.',
+        'locale'           => 'OtterNova에서 사용할 언어를 선택하고, 원하는 언어로 웹사이트, 요금제, 서비스를 둘러보세요.',
         'terms-of-service' => '웹사이트 빌더, 서비스 예약, 상품 판매 기능을 포함해 OtterNova 플랫폼을 이용할 때 적용되는 약관을 확인하세요.',
         'privacy-policy'   => '웹사이트와 플랫폼 서비스를 이용할 때 OtterNova가 개인정보를 어떻게 수집, 이용, 보호하는지 알아보세요.',
         'help'           => 'OtterNova에서 비즈니스를 설정하고 운영하기 위한 단계별 가이드: 웹사이트, 예약, 상품, 결제, 요금제.',
@@ -33,7 +34,7 @@ return [
         'about-us'         => 'OtterNova 소개, OtterNova 팀, 경영진, 동남아시아, 소상공인 기술, AI 플랫폼, 온라인 존재감',
         'contact'          => 'OtterNova 문의, 고객 지원, 비즈니스 상담, 상담 신청, 도움 받기, 팀과 상담하기',
         'notify-me'        => 'OtterNova 출시, OtterNova 베타, 출시 알림, 알림 신청, 회원가입',
-        'change-language'  => '언어 변경, 언어 설정, 한국어, 영어, OtterNova',
+        'locale'           => '언어 변경, 언어 설정, 한국어, 영어, OtterNova',
         'terms-of-service' => '서비스 이용약관, 이용약관, 사용자 약관, 플랫폼 약관, OtterNova 약관',
         'privacy-policy'   => '개인정보 처리방침, 데이터 보호, 개인정보, 데이터 프라이버시, OtterNova 개인정보',
         'help'           => 'OtterNova 도움말, 고객센터, 사용자 가이드, 사용법, 튜토리얼, 시작하기, 자주 묻는 질문',
@@ -50,6 +51,9 @@ return [
     ],
     'useful-links'            => '유용한 링크',
     'site-footer-description' => '<b>더 스마트한 비즈니스, 더 쉬운 성장.</b><br/>믿을 수 있는 차세대 비즈니스 솔루션.',
+    'open-menu'               => '메뉴 열기',
+    'scroll-top'              => '맨 위로',
+    'skip-to-content'         => '본문으로 건너뛰기',
     'toggle-mode'             => '다크/라이트 모드 전환',
     'mode'                    => '모드',
     'links'                   => [

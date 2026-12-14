@@ -1,5 +1,6 @@
 <?php
 return [
+    'more-languages-soon' => 'More languages coming soon!',
     'site-title'              => 'OtterNova',
     'change-language'         => 'Change Language',
     'page-title'              => [
@@ -21,7 +22,7 @@ return [
         'about-us'         => 'Meet the team behind OtterNova, a local team in Southeast Asia making it easy and affordable for small businesses to get online with AI.',
         'contact'          => 'Have questions about OtterNova? Get in touch with our team or request a consultation to see how our platform can support your business.',
         'notify-me'        => 'OtterNova is in beta testing. Leave your email address and we will let you know as soon as sign-ups open.',
-        'change-language'  => 'Choose your preferred language for OtterNova and browse our website, plans, and services in the language of your choice.',
+        'locale'           => 'Choose your preferred language for OtterNova and browse our website, plans, and services in the language of your choice.',
         'terms-of-service' => 'Read the terms that apply when you use OtterNova’s platform, including the website builder, service booking, and product-selling features.',
         'privacy-policy'   => 'Learn how OtterNova collects, uses, and protects your personal information when you use our website and platform services.',
         'help'           => 'Step-by-step guides to setting up and running your business on OtterNova: your website, bookings, products, payments and plans.',
@@ -33,7 +34,7 @@ return [
         'about-us'         => 'about OtterNova, OtterNova team, leadership team, Southeast Asia, small business technology, AI platform, online presence',
         'contact'          => 'contact OtterNova, customer support, business consultation, request a consultation, get help, talk to our team',
         'notify-me'        => 'OtterNova launch, OtterNova beta, notify me, launch notification, early interest, sign up',
-        'change-language'  => 'change language, language settings, English, Thai, OtterNova',
+        'locale'           => 'change language, language settings, English, Thai, OtterNova',
         'terms-of-service' => 'terms of service, terms and conditions, user agreement, platform terms, OtterNova terms',
         'privacy-policy'   => 'privacy policy, data protection, personal data, data privacy, OtterNova privacy',
         'help'           => 'OtterNova help, help center, user guide, how to, tutorials, getting started, FAQ',
@@ -50,6 +51,9 @@ return [
     ],
     'useful-links'            => 'Useful Links',
     'site-footer-description' => '<b>Smarter business. Simpler growth.</b><br/>Next-gen business solutions that you can trust.',
+    'open-menu'               => 'Open menu',
+    'scroll-top'              => 'Back to top',
+    'skip-to-content'         => 'Skip to main content',
     'toggle-mode'             => 'Toggle dark/light mode',
     'mode'                    => 'Mode',
     'links'                   => [
