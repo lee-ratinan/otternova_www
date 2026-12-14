@@ -87,6 +87,8 @@ if (!function_exists("listLanguagesByCountry")) {
             $result[$country] = [
                 'name'      => $translated ? lang('Locales.country.' . $country) : ('GLOBAL' === $country ? 'Global' : $countries[$country]),
                 'flag'      => 'GLOBAL' === $country ? null : strtolower($country),
+                // Locale of the native country name, so it gets that locale's font (null: page font)
+                'lang'      => $translated ? null : (['TH' => 'th', 'TW' => 'zh-TW', 'JP' => 'ja', 'KR' => 'ko'][$country] ?? null),
                 'languages' => array_combine($codes, array_map(fn($c) => $translated ? lang('Locales.language.' . $c) : $names[$c], $codes)),
             ];
         }
@@ -949,5 +951,65 @@ if (!function_exists('listTypefaces')) {
             ]
         ];
         return $fonts[$locale] ?? $fonts['en-US'];
+    }
+}
+if (!function_exists('localeNavFontSubset')) {
+    /**
+     * Fonts for text in other locales' scripts on a page that mixes languages (the locale page).
+     * Each locale's --nav-font is requested with Google Fonts' `text=` option, so only the glyphs
+     * actually shown are downloaded (a few KB) instead of the whole font.
+     * @param string $currentLocale the page's locale (its fonts are already loaded in full)
+     * @param array<string, string> $textsByLocale locale code => all text shown in that locale
+     * @param string $oswaldSelector optional elements (inside .locale-v2) set in Oswald first; characters Oswald
+     *                               lacks fall back to the font of the element's lang, then the page's --nav-font
+     * @param string $oswaldText all text shown in those elements
+     * @return array{url: ?string, css: string} stylesheet URL (null if nothing to load) and CSS rules keyed on [lang]
+     */
+    function localeNavFontSubset(string $currentLocale, array $textsByLocale, string $oswaldSelector = '', string $oswaldText = ''): array
+    {
+        // Google Fonts query for each locale's --nav-font (see listTypefaces() and the font links in _layout.php)
+        $sources = [
+            'en-US' => ['Oswald', 'Oswald:wght@400;700'],
+            'th'    => ['Prompt', 'Prompt:wght@400;700'],
+            'ja'    => ['M PLUS Rounded 1c', 'M+PLUS+Rounded+1c:wght@400;700'],
+            'ko'    => ['Chiron GoRound TC', 'Chiron+GoRound+TC:wght@400;700'],
+            'zh-TW' => ['Chiron GoRound TC', 'Chiron+GoRound+TC:wght@400;700'],
+            'zh-SG' => ['Noto Sans SC', 'Noto+Sans+SC:wght@400;700'],
+        ];
+        $current  = $sources[$currentLocale] ?? $sources['en-US'];
+        $families = [];
+        $chars    = '';
+        $css      = '';
+        $load     = function (array $source, string $text) use ($current, &$families, &$chars): void {
+            if ($source[0] !== $current[0]) { // the page's own font is already loaded in full
+                $families[$source[1]] = true;
+                $chars               .= $text;
+            }
+        };
+        foreach ($textsByLocale as $locale => $text) {
+            $source = $sources[$locale] ?? $sources['en-US'];
+            $load($source, $text);
+            if ($source[0] !== $current[0]) {
+                $css .= sprintf('.locale-v2 [lang="%s"]{font-family:"%s",var(--nav-font)}', $locale, $source[0]);
+            }
+        }
+        if ('' !== $oswaldSelector) {
+            $load($sources['en-US'], $oswaldText);
+            $css .= sprintf('.locale-v2 %s{font-family:"Oswald",var(--nav-font)}', $oswaldSelector);
+            foreach ($sources as $locale => [$family]) {
+                if ('Oswald' !== $family) {
+                    // More specific than the [lang] rule above, so Oswald stays first
+                    $css .= sprintf('.locale-v2 %s[lang="%s"]{font-family:"Oswald","%s",var(--nav-font)}', $oswaldSelector, $locale, $family);
+                }
+            }
+        }
+        if (empty($families)) {
+            return ['url' => null, 'css' => $css];
+        }
+        // One request for every family; text= is the de-duplicated set of characters needed
+        $unique = implode('', array_unique(mb_str_split($chars)));
+        $url    = 'https://fonts.googleapis.com/css2?family=' . implode('&family=', array_keys($families))
+            . '&text=' . rawurlencode($unique) . '&display=swap';
+        return ['url' => $url, 'css' => $css];
     }
 }
