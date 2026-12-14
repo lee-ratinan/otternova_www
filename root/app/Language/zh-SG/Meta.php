@@ -57,6 +57,11 @@ return [
         'client'      => '客户系统',
         'marketplace' => '商城',
     ],
+    'region'                  => [
+        'global'         => '全球',
+        'southeast-asia' => '东南亚',
+        'east-asia'      => '东亚',
+    ],
     'coming-soon'             => [
         'title'     => '即将推出',
         'paragraph' => '我们的水獭们正在努力为您打造出色的产品！'

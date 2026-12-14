@@ -13,38 +13,38 @@
     </div>
     <section class="section light-background locale-v2">
         <div class="container">
-            <div class="row g-3 g-md-4 justify-content-center locale-grid">
-                <?php $i = 0; ?>
-                <?php foreach ($supported as $languageCode) : ?>
-                    <?php
-                    $flag      = ['ja' => 'jp', 'ms' => 'my', 'ko' => 'kr'][$languageCode] ?? substr($languageCode, -2);
-                    $label     = $helper[$languageCode];
-                    $native    = $label;
-                    $english   = '';
-                    if (preg_match('/^(.+?)\s*\((.+)\)$/u', $label, $m)) {
-                        $native  = $m[1];
-                        $english = $m[2];
-                    }
-                    $isCurrent = ($languageCode === $locale);
-                    ?>
-                    <div class="col-lg-4 col-sm-6" data-aos="fade-up" data-aos-duration="<?= 600 + ($i++ * 100) ?>">
-                        <a class="locale-card<?= $isCurrent ? ' is-current' : '' ?>" href="<?= base_url($languageCode . '/home') ?>" lang="<?= esc($languageCode, 'attr') ?>" hreflang="<?= esc($languageCode, 'attr') ?>"<?= $isCurrent ? ' aria-current="true"' : '' ?>>
-                            <i class="locale-flag fi fis fi-<?= strtolower($flag) ?>" aria-hidden="true"></i>
-                            <span class="locale-name">
-                                <span class="locale-native"><?= esc($native) ?></span>
-                                <?php if ($english !== '') : ?>
-                                    <span class="locale-english"><?= esc($english) ?></span>
-                                <?php endif; ?>
-                            </span>
-                            <span class="locale-arrow" aria-hidden="true"><i class="bi bi-<?= $isCurrent ? 'check-lg' : 'arrow-right' ?>"></i></span>
-                        </a>
-                    </div>
+            <?php
+            // Global first, then each region from splitCountryListByRegion()
+            $groups = ['global' => ['GLOBAL']] + splitCountryListByRegion();
+            ?>
+            <div class="locale-regions" data-aos="fade-up" data-aos-duration="600">
+                <?php foreach ($groups as $region => $codes) : ?>
+                    <h2 class="locale-region"><?= lang('Meta.region.' . $region) ?></h2>
+                    <ul class="locale-list">
+                        <?php foreach ($codes as $countryCode) : ?>
+                            <?php if (!isset($countries[$countryCode])) continue; ?>
+                            <?php $country = $countries[$countryCode]; ?>
+                            <li class="locale-row">
+                                <span class="locale-country">
+                                    <?php if (null === $country['flag']) : ?>
+                                        <i class="locale-flag locale-globe bi bi-globe" aria-hidden="true"></i>
+                                    <?php else : ?>
+                                        <i class="locale-flag fi fis fi-<?= $country['flag'] ?>" aria-hidden="true"></i>
+                                    <?php endif; ?>
+                                    <?= esc($country['name']) ?>
+                                </span>
+                                <span class="locale-langs">
+                                    <?php foreach ($country['languages'] as $code => $name) : ?>
+                                        <?php $isCurrent = ($code === $locale); ?>
+                                        <a class="locale-lang<?= $isCurrent ? ' is-current' : '' ?>" href="<?= base_url($code . '/home') ?>" lang="<?= esc($code, 'attr') ?>" hreflang="<?= esc($code, 'attr') ?>"<?= $isCurrent ? ' aria-current="true"' : '' ?>><?= esc($name) ?></a>
+                                    <?php endforeach; ?>
+                                </span>
+                            </li>
+                        <?php endforeach; ?>
+                    </ul>
                 <?php endforeach; ?>
             </div>
-            <div class="locale-soon" data-aos="fade-up" data-aos-duration="1000">
-                <div class="locale-soon-icon" aria-hidden="true"><i class="bi bi-translate"></i></div>
-                <h2 id="typing-target" class="locale-typing" data-text="More languages coming soon!;近日、対応言語がさらに増えます！;Lebih banyak bahasa segera hadir!;即將支援更多語言！;Lebih banyak pilihan bahasa bakal menyusul!"></h2>
-            </div>
+            <p class="locale-soon"><i class="bi bi-translate" aria-hidden="true"></i> <span id="typing-target" class="locale-typing" data-text="More languages coming soon!;近日、対応言語がさらに増えます！;Lebih banyak bahasa segera hadir!;即將支援更多語言！;Lebih banyak pilihan bahasa bakal menyusul!"></span></p>
         </div>
     </section>
     <script src="<?= assets_url('themes/www/js/typeText.js') ?>"></script>

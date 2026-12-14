@@ -298,8 +298,7 @@ class Home extends BaseController
             'locale'    => $locale,
             'css'    => listTypefaces($locale),
             'slug'      => 'locale',
-            'supported' => config('App')->supportedLocales ?? ['en'],
-            'helper'    => listSupportedLanguages()
+            'countries' => listLanguagesByCountry()
         ];
         return view('locale', $data);
     }

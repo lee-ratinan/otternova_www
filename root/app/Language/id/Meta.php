@@ -57,6 +57,11 @@ return [
         'client'      => 'Sistem Klien',
         'marketplace' => 'Marketplace',
     ],
+    'region'                  => [
+        'global'         => 'Global',
+        'southeast-asia' => 'Asia Tenggara',
+        'east-asia'      => 'Asia Timur',
+    ],
     'coming-soon'             => [
         'title'     => 'Segera Hadir',
         'paragraph' => 'Para otter kami sedang bekerja keras untuk menghadirkan produk terbaik untuk Anda!'

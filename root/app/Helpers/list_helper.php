@@ -50,6 +50,48 @@ if (!function_exists("listSupportedLanguages")) {
         ];
     }
 }
+if (!function_exists("listLanguagesByCountry")) {
+    /**
+     * Languages the user can pick, grouped by country (used by the language dropdown and the locale page).
+     * 'flag' is a flag-icons code; null means the bi-globe icon.
+     * @return array<string, array{name: string, flag: ?string, languages: array<string, string>}>
+     */
+    function listLanguagesByCountry(): array
+    {
+        $countries = listSupportedCountries();
+        $names     = [
+            'en-US' => 'English',
+            'id'    => 'Bahasa Indonesia',
+            'ms'    => 'Bahasa Malaysia',
+            'zh-SG' => '华语',
+            'th'    => 'ภาษาไทย',
+            'zh-TW' => '國語',
+            'ja'    => '日本語',
+            'ko'    => '한국어',
+        ];
+        $map = [
+            'GLOBAL' => ['en-US'],
+            'ID'     => ['id', 'en-US'],
+            'MY'     => ['ms', 'en-US'],
+            'PH'     => ['en-US'],
+            'SG'     => ['en-US', 'zh-SG', 'ms'],
+            'VN'     => ['en-US'],
+            'TH'     => ['th', 'en-US'],
+            'TW'     => ['zh-TW', 'en-US'],
+            'JP'     => ['ja', 'en-US'],
+            'KR'     => ['ko', 'en-US'],
+        ];
+        $result = [];
+        foreach ($map as $country => $codes) {
+            $result[$country] = [
+                'name'      => 'GLOBAL' === $country ? 'Global' : $countries[$country],
+                'flag'      => 'GLOBAL' === $country ? null : strtolower($country),
+                'languages' => array_combine($codes, array_map(fn($c) => $names[$c], $codes)),
+            ];
+        }
+        return $result;
+    }
+}
 if (!function_exists("listLanguages")) {
     /**
      * List all languages
@@ -107,8 +149,8 @@ if (!function_exists("splitCountryListByRegion")) {
     function splitCountryListByRegion(): array
     {
         return [
-            "Southeast Asia" => ["ID", "MY", "PH", "SG", "TH", "VN",],
-            "East Asia"      => ["JP", "KR", "TW",],
+            "southeast-asia" => ["ID", "MY", "PH", "SG", "TH", "VN",],
+            "east-asia"      => ["JP", "KR", "TW",],
         ];
     }
 }

@@ -180,13 +180,24 @@
                     <li><a href="<?= base_url($locale . '/help') ?>" <?= ('help' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.help') ?></a></li>
                     <li><a href="<?= base_url($locale . '/contact') ?>" <?= ('contact' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.contact') ?></a></li>
                     <li class="dropdown"><a href="<?= base_url($locale . '/locale') ?>"><span><?= lang('Meta.change-language') ?></span> <i class="bi bi-translate toggle-dropdown"></i></a>
-                        <ul>
-                            <?php
-                            foreach ($languages as $key => $value) {
-                                $flag = ['ja' => 'jp', 'ms' => 'my', 'ko' => 'kr'][$key] ?? strtolower(substr($key, -2));
-                                echo '<li><a href="' . base_url($key . '/' . $url_part) . '">' . $value . ' <span class="fi fi-' . $flag . '"></i></a></li>';
-                            }
-                            ?>
+                        <ul class="lang-menu">
+                            <?php foreach (listLanguagesByCountry() as $country): ?>
+                                <li class="lang-menu-row">
+                                    <span class="lang-menu-country">
+                                        <?php if (null === $country['flag']): ?>
+                                            <i class="bi bi-globe" aria-hidden="true"></i>
+                                        <?php else: ?>
+                                            <span class="fi fi-<?= $country['flag'] ?>" aria-hidden="true"></span>
+                                        <?php endif; ?>
+                                        <?= esc($country['name']) ?>
+                                    </span>
+                                    <span class="lang-menu-langs">
+                                        <?php foreach ($country['languages'] as $code => $name): ?>
+                                            <a href="<?= base_url($code . '/' . $url_part) ?>" lang="<?= $code ?>" hreflang="<?= $code ?>"<?= $code === $locale ? ' class="is-current" aria-current="true"' : '' ?>><?= esc($name) ?></a>
+                                        <?php endforeach; ?>
+                                    </span>
+                                </li>
+                            <?php endforeach; ?>
                             <li><a href="<?= base_url($locale . '/locale') ?>"><?= lang('Meta.page-title.locale') ?></a></li>
                         </ul>
                     </li>

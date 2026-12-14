@@ -57,6 +57,11 @@ return [
         'client'      => 'クライアントシステム',
         'marketplace' => 'マーケットプレイス',
     ],
+    'region'                  => [
+        'global'         => 'グローバル',
+        'southeast-asia' => '東南アジア',
+        'east-asia'      => '東アジア',
+    ],
     'coming-soon'             => [
         'title'     => '近日公開',
         'paragraph' => 'カワウソたちが素敵なプロダクトをお届けするために一生懸命がんばっています！'

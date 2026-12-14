@@ -57,6 +57,11 @@ return [
         'client'      => '客戶系統',
         'marketplace' => '市集',
     ],
+    'region'                  => [
+        'global'         => '全球',
+        'southeast-asia' => '東南亞',
+        'east-asia'      => '東亞',
+    ],
     'coming-soon'             => [
         'title'     => '即將推出',
         'paragraph' => '我們的水獺們正在努力為您打造超棒的產品！'

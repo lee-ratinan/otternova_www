@@ -57,6 +57,11 @@ return [
         'client'      => 'Sistem Pelanggan',
         'marketplace' => 'Pasaran',
     ],
+    'region'                  => [
+        'global'         => 'Global',
+        'southeast-asia' => 'Asia Tenggara',
+        'east-asia'      => 'Asia Timur',
+    ],
     'coming-soon'             => [
         'title'     => 'Akan Datang',
         'paragraph' => 'Memerang kami sedang bertungkus-lumus untuk membawakan produk hebat kepada anda!'

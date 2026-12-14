@@ -57,6 +57,11 @@ return [
         'client'      => '클라이언트 시스템',
         'marketplace' => '마켓플레이스',
     ],
+    'region'                  => [
+        'global'         => '글로벌',
+        'southeast-asia' => '동남아시아',
+        'east-asia'      => '동아시아',
+    ],
     'coming-soon'             => [
         'title'     => '곧 공개됩니다',
         'paragraph' => '저희 수달들이 멋진 제품을 선보이기 위해 열심히 일하고 있어요!'

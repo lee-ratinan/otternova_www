@@ -57,6 +57,11 @@ return [
         'client'      => 'Client System',
         'marketplace' => 'Marketplace',
     ],
+    'region'                  => [
+        'global'         => 'Global',
+        'southeast-asia' => 'Southeast Asia',
+        'east-asia'      => 'East Asia',
+    ],
     'coming-soon'          => [
         'title'     => 'Coming Soon',
         'paragraph' => 'Our otters are working hard to bring you the great product!'
