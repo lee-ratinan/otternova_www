@@ -930,9 +930,9 @@ if (!function_exists('listTypefaces')) {
                 '--nav-font'     => '"M PLUS Rounded 1c", sans-serif'
             ],
             'th'    => [
-                '--default-font' => '"Noto Serif Thai", Sarabun, system-ui, -apple-system, "Noto Sans", sans-serif',
-                '--heading-font' => 'Prompt, sans-serif',
-                '--nav-font'     => 'Prompt, sans-serif'
+                '--default-font' => 'Sarabun, system-ui, -apple-system, "Noto Sans", sans-serif',
+                '--heading-font' => '"Noto Sans Thai", sans-serif',
+                '--nav-font'     => '"Noto Sans Thai", sans-serif'
             ],
             'zh-SG' => [
                 '--default-font' => '"Noto Serif SC", system-ui, -apple-system, "Noto Sans", sans-serif',
@@ -970,7 +970,7 @@ if (!function_exists('localeNavFontSubset')) {
         // Google Fonts query for each locale's --nav-font (see listTypefaces() and the font links in _layout.php)
         $sources = [
             'en-US' => ['Oswald', 'Oswald:wght@400;700'],
-            'th'    => ['Prompt', 'Prompt:wght@400;700'],
+            'th'    => ['Noto Sans Thai', 'Noto+Sans+Thai:wdth,wght@87.5,400;87.5,700'],
             'ja'    => ['M PLUS Rounded 1c', 'M+PLUS+Rounded+1c:wght@400;700'],
             'ko'    => ['Chiron GoRound TC', 'Chiron+GoRound+TC:wght@400;700'],
             'zh-TW' => ['Chiron GoRound TC', 'Chiron+GoRound+TC:wght@400;700'],

@@ -26,7 +26,7 @@
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
     <?php if ('th' == $locale): ?>
-        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@400..700&family=Prompt:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans+Thai:wdth,wght@87.5,400..700&display=swap" rel="stylesheet">
     <?php elseif ('ja' == $locale): ?>
         <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Serif+JP:wght@400..700&display=swap" rel="stylesheet">
     <?php elseif ('ko' == $locale): ?>
@@ -168,8 +168,8 @@
         <div class="container position-relative d-flex align-items-center justify-content-between">
             <a href="<?= base_url($locale . '/home') ?>" class="logo d-flex align-items-center">
                 <?php $festiveLogo = trim((string) env('FESTIVE_LOGO')); // empty: the usual logo ?>
-                <img src="<?= assets_url($festiveLogo !== '' ? 'img/festive-logos/' . $festiveLogo . '.webp' : 'img/logo-dark.webp') ?>" alt="<?= lang('Meta.site-title') ?>">
-                <h1 class="sitename"><?= lang('Meta.site-title') ?></h1>
+                <img src="<?= assets_url($festiveLogo !== '' ? 'img/festive-logos/' . $festiveLogo . '.webp' : 'img/logo-dark.webp') ?>" alt="">
+                <h1 class="sitename"><img src="<?= assets_url('img/otternova-text-logo-white.webp') ?>" alt="<?= esc(lang('Meta.site-title'), 'attr') ?>" width="2000" height="400"></h1>
             </a>
             <nav id="navmenu" class="navmenu">
                 <ul>

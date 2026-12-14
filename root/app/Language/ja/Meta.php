@@ -1,6 +1,6 @@
 <?php
 return [
-    'site-title'              => 'OtterNova',
+    'site-title'              => 'オッターノヴァ',
     'change-language'         => '言語を変更',
     'page-title'              => [
         'home'             => 'ホーム',
