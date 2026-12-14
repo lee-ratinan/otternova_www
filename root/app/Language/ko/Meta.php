@@ -9,7 +9,7 @@ return [
         'contact'          => '문의하기',
         'notify-me'        => '출시 알림 받기',
         'about-us'         => '회사 소개',
-        'locale'           => '언어',
+        'locale'           => '모든 언어 및 지역',
         'terms-of-service' => '서비스 이용약관',
         'privacy-policy'   => '개인정보 처리방침',
         'help'           => '고객센터',

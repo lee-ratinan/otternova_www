@@ -9,7 +9,7 @@ return [
         'contact'          => 'Kontak',
         'notify-me'        => 'Beri Tahu Saya',
         'about-us'         => 'Tentang Kami',
-        'locale'           => 'Bahasa',
+        'locale'           => 'Semua Bahasa & Wilayah',
         'terms-of-service' => 'Ketentuan Layanan',
         'privacy-policy'   => 'Kebijakan Privasi',
         'help'           => 'Pusat Bantuan',

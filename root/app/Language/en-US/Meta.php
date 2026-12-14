@@ -9,7 +9,7 @@ return [
         'contact'          => 'Contact',
         'notify-me'        => 'Notify Me',
         'about-us'         => 'About Us',
-        'locale'           => 'Locale',
+        'locale'           => 'All Locales',
         'terms-of-service' => 'Terms of Service',
         'privacy-policy'   => 'Privacy Policy',
         'help'           => 'Help Center',

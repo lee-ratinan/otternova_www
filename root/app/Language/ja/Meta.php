@@ -9,7 +9,7 @@ return [
         'contact'          => 'お問い合わせ',
         'notify-me'        => 'お知らせを受け取る',
         'about-us'         => '会社概要',
-        'locale'           => '言語',
+        'locale'           => 'すべての言語と地域',
         'terms-of-service' => '利用規約',
         'privacy-policy'   => 'プライバシーポリシー',
         'help'           => 'ヘルプセンター',

@@ -9,7 +9,7 @@ return [
         'contact'          => '联系我们',
         'notify-me'        => '通知我',
         'about-us'         => '关于我们',
-        'locale'           => '语言',
+        'locale'           => '所有语言和地区',
         'terms-of-service' => '服务条款',
         'privacy-policy'   => '隐私政策',
         'help'           => '帮助中心',

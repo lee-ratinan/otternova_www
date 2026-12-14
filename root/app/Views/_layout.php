@@ -181,7 +181,7 @@
                     <li><a href="<?= base_url($locale . '/contact') ?>" <?= ('contact' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.contact') ?></a></li>
                     <li class="dropdown"><a href="<?= base_url($locale . '/locale') ?>"><span><?= lang('Meta.change-language') ?></span> <i class="bi bi-translate toggle-dropdown"></i></a>
                         <ul class="lang-menu">
-                            <?php foreach (listLanguagesByCountry() as $country): ?>
+                            <?php foreach (listLanguagesByCountry(true) as $country): ?>
                                 <li class="lang-menu-row">
                                     <span class="lang-menu-country">
                                         <?php if (null === $country['flag']): ?>

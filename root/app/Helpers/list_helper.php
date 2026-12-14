@@ -54,9 +54,10 @@ if (!function_exists("listLanguagesByCountry")) {
     /**
      * Languages the user can pick, grouped by country (used by the language dropdown and the locale page).
      * 'flag' is a flag-icons code; null means the bi-globe icon.
+     * @param bool $translated true: names in the page's language (Locales.php); false: native names
      * @return array<string, array{name: string, flag: ?string, languages: array<string, string>}>
      */
-    function listLanguagesByCountry(): array
+    function listLanguagesByCountry(bool $translated = false): array
     {
         $countries = listSupportedCountries();
         $names     = [
@@ -84,9 +85,9 @@ if (!function_exists("listLanguagesByCountry")) {
         $result = [];
         foreach ($map as $country => $codes) {
             $result[$country] = [
-                'name'      => 'GLOBAL' === $country ? 'Global' : $countries[$country],
+                'name'      => $translated ? lang('Locales.country.' . $country) : ('GLOBAL' === $country ? 'Global' : $countries[$country]),
                 'flag'      => 'GLOBAL' === $country ? null : strtolower($country),
-                'languages' => array_combine($codes, array_map(fn($c) => $names[$c], $codes)),
+                'languages' => array_combine($codes, array_map(fn($c) => $translated ? lang('Locales.language.' . $c) : $names[$c], $codes)),
             ];
         }
         return $result;
