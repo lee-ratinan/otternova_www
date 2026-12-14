@@ -989,9 +989,7 @@ if (!function_exists('localeNavFontSubset')) {
         foreach ($textsByLocale as $locale => $text) {
             $source = $sources[$locale] ?? $sources['en-US'];
             $load($source, $text);
-            if ($source[0] !== $current[0]) {
-                $css .= sprintf('.locale-v2 [lang="%s"]{font-family:"%s",var(--nav-font)}', $locale, $source[0]);
-            }
+            $css .= sprintf('.locale-v2 [lang="%s"]{font-family:"%s",var(--nav-font)}', $locale, $source[0]);
         }
         if ('' !== $oswaldSelector) {
             $load($sources['en-US'], $oswaldText);
