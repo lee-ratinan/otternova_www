@@ -20,7 +20,7 @@ $html      = (string) $converter->convert($markdown);
 $html      = ! str_contains($html, '<h1') ? $html : preg_replace_callback('#<(/?)h([1-5])\b#', static fn (array $m): string => '<' . $m[1] . 'h' . ($m[2] + 1), $html);
 ?>
 <?= $this->section('content') ?>
-    <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img.webp') ?>);">
+    <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img-' . $locale . '.webp') ?>);">
         <div class="container position-relative">
             <h1><?= lang('Meta.page-title.' . $slug) ?></h1>
         </div>

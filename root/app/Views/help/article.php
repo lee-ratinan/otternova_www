@@ -50,7 +50,7 @@ $sidebar = static function () use ($nav, $locale, $section, $page): void { ?>
         .help-nav summary { cursor: pointer; }
         .help-sticky { position: sticky; top: 110px; }
     </style>
-    <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img.webp') ?>);">
+    <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img-' . $locale . '.webp') ?>);">
         <div class="container position-relative">
             <h1><?= esc($pageTitle) ?></h1>
         </div>

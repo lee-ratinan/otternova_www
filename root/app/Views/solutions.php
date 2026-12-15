@@ -12,7 +12,7 @@ $features = [
 ];
 $reasons  = ['ai-limits', 'reviewing', 'hosting', 'payments', 'upkeep', 'time'];
 ?>
-    <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img.webp') ?>);">
+    <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img-' . $locale . '.webp') ?>);">
         <div class="container position-relative" data-aos="fade-left" data-aos-duration="800">
             <h1><?= lang('Meta.page-title.' . $slug) ?></h1>
             <nav class="breadcrumbs">

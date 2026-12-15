@@ -2,7 +2,7 @@
 <?= $this->section('content') ?>
     <section id="hero" class="hero home-v2 home-hero section dark-background">
         <div class="hero-background">
-            <img src="<?= assets_url('img/website/hero-img.webp') ?>" alt="" fetchpriority="high"
+            <img src="<?= assets_url('img/website/hero-img-' . $locale . '.webp') ?>" alt="" fetchpriority="high"
                  data-aos="fade-in" data-aos-duration="1000">
             <div class="overlay"></div>
             <div class="home-hero-grid" aria-hidden="true"></div>

@@ -9,7 +9,7 @@ use App\Controllers\Help;
 $this->extend('_layout');
 ?>
 <?= $this->section('content') ?>
-    <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img.webp') ?>);">
+    <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img-' . $locale . '.webp') ?>);">
         <div class="container position-relative">
             <h1><?= lang('Help.title') ?></h1>
             <p><?= lang('Help.intro') ?></p>
