@@ -211,8 +211,12 @@
                                         <?= esc($country['name']) ?>
                                     </span>
                                     <span class="lang-menu-langs">
-                                        <?php foreach ($country['languages'] as $code => $name): ?>
-                                            <a href="<?= base_url($code . '/' . $url_part) ?>" lang="<?= $code ?>" hreflang="<?= $code ?>"<?= $code === $locale ? ' class="is-current" aria-current="true"' : '' ?>><?= esc($name) ?></a>
+                                        <?php foreach (array_chunk($country['languages'], 2, true) as $pair): ?>
+                                            <span class="lang-menu-pair">
+                                                <?php foreach ($pair as $code => $name): ?>
+                                                    <a href="<?= base_url($code . '/' . $url_part) ?>" lang="<?= $code ?>" hreflang="<?= $code ?>"<?= $code === $locale ? ' class="is-current" aria-current="true"' : '' ?>><?= esc($name) ?></a>
+                                                <?php endforeach; ?>
+                                            </span>
                                         <?php endforeach; ?>
                                     </span>
                                 </li>

@@ -13,7 +13,7 @@ return [
         'watch-demo'       => 'Watch Demo',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => 'Uptime Target'],
-            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="24">24</span> hrs', 'label' => 'Support Response Time'],
+            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="3">3</span> hrs', 'label' => 'Support Response Time*'],
             'human-tested'  => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="100">100</span>%', 'label' => 'Human-Tested'],
         ],
         'features'         => [
@@ -49,7 +49,7 @@ return [
             ],
             'ecommerce-solutions' => [
                 'title'       => 'E-Commerce Solutions',
-                'description' => 'Sell products, take event registrations, and schedule service bookings, all through one unified, automated checkout.',
+                'description' => 'Schedule session bookings, take event registrations, and sell products, all through one unified, automated checkout.',
             ],
             'webpage-solutions'   => [
                 'title'       => 'Webpage Solutions',

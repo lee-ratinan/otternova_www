@@ -13,7 +13,7 @@ return [
         'watch-demo'       => '觀看示範',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => '服務穩定度目標'],
-            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="24">24</span> 小時', 'label' => '客服回應時間'],
+            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="3">3</span> 小時', 'label' => '客服回應時間*'],
             'human-tested'  => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="100">100</span>%', 'label' => '真人測試'],
         ],
         'features'         => [
@@ -49,7 +49,7 @@ return [
             ],
             'ecommerce-solutions' => [
                 'title'       => '電子商務方案',
-                'description' => '販售商品、受理活動報名、安排服務預約，全部透過一個整合的自動結帳流程完成。',
+                'description' => '安排課程預約、受理活動報名、販售商品，全部透過一個整合的自動結帳流程完成。',
             ],
             'webpage-solutions'   => [
                 'title'       => '網頁方案',

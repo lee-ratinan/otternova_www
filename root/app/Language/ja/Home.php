@@ -13,7 +13,7 @@ return [
         'watch-demo'       => 'デモを見る',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => '稼働率目標'],
-            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="24">24</span>時間', 'label' => 'サポート応答時間'],
+            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="3">3</span>時間', 'label' => 'サポート応答時間*'],
             'human-tested'  => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="100">100</span>%', 'label' => '人の手でテスト済み'],
         ],
         'features'         => [
@@ -49,7 +49,7 @@ return [
             ],
             'ecommerce-solutions' => [
                 'title'       => 'Eコマースソリューション',
-                'description' => '商品の販売、イベントの申し込み受付、サービスの予約を、ひとつの統合された自動チェックアウトで。',
+                'description' => 'セッションの予約、イベントの申し込み受付、商品の販売を、ひとつの統合された自動チェックアウトで。',
             ],
             'webpage-solutions'   => [
                 'title'       => 'ウェブページソリューション',

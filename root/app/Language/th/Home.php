@@ -6,14 +6,14 @@ return [
     // ------------------------------------------------------------------
     'hero'              => [
         'badge'            => 'แพลตฟอร์ม AI แห่งอนาคต',
-        'title'            => 'พาธุรกิจของคุณสู่โลกออนไลน์ ด้วยพลังของ AI',
+        'title'            => 'พาธุรกิจของคุณสู่โลกออนไลน์ด้วย AI',
         'description'      => 'สร้างตัวตนออนไลน์ ขายสินค้า และรับจองบริการ ได้ครบในแพลตฟอร์มเดียวที่ขับเคลื่อนด้วย AI ไม่ต้องยุ่งยากกับโฮสติ้ง ไม่มีค่าใช้จ่ายสูงลิ่ว และไม่ต้องปวดหัวกับเรื่องเทคนิค',
         'explore-services' => 'ดูบริการของเรา',
         'count-me-in'      => 'ขอร่วมด้วยคน',
         'watch-demo'       => 'ดูตัวอย่างการใช้งาน',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => 'เป้าหมายเวลาออนไลน์ (Uptime)'],
-            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="24">24</span> ชม.', 'label' => 'เวลาตอบกลับของทีมซัพพอร์ต'],
+            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="3">3</span> ชม.', 'label' => 'เวลาตอบกลับของทีมซัพพอร์ต*'],
             'human-tested'  => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="100">100</span>%', 'label' => 'ผ่านการทดสอบโดยคน'],
         ],
         'features'         => [
@@ -49,7 +49,7 @@ return [
             ],
             'ecommerce-solutions' => [
                 'title'       => 'โซลูชันอีคอมเมิร์ซ',
-                'description' => 'ขายสินค้า รับลงทะเบียนกิจกรรม และจองบริการ ผ่านระบบชำระเงินอัตโนมัติที่รวมไว้ในที่เดียว',
+                'description' => 'รับจองเซสชัน รับลงทะเบียนกิจกรรม และขายสินค้า ผ่านระบบชำระเงินอัตโนมัติที่รวมไว้ในที่เดียว',
             ],
             'webpage-solutions'   => [
                 'title'       => 'โซลูชันเว็บเพจ',

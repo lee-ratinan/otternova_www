@@ -13,7 +13,7 @@ return [
         'watch-demo'       => 'Tonton Demo',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => 'Target Uptime'],
-            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="24">24</span> jam', 'label' => 'Waktu Respons Dukungan'],
+            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="3">3</span> jam', 'label' => 'Waktu Respons Dukungan*'],
             'human-tested'  => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="100">100</span>%', 'label' => 'Diuji Manusia'],
         ],
         'features'         => [
@@ -49,7 +49,7 @@ return [
             ],
             'ecommerce-solutions' => [
                 'title'       => 'Solusi E-Commerce',
-                'description' => 'Jual produk, terima pendaftaran acara, dan jadwalkan pemesanan layanan, semuanya melalui satu proses checkout otomatis yang terpadu.',
+                'description' => 'Jadwalkan pemesanan sesi, terima pendaftaran acara, dan jual produk, semuanya melalui satu proses checkout otomatis yang terpadu.',
             ],
             'webpage-solutions'   => [
                 'title'       => 'Solusi Halaman Web',

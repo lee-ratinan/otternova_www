@@ -13,7 +13,7 @@ return [
         'watch-demo'       => '데모 보기',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => '가동률 목표'],
-            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="24">24</span>시간', 'label' => '고객 지원 응답 시간'],
+            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="3">3</span>시간', 'label' => '고객 지원 응답 시간*'],
             'human-tested'  => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="100">100</span>%', 'label' => '사람이 직접 테스트'],
         ],
         'features'         => [
@@ -49,7 +49,7 @@ return [
             ],
             'ecommerce-solutions' => [
                 'title'       => '이커머스 솔루션',
-                'description' => '상품 판매, 이벤트 신청 접수, 서비스 예약까지 하나의 통합된 자동 결제 과정으로 처리하세요.',
+                'description' => '세션 예약, 이벤트 신청 접수, 상품 판매까지 하나의 통합된 자동 결제 과정으로 처리하세요.',
             ],
             'webpage-solutions'   => [
                 'title'       => '웹페이지 솔루션',

@@ -5,7 +5,7 @@ return [
     'change-language'         => 'เปลี่ยนภาษา',
     'page-title'              => [
         'home'             => 'หน้าแรก',
-        'solutions'        => 'โซลูชั่น',
+        'solutions'        => 'โซลูชัน',
         'pricing'          => 'ราคา',
         'contact'          => 'ติดต่อเรา',
         'notify-me'        => 'รับการแจ้งเตือน',

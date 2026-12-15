@@ -13,7 +13,7 @@ return [
         'watch-demo'       => '观看演示',
         'stats'            => [
             'uptime-target' => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="99">99</span>%', 'label' => '正常运行时间目标'],
-            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="24">24</span> 小时', 'label' => '客服回应时间'],
+            'support-sla'   => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="3">3</span> 小时', 'label' => '客服回应时间*'],
             'human-tested'  => ['value' => '<span class="purecounter" data-purecounter-start="0" data-purecounter-end="100">100</span>%', 'label' => '真人测试'],
         ],
         'features'         => [
@@ -49,7 +49,7 @@ return [
             ],
             'ecommerce-solutions' => [
                 'title'       => '电子商务方案',
-                'description' => '销售产品、接受活动报名、安排服务预约，全部通过一个统一的自动结账流程完成。',
+                'description' => '安排课程预约、接受活动报名、销售产品，全部通过一个统一的自动结账流程完成。',
             ],
             'webpage-solutions'   => [
                 'title'       => '网页方案',

@@ -73,14 +73,14 @@ if (!function_exists("listLanguagesByCountry")) {
         $map = [
             'GLOBAL' => ['en-US'],
             'ID'     => ['id', 'en-US'],
+            'JP'     => ['ja', 'en-US'],
+            'KR'     => ['ko', 'en-US'],
             'MY'     => ['ms', 'en-US'],
             'PH'     => ['en-US'],
             'SG'     => ['en-US', 'zh-SG', 'ms'],
-            'VN'     => ['en-US'],
-            'TH'     => ['th', 'en-US'],
             'TW'     => ['zh-TW', 'en-US'],
-            'JP'     => ['ja', 'en-US'],
-            'KR'     => ['ko', 'en-US'],
+            'TH'     => ['th', 'en-US'],
+            'VN'     => ['en-US'],
         ];
         $result = [];
         foreach ($map as $country => $codes) {
