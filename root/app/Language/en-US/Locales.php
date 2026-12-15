@@ -14,7 +14,7 @@ return [
         'KR'      => 'South Korea',
     ],
     'language' => [
-        'en-US' => 'English',
+        'en-US' => 'English (US)',
         'id'    => 'Indonesian',
         'ms'    => 'Malaysian',
         'zh-SG' => 'Huayu',
