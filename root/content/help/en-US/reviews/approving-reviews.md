@@ -1,6 +1,7 @@
 ---
 title: Approving and hiding reviews
 description: Approve a customer's review to show it and count it in your rating, or hide it to take it down.
+keywords: review, rating, stars, feedback, bad review, negative review, hide review, remove review, delete review, approve
 order: 10
 updated: 2026-12-06
 ---

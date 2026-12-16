@@ -1,6 +1,7 @@
 ---
 title: Commission
 description: Turn commission on or off for your business, and set the period and threshold everyone's sales are checked against.
+keywords: commission, commission rate, commission threshold, incentive, bonus, pay period, turn off commission
 order: 70
 updated: 2026-12-06
 ---

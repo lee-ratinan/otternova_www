@@ -1,6 +1,7 @@
 ---
 title: Customer messages
 description: Read the messages customers send from your contact form, answer them by email or phone, and mark them resolved or spam.
+keywords: message, inbox, inquiry, contact form, customer question, reply, spam, resolved
 order: 10
 updated: 2026-12-06
 ---

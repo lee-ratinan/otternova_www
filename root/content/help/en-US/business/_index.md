@@ -1,6 +1,7 @@
 ---
 title: Business
 description: Set up what your whole business shares: rooms and equipment, payment and shipping, discounts, order numbers, commission, social media and tags.
+keywords: business settings, settings, setup business, configure
 order: 25
 updated: 2026-12-05
 ---

@@ -1,6 +1,7 @@
 ---
 title: Managing an employee's details
 description: Keep an employee's legal name, display name and ID document up to date, end their employment, or rehire them.
+keywords: employee, staff, name, id card, passport, resign, resigned, quit, left the company, fire, terminate, end employment, rehire
 order: 20
 updated: 2026-12-05
 ---

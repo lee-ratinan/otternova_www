@@ -103,6 +103,62 @@ class HelpRepository
     }
 
     /**
+     * What the contact page's "find a quick answer" box searches: every section page and article, in navigation
+     * order, with the words a visitor's question is matched against. Keywords come from the `keywords:` front
+     * matter (comma-separated) of the visitor's language and of the source locale, so English words still match on
+     * a translated page.
+     * @param string $locale
+     * @return list<array{section: string, page: ?string, title: string, description: string, sectionTitle: string, keywords: list<string>, headings: list<string>}>
+     */
+    public function searchIndex(string $locale): array
+    {
+        $index = [];
+        foreach ($this->navigation($locale) as $section) {
+            foreach (array_merge([null], array_column($section['pages'], 'slug')) as $page) {
+                $doc = $this->find($locale, $section['slug'], $page);
+                if ($doc === null) {
+                    continue;
+                }
+                $keywords = self::keywords($doc['meta']['keywords'] ?? '');
+                if ($doc['fallback'] === false && $doc['locale'] !== $this->sourceLocale) {
+                    $source   = $this->find($this->sourceLocale, $section['slug'], $page);
+                    $keywords = array_values(array_unique(array_merge($keywords, self::keywords($source['meta']['keywords'] ?? ''))));
+                }
+                $index[] = [
+                    'section'      => $section['slug'],
+                    'page'         => $page,
+                    'title'        => $doc['title'],
+                    'description'  => $doc['meta']['description'] ?? '',
+                    'sectionTitle' => $section['title'],
+                    'keywords'     => $keywords,
+                    'headings'     => self::headings($doc['body']),
+                ];
+            }
+        }
+        return $index;
+    }
+
+    /**
+     * "staff, stylist , ,therapist" → ['staff', 'stylist', 'therapist']
+     * @return list<string>
+     */
+    private static function keywords(string $value): array
+    {
+        return array_values(array_filter(array_map('trim', explode(',', $value)), static fn (string $k) => $k !== ''));
+    }
+
+    /**
+     * The ## and ### headings of a Markdown body, outside code blocks, without Markdown marks
+     * @return list<string>
+     */
+    private static function headings(string $body): array
+    {
+        $body = preg_replace('/^(```|~~~).*?^\1[ \t]*$/ms', '', $body) ?? $body;
+        preg_match_all('/^#{2,3}[ \t]+(.+?)[ \t#]*$/m', $body, $m);
+        return array_map(static fn (string $h) => trim(preg_replace(['/\[\[[^\]|]*\|([^\]]*)\]\]/', '/\[\[([^\]]*)\]\]/', '/[*_`]/'], ['$1', '$1', ''], $h)), $m[1]);
+    }
+
+    /**
      * Front matter and body of a Markdown file. Only flat `key: value` lines; lines starting with # are comments.
      * @param string $text
      * @return array{0: array<string, string>, 1: string}

@@ -1,6 +1,7 @@
 ---
 title: Discounts
 description: Create discount codes your customers type at checkout, and set what they take off, when, and how often.
+keywords: discount, discount code, coupon, promo code, promotion, voucher, sale, percent off, code not working
 order: 50
 updated: 2026-12-06
 ---

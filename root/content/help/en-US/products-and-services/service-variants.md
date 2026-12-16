@@ -1,6 +1,7 @@
 ---
 title: Service variants
 description: Add the versions of a service customers book, each with its length, appointment or group booking, staff, capacity, price and booking window.
+keywords: service, duration, length, appointment, booking, group booking, capacity, price, booking window, staff, how far ahead
 order: 50
 updated: 2026-12-06
 ---

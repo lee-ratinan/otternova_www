@@ -1,6 +1,7 @@
 ---
 title: Calendar and customers
 description: See what is booked each day and who works it, and get to know the customers who order from you.
+keywords: calendar, customers, schedule, bookings, clients
 order: 70
 updated: 2026-12-06
 ---

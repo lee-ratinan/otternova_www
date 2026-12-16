@@ -1,6 +1,7 @@
 ---
 title: Traffic
 description: See who visits your shop pages on the marketplace, where they come from, and how many of them order.
+keywords: traffic, visitors, analytics, statistics, stats
 order: 95
 updated: 2026-12-06
 ---

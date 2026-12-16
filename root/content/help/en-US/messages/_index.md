@@ -1,6 +1,7 @@
 ---
 title: Messages
 description: Read and handle what customers send you through the contact form on your shop pages, and keep your team in the loop.
+keywords: messages, inbox, contact form, inquiries
 order: 75
 updated: 2026-12-06
 ---

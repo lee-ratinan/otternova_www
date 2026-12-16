@@ -1,6 +1,7 @@
 ---
 title: Create your account
 description: Sign up for OtterNova, activate your account and sign in for the first time.
+keywords: sign up, register, create account, activation, activation email, verify email, confirm email, email not received, login, log in, sign in, password, forgot password, reset password
 order: 10
 updated: 2026-12-05
 ---

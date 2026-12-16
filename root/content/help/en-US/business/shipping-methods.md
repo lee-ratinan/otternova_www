@@ -1,6 +1,7 @@
 ---
 title: Shipping methods
 description: Set how customers get the products they order, by home delivery or store pickup, and what each costs.
+keywords: shipping, delivery, deliver, pickup, pick up, courier, postage, shipping fee, delivery fee
 order: 40
 updated: 2026-12-06
 ---

@@ -1,6 +1,7 @@
 ---
 title: Dashboard
 description: Your home page in the Client System, with today's bookings, orders that need you, and a guide that walks owners through setting up the business.
+keywords: dashboard, home, overview, home page
 order: 15
 updated: 2026-12-06
 ---

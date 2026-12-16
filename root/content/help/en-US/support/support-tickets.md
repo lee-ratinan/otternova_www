@@ -1,6 +1,7 @@
 ---
 title: Support tickets
 description: Open a support ticket, follow the OtterNova team's answers, reply, and mark the ticket resolved.
+keywords: support, ticket, help, problem, bug, issue, contact support, report a problem, otternova team
 order: 10
 updated: 2026-12-06
 ---

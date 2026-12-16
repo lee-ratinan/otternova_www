@@ -1,6 +1,7 @@
 ---
 title: Setting up your website
 description: Choose your website's languages, fonts, colours and logo, write your main page, and pick the items it features.
+keywords: website, logo, colour, color, theme, font, language, languages, design, appearance, look, featured
 order: 10
 updated: 2026-12-05
 ---

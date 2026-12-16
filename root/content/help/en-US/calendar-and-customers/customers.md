@@ -1,6 +1,7 @@
 ---
 title: Customers
 description: See the people who ordered from your business, their orders and what they paid, and keep notes about them for your team.
+keywords: customer, client, customer list, customer history, customer notes, contact details, crm, members
 order: 20
 updated: 2026-12-06
 ---

@@ -1,6 +1,7 @@
 ---
 title: Order numbers
 description: Choose how your order numbers look, with a prefix, a date and a running number, and when the count starts again.
+keywords: order number, invoice number, receipt number, running number, prefix, numbering, reset number
 order: 60
 updated: 2026-12-06
 ---

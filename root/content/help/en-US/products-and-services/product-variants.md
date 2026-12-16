@@ -1,6 +1,7 @@
 ---
 title: Product variants
 description: Add the versions of a product customers buy, each with its own choices, price, SKU, weight and stock at each store.
+keywords: variant, size, colour, color, stock, inventory, sku, price, weight, out of stock
 order: 40
 updated: 2026-12-06
 ---

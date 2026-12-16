@@ -1,6 +1,7 @@
 ---
 title: Sales
 description: Work on the orders your customers place, take orders at the counter, record payments and refunds, and print receipts.
+keywords: sales, orders, selling, point of sale, pos
 order: 60
 updated: 2026-12-06
 ---

@@ -1,6 +1,7 @@
 ---
 title: Tags
 description: Add the words customers search for, in any language, so they can find your business on the OtterNova marketplace.
+keywords: tag, search, marketplace, find my shop, can't find my business, visible, seo, keyword, discover
 order: 90
 updated: 2026-12-06
 ---

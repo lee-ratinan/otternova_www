@@ -194,8 +194,44 @@ class Home extends BaseController
             'css'       => listTypefaces($locale),
             'slug'      => 'contact',
             'formToken' => $this->formToken(getenv('CONTACT_FORM_TOKEN_URL')),
-        ];
+        ] + $this->helpFinder($locale);
         return view('contact', $data);
+    }
+
+    /**
+     * The common questions of the contact page's "find a quick answer" box: the key of each question's text in
+     * Contact.help.questions, and the help page that answers it
+     */
+    private const HELP_QUESTIONS = [
+        'pricing'    => ['plans-and-billing', 'choose-a-plan'],
+        'activation' => ['getting-started', 'create-your-account'],
+        'staff'      => ['employees', 'invite-employees'],
+        'payments'   => ['business', 'payment-methods'],
+        'refund'     => ['sales', 'payments-and-refunds'],
+        'booking'    => ['sales', 'changing-bookings'],
+    ];
+
+    /**
+     * What the contact page's "find a quick answer" box needs: the help pages to search (with their links), the
+     * help sections as topics, and the common questions whose page exists
+     * @param string $locale
+     * @return array{helpIndex: list<array>, helpTopics: list<array{slug: string, title: string}>, helpQuestions: list<array{text: string, url: string}>}
+     */
+    private function helpFinder(string $locale): array
+    {
+        $repo  = service('helpRepository');
+        $index = array_map(static fn (array $entry) => $entry + ['url' => Help::url($locale, $entry['section'], $entry['page'])], $repo->searchIndex($locale));
+        $questions = [];
+        foreach (self::HELP_QUESTIONS as $key => [$section, $page]) {
+            if ($repo->find($locale, $section, $page) !== null) {
+                $questions[] = ['text' => lang('Contact.help.questions.' . $key), 'url' => Help::url($locale, $section, $page)];
+            }
+        }
+        return [
+            'helpIndex'     => $index,
+            'helpTopics'    => array_map(static fn (array $s) => ['slug' => $s['slug'], 'title' => $s['title']], $repo->navigation($locale)),
+            'helpQuestions' => $questions,
+        ];
     }
 
     /**

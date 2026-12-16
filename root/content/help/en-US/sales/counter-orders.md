@@ -1,6 +1,7 @@
 ---
 title: Taking orders at the counter
 description: Take an order from a customer who walks in or calls, with products, appointments and seats in a session, and take their payment there and then.
+keywords: walk in, walk-in, counter, pos, point of sale, phone order, take order, in store, cashier
 order: 20
 updated: 2026-12-06
 ---

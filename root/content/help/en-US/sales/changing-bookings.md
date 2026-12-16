@@ -1,6 +1,7 @@
 ---
 title: Moving, cancelling and no-shows
 description: Move an appointment to another time or person, cancel an order, or mark a customer who didn't come as a no-show.
+keywords: reschedule, move booking, change appointment, change time, cancel, cancel booking, cancel order, no show, no-show, didn't come, didn't show up, didn't turn up, did not come, missed appointment, late
 order: 40
 updated: 2026-12-06
 ---

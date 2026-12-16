@@ -1,6 +1,7 @@
 ---
 title: Staff attributes
 description: Decide what your business records about its people, such as certifications or specialities, and whether customers see it.
+keywords: certification, licence, license, speciality, specialty, qualification, skills, staff info
 order: 60
 updated: 2026-12-05
 ---

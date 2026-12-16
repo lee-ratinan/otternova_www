@@ -1,6 +1,7 @@
 ---
 title: Salary and commission report
 description: See what each person earns in a pay period, from their salary and the commission on the services they performed, and how every amount is worked out.
+keywords: salary report, payroll, commission report, how much to pay staff, wage, earnings, commission calculation, commission wrong
 order: 20
 updated: 2026-12-06
 ---

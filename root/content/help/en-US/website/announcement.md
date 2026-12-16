@@ -1,6 +1,7 @@
 ---
 title: Showing an announcement
 description: Show a line at the top of your shop pages and a popup image, such as a sale or a discount code, for a set time.
+keywords: announcement, banner, popup, pop-up, promotion, notice, news, message bar
 order: 30
 updated: 2026-12-05
 ---

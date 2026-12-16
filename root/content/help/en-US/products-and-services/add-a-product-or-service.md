@@ -1,6 +1,7 @@
 ---
 title: Adding a product or service
 description: Add what you sell, with its name, description, category, status, label, tax and pictures, in every language of your website.
+keywords: add product, add service, new product, item, menu, picture, photo, image, price, tax, vat, description, hide product
 order: 30
 updated: 2026-12-06
 ---

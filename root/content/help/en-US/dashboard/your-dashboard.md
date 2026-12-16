@@ -1,6 +1,7 @@
 ---
 title: Your dashboard
 description: Read the dashboard's cards and shortcuts, from today's bookings and orders to revenue and your plan, and see which ones each role sees.
+keywords: dashboard, overview, cards, shortcuts, today, revenue, summary
 order: 10
 updated: 2026-12-06
 ---

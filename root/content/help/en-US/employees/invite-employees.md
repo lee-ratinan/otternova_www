@@ -1,6 +1,7 @@
 ---
 title: Adding and inviting employees
 description: Add someone who has an OtterNova account, or invite someone who does not, and choose their role.
+keywords: add staff, add employee, invite, invitation, new staff, team member, invite not received, role, manager, permission, access
 order: 10
 updated: 2026-12-05
 ---

@@ -1,6 +1,7 @@
 ---
 title: Orders
 description: Find an order, see its items, customer and payments, and keep its order and fulfillment statuses up to date.
+keywords: order, orders, order status, fulfillment, fulfilment, find order, order details, track order
 order: 10
 updated: 2026-12-06
 ---

@@ -1,6 +1,7 @@
 ---
 title: Categories
 description: Group your products and services into categories, such as Hair Care or Massage, in the order customers see them.
+keywords: category, categories, group, menu section, sort, order
 order: 10
 updated: 2026-12-06
 ---

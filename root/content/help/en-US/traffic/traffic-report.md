@@ -1,6 +1,7 @@
 ---
 title: The traffic report
 description: Read the visits, visitors, conversion and bounce rates, shopping funnel, top pages, sources, countries, devices and recent visits of your shop pages.
+keywords: traffic, visitors, visits, analytics, statistics, stats, conversion, bounce rate, google analytics, where visitors come from
 order: 10
 updated: 2026-12-06
 ---

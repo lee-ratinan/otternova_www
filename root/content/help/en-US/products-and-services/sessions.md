@@ -1,6 +1,7 @@
 ---
 title: Sessions
 description: Schedule your classes, courses and tours, with the dates they meet, who teaches and which rooms they use.
+keywords: class, course, tour, workshop, session, schedule class, group session, teacher, timetable, recurring
 order: 60
 updated: 2026-12-06
 ---

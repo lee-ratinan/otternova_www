@@ -1,6 +1,7 @@
 ---
 title: Website
 description: Set up how your shop's pages look, design pages of your own, and show an announcement to your visitors.
+keywords: website, site, web page, shop page, online shop
 order: 30
 updated: 2026-12-05
 ---

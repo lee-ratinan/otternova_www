@@ -1,6 +1,7 @@
 ---
 title: Staff profile, languages and customer restrictions
 description: Record the languages each person speaks and their details, and set the customers they do not serve.
+keywords: staff profile, languages, language spoken, bio, photo, restriction, gender, refuse customer, block customer
 order: 70
 updated: 2026-12-05
 ---

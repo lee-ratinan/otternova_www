@@ -1,6 +1,7 @@
 ---
 title: Variant options
 description: Set up the options your variants differ by, such as Size or Color, and the choices of each.
+keywords: option, size, colour, color, choice, variant option
 order: 20
 updated: 2026-12-06
 ---

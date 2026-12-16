@@ -1,6 +1,7 @@
 ---
 title: Setting working hours
 description: Set each person's regular week of shifts, and the days they are on leave, sick or working other hours.
+keywords: working hours, staff hours, staff leave, staff day off, shift, schedule, roster, day off, leave, holiday, vacation, sick, sick leave, availability, not available
 order: 40
 updated: 2026-12-05
 ---

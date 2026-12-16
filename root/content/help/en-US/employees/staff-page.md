@@ -1,6 +1,7 @@
 ---
 title: Your staff page
 description: Show the people who serve your customers on your shop's staff page, and see what customers see there.
+keywords: staff page, team page, show staff, therapist, stylist, trainer, teacher, who works here
 order: 80
 updated: 2026-12-05
 ---

@@ -1,6 +1,7 @@
 ---
 title: Resources
 description: Add the real rooms and equipment at each store, set how many customers each holds, and take one out of service.
+keywords: room, equipment, bed, chair, capacity, out of service, double booking, overbooked
 order: 20
 updated: 2026-12-05
 ---

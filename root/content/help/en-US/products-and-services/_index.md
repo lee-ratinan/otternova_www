@@ -1,6 +1,7 @@
 ---
 title: Products and services
 description: Group what you sell into categories, set the options your variants differ by, then add your products, services and class sessions.
+keywords: products, services, catalog, catalogue, menu, items, what I sell
 order: 50
 updated: 2026-12-06
 ---

@@ -1,6 +1,7 @@
 ---
 title: Assigning stores and services
 description: Choose the stores each person works in and the services they perform, with their commission on each.
+keywords: assign staff, which services, which store, branch, staff service, commission rate, who can do
 order: 30
 updated: 2026-12-05
 ---

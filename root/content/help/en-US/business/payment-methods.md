@@ -1,6 +1,7 @@
 ---
 title: Payment methods
 description: Set the ways your customers can pay, such as cash, bank transfer or a PromptPay QR code, at every store or at one.
+keywords: payment, pay, payment method, promptpay, qr code, bank transfer, cash, credit card, card, accept payment, how customers pay
 order: 30
 updated: 2026-12-06
 ---

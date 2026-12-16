@@ -1,6 +1,7 @@
 ---
 title: Reviews
 description: Check what customers say about your products and services, approve the reviews to show, and see your rating.
+keywords: reviews, rating, stars, feedback
 order: 90
 updated: 2026-12-06
 ---

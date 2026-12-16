@@ -1,6 +1,7 @@
 ---
 title: Setup progress
 description: Follow the setup guide, step by step, to get your business ready to take orders, with each step checking itself as you go.
+keywords: setup, set up, checklist, setup guide, getting ready, onboarding, steps, not ready
 order: 20
 updated: 2026-12-06
 ---

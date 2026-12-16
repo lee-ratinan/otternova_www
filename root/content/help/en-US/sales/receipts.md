@@ -1,6 +1,7 @@
 ---
 title: Receipts
 description: Print a receipt for an order paid in full, in the customer's language, on your store's receipt printer.
+keywords: receipt, print, printer, print receipt, bill, invoice, thermal printer
 order: 50
 updated: 2026-12-06
 ---

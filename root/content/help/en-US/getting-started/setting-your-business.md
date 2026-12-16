@@ -1,6 +1,7 @@
 ---
 title: Setting up your business
 description: Create your business, fill in its details, and choose its plan.
+keywords: create business, business details, business name, logo, address, tax id, open a business, business information
 order: 20
 updated: 2026-12-05
 ---

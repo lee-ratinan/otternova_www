@@ -1,6 +1,7 @@
 ---
 title: Choose a plan
 description: Compare Free, Boost, Velocity and Quantum, subscribe, and pay for your business's plan.
+keywords: price, pricing, cost, how much, fee, plan, subscription, subscribe, free, free plan, upgrade, downgrade, cancel, cancel subscription, billing, invoice, pay, boost, velocity, quantum, renew
 order: 10
 updated: 2026-12-05
 ---

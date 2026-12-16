@@ -1,6 +1,7 @@
 ---
 title: Social media
 description: Link your business's social media accounts, one per platform, and choose the order they are shown in.
+keywords: facebook, instagram, line, tiktok, youtube, x, twitter, social, social media link
 order: 80
 updated: 2026-12-06
 ---

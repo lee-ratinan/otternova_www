@@ -1,6 +1,7 @@
 ---
 title: Employees
 description: Bring your people into your business, set where they work and what they are paid, and show them to your customers.
+keywords: employees, staff, team, people, workers
 order: 40
 updated: 2026-12-05
 ---

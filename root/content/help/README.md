@@ -19,6 +19,7 @@ content/help/<locale>/<section>/<page>.md   → /<locale>/help/<section>/<page>
   ---
   title: Create your account
   description: One line, shown in lists and search results
+  keywords: sign up, register, activation email, login
   order: 10
   updated: 2026-12-05
   source_rev: 3f9a2c1
@@ -26,7 +27,10 @@ content/help/<locale>/<section>/<page>.md   → /<locale>/help/<section>/<page>
   ```
 
   `order`: lower comes first (default 1000, then by title). `source_rev`: translations only, the en-US commit
-  the translation was made from. A whole line starting with `#` is a comment; a `#` later in a line is kept.
+  the translation was made from. `keywords`: comma-separated words and phrases a customer might type for this
+  page, especially ones the page itself doesn't use (*staff* for an employees page, *money back* for refunds); the
+  contact page's "find a quick answer" box matches against them. A translation lists its own; the en-US ones still
+  count. A whole line starting with `#` is a comment; a `#` later in a line is kept.
 
 ## Writing
 

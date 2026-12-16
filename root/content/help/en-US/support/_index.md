@@ -1,6 +1,7 @@
 ---
 title: Support
 description: Ask the OtterNova team for help with a support ticket, follow its answers, and reply until it is solved.
+keywords: support, help, contact otternova, ticket
 order: 100
 updated: 2026-12-06
 ---

@@ -1,6 +1,7 @@
 ---
 title: Designing your web pages
 description: Build your own home page and other pages from ready-made sections, then preview and publish them.
+keywords: web page, page, design, home page, builder, layout, sections, publish, preview
 order: 20
 updated: 2026-12-05
 ---

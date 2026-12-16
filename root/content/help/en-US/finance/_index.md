@@ -1,6 +1,7 @@
 ---
 title: Finance
 description: See what your orders come to and what was collected, and work out what your people earn in salary and commission.
+keywords: finance, money, accounting, reports, income
 order: 80
 updated: 2026-12-06
 ---

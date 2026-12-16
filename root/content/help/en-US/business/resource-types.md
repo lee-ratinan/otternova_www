@@ -1,6 +1,7 @@
 ---
 title: Resource types
 description: Name the kinds of room or equipment your services need besides a person, and tell each service what it needs.
+keywords: room, equipment, bed, chair, resource, double booking, treatment room
 order: 10
 updated: 2026-12-05
 ---

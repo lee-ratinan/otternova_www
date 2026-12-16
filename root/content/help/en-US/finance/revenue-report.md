@@ -1,6 +1,7 @@
 ---
 title: Revenue report
 description: See what the orders placed in a day, week, month or any period come to, what was collected and refunded, and what is still to pay.
+keywords: revenue, sales report, income, earnings, money, total, collected, refunded, outstanding, unpaid, report
 order: 10
 updated: 2026-12-06
 ---

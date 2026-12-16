@@ -1,6 +1,7 @@
 ---
 title: Setting up your stores
 description: Add your physical branches and online stores, and set their opening hours.
+keywords: store, branch, branches, location, shop, opening hours, open hours, online store, multiple branches, add store
 order: 30
 updated: 2026-12-05
 ---

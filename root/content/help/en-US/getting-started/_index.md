@@ -1,6 +1,7 @@
 ---
 title: Getting started
 description: Create your account, set up your business and add your stores.
+keywords: getting started, start, begin, new, first steps, how to start
 order: 10
 updated: 2026-12-05
 ---

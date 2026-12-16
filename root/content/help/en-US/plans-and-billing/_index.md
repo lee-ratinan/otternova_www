@@ -1,6 +1,7 @@
 ---
 title: Plans and billing
 description: Compare the plans, subscribe, pay, and change or cancel your business's plan.
+keywords: plans, billing, subscription, price, pricing
 order: 20
 updated: 2026-12-05
 ---

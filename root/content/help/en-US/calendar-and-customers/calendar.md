@@ -1,6 +1,7 @@
 ---
 title: Calendar
 description: See the appointments and group sessions booked on a day, with who works them, the rooms they use and the customers who come.
+keywords: calendar, schedule, appointment, booking, bookings today, timetable, agenda, who is working
 order: 10
 updated: 2026-12-06
 ---

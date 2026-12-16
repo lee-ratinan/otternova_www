@@ -1,6 +1,7 @@
 ---
 title: Salary and commission
 description: Record each person's salary, set how your business pays commission, and see what everyone earns in a pay period.
+keywords: salary, wage, pay, payroll, commission, earnings, how much staff earn
 order: 50
 updated: 2026-12-06
 ---

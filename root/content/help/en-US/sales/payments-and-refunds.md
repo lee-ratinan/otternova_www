@@ -1,6 +1,7 @@
 ---
 title: Payments and refunds
 description: Record what customers pay, confirm the transfers they report with a slip, and give money back.
+keywords: payment, pay, refund, money back, transfer slip, slip, bank transfer, confirm payment, verify payment, deposit, partial payment, unpaid
 order: 30
 updated: 2026-12-06
 ---
