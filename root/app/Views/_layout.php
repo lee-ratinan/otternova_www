@@ -187,7 +187,7 @@
         <div class="container position-relative d-flex align-items-center justify-content-between">
             <a href="<?= base_url($locale . '/home') ?>" class="logo d-flex align-items-center">
                 <?php $festiveLogo = trim((string) env('FESTIVE_LOGO')); // empty: the usual logo ?>
-                <img src="<?= assets_url($festiveLogo !== '' ? 'img/festive-logos/' . $festiveLogo . '.webp' : 'img/logo-dark.webp') ?>" alt="">
+                <img src="<?= assets_url($festiveLogo !== '' ? 'img/festive-logos/' . $festiveLogo . '.webp' : 'img/logo-dark.webp') ?>" alt="<?= esc(lang('Meta.site-title')) ?>">
                 <span class="sitename"><img src="<?= assets_url('img/otternova-text-logo-white.webp') ?>" alt="<?= esc(lang('Meta.site-title')) ?>" width="2000" height="400"></span>
             </a>
             <nav id="navmenu" class="navmenu">
