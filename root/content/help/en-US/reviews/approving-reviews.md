@@ -29,7 +29,7 @@ Every new review starts as **Pending**.
 ## Approving a review
 
 Click **Approve** beside the review. It is shown to other customers on the page of the product or service,
-and counts towards its rating and your business's.
+and counts toward its rating and your business's.
 
 ## Hiding a review
 

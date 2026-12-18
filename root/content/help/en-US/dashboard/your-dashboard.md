@@ -55,8 +55,8 @@ The orders that need something done:
 |---|---|---|
 | **Open** | New orders nobody has started on | Start on them; see [[sales/orders]] |
 | **Awaiting payment** | Orders not paid yet | Check transfers and slips; see [[sales/payments-and-refunds]] |
-| **To fulfil** | Products not yet sent | Send or hand them over |
-| **Refunds due** | Cancelled orders with money to give back. Owners and managers only. | Record the refund |
+| **To fulfill** | Products not yet sent | Send or hand them over |
+| **Refunds due** | Canceled orders with money to give back. Owners and managers only. | Record the refund |
 
 Below are the **Latest orders**. Click one to open it.
 

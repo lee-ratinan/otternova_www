@@ -24,7 +24,7 @@ OtterNova doesn't pay anyone. Use the report to pay your people your own way.
 
 | Cycle | A period runs |
 |---|---|
-| **Weekly** | Monday to Sunday |
+| **Weekly** | Monday through Sunday |
 | **Semi-monthly** | The 1st to the 15th, or the 16th to the month's end |
 | **Monthly** | The whole month |
 
@@ -42,7 +42,7 @@ Each person who earns anything in the period is listed with their role:
 | Column | What it is |
 |---|---|
 | **Salary** | Their salary for the period. |
-| **Services performed** | The sales of the services they performed, counted towards their commission. |
+| **Services performed** | The sales of the services they performed, counted toward their commission. |
 | **Commission** | What they earn on those services. |
 | **Total** | Salary plus commission. |
 
@@ -65,7 +65,7 @@ For each salary that covers part of the period: the **Salary per period**, the *
 days in the period, and the **Amount**, worked out as the salary × the days covered ÷ the days in the
 period.
 
-For example, someone on 30,000.00 a month who starts on 21 June gets 30,000.00 × 10 ÷ 30 days = 10,000.00
+For example, someone on 30,000.00 a month who starts on June 21 gets 30,000.00 × 10 ÷ 30 days = 10,000.00
 for June.
 
 ### Commission
@@ -79,7 +79,7 @@ performed**, the **Threshold**, and their **Total pay**.
 - Only **services** earn commission: appointments and group sessions, not products.
 - A service counts when it is **performed**, in the period its time slot starts in, not when it was ordered
   or paid.
-- Orders that were cancelled don't count. Orders marked a no-show still do, as the time was set aside.
+- Orders that were canceled don't count. Orders marked a no-show still do, as the time was set aside.
 - The amount is the line's price **after** its discount and **without** tax.
 - When a session has several slots, the amount is shared evenly between the slots. Each slot's share is
   then shared evenly between the people who work it. The breakdown shows this, such as *slot 2 of 5, with

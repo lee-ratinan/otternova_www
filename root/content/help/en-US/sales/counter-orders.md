@@ -56,18 +56,18 @@ Enter the customer's **First name**, and an **Email** or a **Telephone** number.
 
 ## 4. The products
 
-By default, **Handed over at the counter now** is ticked: the products are taken from this store's stock,
+By default, **Handed over at the counter now** is checked: the products are taken from this store's stock,
 and marked fulfilled.
 
-To send them instead, untick it, then pick the **Shipping method** and enter the address, the store to
+To send them instead, uncheck it, then pick the **Shipping method** and enter the address, the store to
 **Pick up at**, or the **Locker or pickup point**. See [[business/shipping-methods]].
 
 ## 5. Payment
 
 1. Pick the **Payment method**; see [[business/payment-methods]].
 2. Enter a **Discount code** if the customer has one; see [[business/discounts]].
-3. Tick **Paid now, in full** if the customer pays the whole total now. The payment is recorded as received,
-   by you. Leave it unticked to collect the money later; see [[sales/payments-and-refunds]].
+3. Check **Paid now, in full** if the customer pays the whole total now. The payment is recorded as received,
+   by you. Leave it unchecked to collect the money later; see [[sales/payments-and-refunds]].
 
 Check the **Subtotal**, **Shipping**, tax and **Total**, then click **Create order**.
 

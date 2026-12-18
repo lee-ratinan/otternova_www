@@ -94,7 +94,7 @@ when the fee is based on weight. Leave it empty for no free shipping.
 ## Where you deliver
 
 A home delivery method delivers either **Anywhere** in your business's country, or **Only these
-provinces**: tick each province you deliver to. Customers with an address in another province can't choose
+provinces**: check each province you deliver to. Customers with an address in another province can't choose
 the method. Delivery to other countries isn't offered yet.
 
 > [!TIP]

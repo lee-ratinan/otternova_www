@@ -6,8 +6,8 @@ order: 60
 updated: 2026-12-06
 ---
 
-A **session** is one run of a group service, on dates and times you set, such as *Thai Cooking, Saturday
-10 January* or *Japanese Basic Course 1, starting 10 November*. Customers book a seat in a session, and
+A **session** is one run of a group service, on dates and times you set, such as *Thai Cooking, Saturday,
+January 10* or *Japanese Basic Course 1, starting November 10*. Customers book a seat in a session, and
 the seat covers the whole session.
 
 A session meets in one or more **slots**. A one-morning workshop has one slot; a five-week course that
@@ -36,7 +36,7 @@ Go to **Products and Services** → **Sessions** and click **Add Session**.
 |---|---|
 | **Service** * | The group variant. It cannot change once the session is added. |
 | **Store** * | Where it is held. It cannot change once the session is added. |
-| **Name** * | A name customers will recognise, such as *Japanese Basic Course 1 starting 10 Nov 2026 with Jiro Sensei*. |
+| **Name** * | A name customers will recognize, such as *Japanese Basic Course 1 starting Nov 10, 2026, with Jiro Sensei*. |
 | **Description** | Anything else customers should know about this run, such as what to bring. |
 | **Capacity** | The most customers it takes. Left empty, it is the service's. |
 | **Booking Closes** | When customers can no longer book, in the store's time. See [When booking closes](#when-booking-closes). |
@@ -84,12 +84,12 @@ To add more slots quickly:
 | **Draft** | Not offered yet. It may still be incomplete, such as missing people or rooms. |
 | **Open** | Customers can book it. |
 | **Closed** | Takes no more bookings. Customers who booked still attend. |
-| **Cancelled** | The people and rooms of every slot are released. It can no longer be changed. |
+| **Canceled** | The people and rooms of every slot are released. It can no longer be changed. |
 
 An open or closed session needs at least one scheduled slot, with all the people and resources it needs.
 
 > [!CAUTION]
-> **Cancelled** cannot be undone. To stop taking bookings but still run the session, use **Closed**.
+> **Canceled** cannot be undone. To stop taking bookings but still run the session, use **Closed**.
 
 ## When booking closes
 
@@ -105,7 +105,7 @@ Open the session from the list, then click **Edit**. You can change everything b
 store.
 
 - **Capacity** cannot go below the seats already booked.
-- To drop a saved slot, set its **Status** to **Cancelled** and save. Its people and rooms are released.
+- To drop a saved slot, set its **Status** to **Canceled** and save. Its people and rooms are released.
   A saved slot cannot be removed; **Remove** only takes away a slot that has not been saved yet.
 
 ## The list of sessions

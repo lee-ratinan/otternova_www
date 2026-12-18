@@ -46,4 +46,4 @@ The page is called "Our staff" unless you choose your own words. Under **Website
 **What you call your people**, you can call your staff "therapists", "teachers" or anything else, and the
 page becomes "Our therapists". See [[website/website-settings]].
 
-The page uses your website's colours, fonts and logo too.
+The page uses your website's colors, fonts and logo too.

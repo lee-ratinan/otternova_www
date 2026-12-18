@@ -38,7 +38,7 @@ This means:
    - **Full name**: your name.
    - **Email**: the address you will sign in with.
    - **Password**: at least 8 characters. Use a mix of letters, numbers and symbols.
-3. Read the Terms of Service and Privacy Policy, then tick **I agree to the Terms of Service and Privacy Policy**.
+3. Read the Terms of Service and Privacy Policy, then check **I agree to the Terms of Service and Privacy Policy**.
 4. Choose **Create Account**.
 
 We send an activation link to your email address.
@@ -55,7 +55,7 @@ We send an activation link to your email address.
 
 1. Enter your email and password, and choose **Sign In**.
 2. If we ask for a **Verification code**, we have sent a 6-digit code to your email. Enter it and choose **Verify**.
-3. If we have updated our Terms of Service or Privacy Policy since you signed up, read them, tick
+3. If we have updated our Terms of Service or Privacy Policy since you signed up, read them, check
    **I have read and agree to the documents above**, and choose **Accept and continue**.
 
 Your account doesn't have a business yet, so OtterNova takes you straight to **Create Your Business**.

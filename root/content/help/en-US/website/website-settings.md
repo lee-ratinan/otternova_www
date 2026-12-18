@@ -1,6 +1,6 @@
 ---
 title: Setting up your website
-description: Choose your website's languages, fonts, colours and logo, write your main page, and pick the items it features.
+description: Choose your website's languages, fonts, colors and logo, write your main page, and pick the items it features.
 keywords: website, logo, colour, color, theme, font, language, languages, design, appearance, look, featured
 order: 10
 updated: 2026-12-05
@@ -78,24 +78,24 @@ What search results and shared links show:
 - **Description**: a short summary shown under the title in search results (up to 160 characters)
 - **Keywords**: separated by commas, such as `coffee, bakery, Bangkok`
 
-## Colours
+## Colors
 
-Six colours apply to your pages in every language:
+Six colors apply to your pages in every language:
 
-| Colour | Where it is used |
+| Color | Where it is used |
 |---|---|
 | **Background** | Behind everything on the page |
 | **Text** | Most of the text |
 | **Headings** | Titles and headings |
-| **Accent** | Your brand colour: buttons, links and what should stand out |
+| **Accent** | Your brand color: buttons, links and what should stand out |
 | **Cards** | Boxes set apart from the background, such as product cards |
-| **Text on Accent** | Text on buttons and other accent-coloured areas |
+| **Text on Accent** | Text on buttons and other accent-colored areas |
 
-Pick a colour with the swatch, or type its code, such as `#1a73e8`. **Back to the standard colours** undoes
+Pick a color with the swatch, or type its code, such as `#1a73e8`. **Back to the standard colors** undoes
 your choices.
 
 > [!TIP]
-> Make sure **Text on Accent** is easy to read on your **Accent** colour. The preview shows them together.
+> Make sure **Text on Accent** is easy to read on your **Accent** color. The preview shows them together.
 
 ## Logo
 

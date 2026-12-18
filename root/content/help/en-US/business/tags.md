@@ -36,7 +36,7 @@ To remove a tag, click its **Remove** button, then **Save**.
 As you type, OtterNova suggests tags other businesses already use, with how many businesses use each.
 Pick a suggestion to use the same words as other businesses, so customers find you all with one search.
 
-Tags are shared by every business. A tag written like one that exists already is that tag, spelt as it
+Tags are shared by every business. A tag written like one that exists already is that tag, spelled as it
 was first written. A tag nobody else uses yet is made new.
 
 ## Tags in several languages

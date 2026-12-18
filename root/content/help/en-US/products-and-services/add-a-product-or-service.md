@@ -35,7 +35,7 @@ its tax, its variants and its name in other languages. Pictures are added once i
 |---|---|
 | **Active** | On sale. |
 | **Inactive** | Not on sale, such as while you are still setting it up, or for a season. You can make it active again. |
-| **Discontinued** | No longer sold, for good. It cannot be made active again, and it no longer counts towards your plan's limit. |
+| **Discontinued** | No longer sold, for good. It cannot be made active again, and it no longer counts toward your plan's limit. |
 
 > [!CAUTION]
 > **Discontinued** cannot be undone. To stop selling something for a while, use **Inactive**.
@@ -122,4 +122,4 @@ the product or service tells you what and why:
 - **Blocked by Otternova**: it is taken off sale. Make the change and save it. It can go on sale again once
   OtterNova unblocks it.
 - **Removed by Otternova**: it is removed for good and can no longer be changed or sold. Orders already
-  placed are still honoured.
+  placed are still honored.

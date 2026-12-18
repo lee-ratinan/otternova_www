@@ -15,7 +15,7 @@ services they have, and their salary today. Click a person to open their page.
 
 ## Stores
 
-Under **Stores**, tick the stores the person **Works In**, then save. Someone can work in more than one
+Under **Stores**, check the stores the person **Works In**, then save. Someone can work in more than one
 store.
 
 You need at least one store first. See [[getting-started/setting-your-stores]].
@@ -26,10 +26,10 @@ You need at least one store first. See [[getting-started/setting-your-stores]].
 
 ## Services and commission
 
-Under **Services and Commission**, tick the services this person may perform. Customers can only book
-someone for a service that is ticked for them, so they are never booked for one they cannot do.
+Under **Services and Commission**, check the services this person may perform. Customers can only book
+someone for a service that is checked for them, so they are never booked for one they cannot do.
 
-For each ticked service, set what they earn on it:
+For each checked service, set what they earn on it:
 
 | Commission unit | Meaning |
 |---|---|
@@ -45,7 +45,7 @@ your business's threshold, or enter 0 for no threshold for them. See
 Click save to keep the services and commission together.
 
 > [!WARNING]
-> You cannot untick a service while the person is still assigned to its upcoming sessions. The page tells
+> You cannot uncheck a service while the person is still assigned to its upcoming sessions. The page tells
 > you which sessions; remove them from those sessions first.
 
 ## Also on this page

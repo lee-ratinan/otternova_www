@@ -33,7 +33,7 @@ Go to **Products and Services** → **Variant Options** and click **Add New Opti
    its own name.
 2. Under **Choices**, click **Add Choice** for each choice, and enter it, such as *Small*. Up to 128
    characters. An option cannot have the same choice twice.
-3. For a colour, you can tick **Give this choice a colour** and pick it, so customers see the colour.
+3. For a color, you can check **Give this choice a color** and pick it, so customers see the color.
 4. Put the choices in the order customers see them, with **Move up** and **Move down**.
 5. Under **In** each language of your website, you can enter the choice in that language.
 6. Under **Option Name in Other Languages**, you can enter the option's name in each language of your

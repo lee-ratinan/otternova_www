@@ -62,7 +62,7 @@ OtterNova creates the subscription and its first invoice. The subscription shows
 until that invoice is paid.
 
 > [!WARNING]
-> Pay the first invoice within **24 hours**. After that it is cancelled, and you subscribe again to get a new one.
+> Pay the first invoice within **24 hours**. After that it is canceled, and you subscribe again to get a new one.
 
 ### Use a discount code
 
@@ -120,7 +120,7 @@ To move back to Free, cancel your subscription instead.
 - **Cancel at End of Period**: the business keeps its plan until the end of the period it has paid for,
   then moves to **Free**. You can choose **Resume Subscription** before then to keep it.
 - **Cancel Subscription**: for a subscription that is awaiting payment or suspended. It ends at once, and
-  its unpaid invoice is cancelled.
+  its unpaid invoice is canceled.
 
 ## Moving to a smaller plan
 

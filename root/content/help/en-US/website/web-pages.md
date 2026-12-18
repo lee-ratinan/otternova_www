@@ -12,7 +12,7 @@ story, your services, your work, what customers say, and why they choose you. Go
 
 > [!IMPORTANT]
 > Set up your website first: [[website/website-settings]]. Your web pages use its languages, fonts and
-> colours, and you cannot add a page until it has at least one language.
+> colors, and you cannot add a page until it has at least one language.
 
 ## What your plan allows
 

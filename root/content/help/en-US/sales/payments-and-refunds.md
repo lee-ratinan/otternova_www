@@ -56,9 +56,9 @@ Only owners and managers can record refunds.
 
 The order becomes **Partially refunded** or **Refunded**.
 
-## Refunds of cancelled orders
+## Refunds of canceled orders
 
-When an order that was paid is cancelled, the order shows **Refund due**, with the amount, and owners and
+When an order that was paid is canceled, the order shows **Refund due**, with the amount, and owners and
 managers are notified. In the list, filter **Refund** by **Refund due** to find them all.
 
 - Record the refund as above. Once all of it is refunded, the order shows *Refund settled*.

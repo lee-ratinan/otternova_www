@@ -44,8 +44,8 @@ Some people only serve certain customers, such as a therapist who only serves fe
 teacher who only teaches children. Set it under **Customer Restrictions**. It applies to every service the
 person performs.
 
-- **Does Not Serve**: tick **Male customers**, **Female customers** or **Non-binary customers**. Leave
-  all unticked to serve every customer.
+- **Does Not Serve**: check **Male customers**, **Female customers** or **Non-binary customers**. Leave
+  all unchecked to serve every customer.
 - **Youngest Age Served** and **Oldest Age Served**: leave both empty to serve customers of any age, or
   fill in one or both.
 
@@ -56,7 +56,7 @@ for your customers under [[website/website-settings|What you call your people]].
 ### How customers see restrictions
 
 - On your staff page, under the person.
-- When choosing a time with the person, where the customer must tick that the notes do not apply to the
+- When choosing a time with the person, where the customer must confirm that the notes do not apply to the
   person receiving the service before they can book.
 
 > [!IMPORTANT]

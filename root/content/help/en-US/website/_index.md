@@ -12,7 +12,7 @@ they say.
 
 | Menu item | What it does | Plans |
 |---|---|---|
-| **Website** | Languages, fonts, colours, logo, main-page text and featured items | Every plan |
+| **Website** | Languages, fonts, colors, logo, main-page text and featured items | Every plan |
 | **Web Pages** | Pages you design yourself, such as your own home page or an About page | Boost, Velocity, Quantum |
 | **Announcement** | A line at the top of your pages and a popup image, for a set time | Boost, Velocity, Quantum |
 
@@ -21,7 +21,7 @@ they say.
 
 Work through them in this order:
 
-1. [[website/website-settings]]: do this first. Your web pages use its languages, fonts and colours.
+1. [[website/website-settings]]: do this first. Your web pages use its languages, fonts and colors.
 2. [[website/web-pages]]
 3. [[website/announcement]]
 

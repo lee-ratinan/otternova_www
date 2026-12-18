@@ -18,7 +18,7 @@ report to pay your people your own way.
 
 | Period | Runs |
 |---|---|
-| **Weekly** | Monday to Sunday |
+| **Weekly** | Monday through Sunday |
 | **Semi-monthly** | The 1st to the 15th, and the 16th to the month's end |
 | **Monthly** | The whole month |
 

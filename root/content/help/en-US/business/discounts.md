@@ -92,7 +92,7 @@ The customer, or your staff at the counter, sees why:
 | **Used up** | It reached its **Maximum Uses**. |
 | **Inactive** | You turned it off. |
 
-Each order placed with a code counts as one use. When an order is cancelled, its use is given back.
+Each order placed with a code counts as one use. When an order is canceled, its use is given back.
 
 ## Changing or stopping a discount
 

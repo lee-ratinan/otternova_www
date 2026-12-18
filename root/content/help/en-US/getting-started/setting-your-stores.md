@@ -39,7 +39,7 @@ business upgrades its plan; see [[plans-and-billing/choose-a-plan]].
 ### Store
 
 - **Store Name**: no two stores of the same business can have the same name. Use something customers will
-  recognise, such as *Otter Café Silom*.
+  recognize, such as *Otter Café Silom*.
 - **Store Type**: **Physical Store** or **Online Store**. The address fields are hidden for an online store.
 - **Timezone**: the store's opening hours are in this timezone. If your business has stores in different
   timezones, set each one's own.

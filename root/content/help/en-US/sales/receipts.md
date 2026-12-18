@@ -33,5 +33,5 @@ You can print the same receipt again, such as when the paper jams.
 | A receipt can be printed once the order is paid in full. | There is still a balance due. See [[sales/payments-and-refunds]]. |
 | Receipts can only be printed on the day the order was paid. | It was paid on an earlier day. |
 | Some of this order has been refunded… | It has been partly or fully refunded. |
-| This order was cancelled… / marked a no-show… | It has ended. |
+| This order was canceled… / marked a no-show… | It has ended. |
 | No store of this order has a receipt printer… | Set up a **Receipt Printer** on the store. |

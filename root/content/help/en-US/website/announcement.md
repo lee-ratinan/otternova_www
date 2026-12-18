@@ -33,7 +33,7 @@ Both come in each language of your website. Set up your languages first: [[websi
 3. Optionally, add a **Link**: an `https://` address the line opens, such as one of your products or pages.
 4. Click **Start**.
 
-The **Preview** on the right shows roughly how your pages will show it, in your own colours. Pick a
+The **Preview** on the right shows roughly how your pages will show it, in your own colors. Pick a
 language above it to check each one.
 
 ## Add the popup image
@@ -44,7 +44,7 @@ You can add images once the announcement is saved.
    languages can only have an image once it has one.
 2. Choose a PNG, JPEG or WebP image, then click **Upload**.
 
-The image is shown at 700 × 500 pixels. A larger picture is cropped to fit from its centre, and a smaller
+The image is shown at 700 × 500 pixels. A larger picture is cropped to fit from its center, and a smaller
 one is refused. A language without its own image shows the default language's.
 
 To take an image off, click **Remove**. The default language's image goes last, after the other languages'.

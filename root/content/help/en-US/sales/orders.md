@@ -14,7 +14,7 @@ was **Placed**, the **Customer**, the number of **Items**, the **Total**, and it
 - **Search**: an order number, or the customer's name, email or telephone number.
 - **From** and **To**: the days the orders were placed, both included.
 - **Order status**, **Payment status** and **Fulfillment status**: show only orders with that status.
-- **Refund**: pick **Refund due** to find cancelled orders that still need money given back.
+- **Refund**: pick **Refund due** to find canceled orders that still need money given back.
 
 Click **Reset** to clear the filters, and **View** to open an order.
 
@@ -45,7 +45,7 @@ How far your business is with the order. You set it.
 | **Open** | New. Nobody has started on it. |
 | **In progress** | You are working on it, such as packing the products. |
 | **Closed** | Done. |
-| **Cancelled** | Cancelled by you or the customer. See [[sales/changing-bookings]]. |
+| **Canceled** | Canceled by you or the customer. See [[sales/changing-bookings]]. |
 | **No-show** | The customer did not come. See [[sales/changing-bookings]]. |
 
 ### Payment status
@@ -79,7 +79,7 @@ How far the products have been sent or handed over. Only for orders with product
 3. Click **Save statuses**.
 
 > [!IMPORTANT]
-> Once any product has been sent, the order can no longer be cancelled. Set **Fulfillment status** only
+> Once any product has been sent, the order can no longer be canceled. Set **Fulfillment status** only
 > when the products have really left.
 
-A cancelled or no-show order's statuses can no longer change.
+A canceled or no-show order's statuses can no longer change.

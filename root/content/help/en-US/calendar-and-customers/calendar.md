@@ -34,7 +34,7 @@ them yours*.
 
 ### Only mine
 
-Tick **Only mine** to see only the bookings you work.
+Check **Only mine** to see only the bookings you work.
 
 > [!TIP]
 > Staff can check **Only mine** at the start of each day to see their own schedule, with the room for each
@@ -55,7 +55,7 @@ same day.
 
 ## What is not on the calendar
 
-- Cancelled sessions and cancelled slots.
+- Canceled sessions and canceled slots.
 - Orders of products only; see [[sales/orders]].
 
 To schedule a group session, see [[products-and-services/sessions]]. To move an appointment, see

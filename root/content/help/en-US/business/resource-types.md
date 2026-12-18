@@ -60,7 +60,7 @@ To change the type, click **Edit**.
 A resource type does nothing until a service needs it.
 
 1. Go to **Products and Services** and open a saved service. (Products never need resources.)
-2. In the **Resources Needed** card, tick each type the service needs.
+2. In the **Resources Needed** card, check each type the service needs.
 3. Under **Quantity**, enter how many of that type one booking holds, from 1 to 255.
 4. Save the card.
 
@@ -76,7 +76,7 @@ The quantity is per booking, not per customer:
 | Hot-stone massage | 1 × *Massage Room* and 1 × *Hot-stone Kit* | A service can need more than one type |
 
 The needs are on the service, so all its variants, such as 60 and 90 minutes, need the same.
-To stop a service needing a type, untick it and save.
+To stop a service needing a type, uncheck it and save.
 
 > [!WARNING]
 > A service that needs a type can only be booked at a store that has enough **active** resources of that
@@ -91,5 +91,5 @@ Resource types can't be deleted. To stop using one, set its **Status** to **Inac
 - It can't be added to a service, and new resources can't be of this type.
 - Bookings that already held its resources keep them.
 
-Untick the type on its services first, unless you mean to stop those services being booked. Set it back to
+Uncheck the type on its services first, unless you mean to stop those services being booked. Set it back to
 **Active** to use it again.
