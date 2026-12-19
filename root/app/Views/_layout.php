@@ -68,9 +68,6 @@
     <link href="<?= assets_url('themes/www/css/main.css') ?>" rel="stylesheet">
     <style>
         :root {<?php foreach ($css as $key => $values) : ?><?= $key . ': ' . $values ?>;<?php endforeach; ?>}
-        /* The site name in the header is not a heading: each page has its own h1 */
-        .header .logo .sitename { font-size: 30px; margin: 0; font-weight: 700; color: var(--heading-color); line-height: 1; }
-        .header .logo .sitename img { height: 26px; width: auto; max-height: none; margin-right: 0; }
         .mobile-nav-toggle { background: none; border: 0; padding: 0; }
         .skip-link { position: absolute; left: 1rem; top: -100px; z-index: 100001; padding: .5rem 1rem; background: var(--surface-color, #fff); color: var(--default-color, #000); }
         .skip-link:focus { top: 1rem; }
@@ -186,8 +183,7 @@
     <div class="branding d-flex align-items-center">
         <div class="container position-relative d-flex align-items-center justify-content-between">
             <a href="<?= base_url($locale . '/home') ?>" class="logo d-flex align-items-center">
-                <?php $festiveLogo = trim((string) env('FESTIVE_LOGO')); // empty: the usual logo ?>
-                <img src="<?= assets_url($festiveLogo !== '' ? 'img/festive-logos/' . $festiveLogo . '.webp' : 'img/logo-dark.webp') ?>" alt="<?= esc(lang('Meta.site-title')) ?>">
+                <img src="<?= assets_url('img/logo') ?>" alt="<?= esc(lang('Meta.site-title')) ?>">
                 <span class="sitename"><img src="<?= assets_url('img/otternova-text-logo-white.webp') ?>" alt="<?= esc(lang('Meta.site-title')) ?>" width="2000" height="400"></span>
             </a>
             <nav id="navmenu" class="navmenu">
