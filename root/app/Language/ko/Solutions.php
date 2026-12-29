@@ -36,7 +36,7 @@ return [
                 'description' => '상세한 리포트로 예약, 직원 가용 시간, 세션 기록을 파악하세요. 수수료 계산, 사업 계획, 매출을 이끄는 요인 파악에 이상적입니다.',
             ],
         ],
-        'create-account' => '무료 계정 만들기',
+        'create-account' => '내 무료 워크스페이스 받기',
         'support-locals' => [
             'title'       => '로컬을 응원합니다',
             'description' => '저희는 동남아시아에 기반을 둔 로컬 팀입니다',

@@ -12,7 +12,7 @@ return [
     'per-month'           => '/month',
     'per-year'            => '/year',
     'forever'             => 'Forever', // Free forever
-    'buy-now'             => 'Get Started',
+    'buy-now'             => 'Start for free',
     'saving'              => '<small>From</small> {0}{1} <small>(-{2}%)</small>',
     'contact-sales'       => 'Contact Sales',
     'tax-info'            => 'No tax is applicable. OtterNova is not a VAT-registered entity.',

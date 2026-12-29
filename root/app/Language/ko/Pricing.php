@@ -12,7 +12,7 @@ return [
     'per-month'           => '/월',
     'per-year'            => '/년',
     'forever'             => '평생', // Free forever
-    'buy-now'             => '시작하기',
+    'buy-now'             => '무료로 시작하기',
     'saving'              => '{0}{1}<small>부터</small> <small>(-{2}%)</small>',
     'contact-sales'       => '영업팀 문의',
     'tax-info'            => '세금이 부과되지 않습니다. OtterNova는 부가가치세(VAT) 등록 사업자가 아닙니다.',

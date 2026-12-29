@@ -12,7 +12,7 @@ return [
     'per-month'           => '/bulan',
     'per-year'            => '/tahun',
     'forever'             => 'Selamanya', // Free forever
-    'buy-now'             => 'Mulai Sekarang',
+    'buy-now'             => 'Mulai Gratis',
     'saving'              => '<small>Mulai</small> {0}{1} <small>(-{2}%)</small>',
     'contact-sales'       => 'Hubungi Tim Penjualan',
     'tax-info'            => 'Tidak dikenakan pajak. OtterNova bukan entitas yang terdaftar sebagai wajib PPN.',

@@ -36,7 +36,7 @@ return [
                 'description' => 'Pantau pemesanan, ketersediaan staf, dan riwayat sesi dengan laporan terperinci. Ideal untuk menghitung komisi, merencanakan bisnis, dan memahami apa yang mendorong pendapatan Anda.',
             ],
         ],
-        'create-account' => 'Buat Akun Gratis Anda',
+        'create-account' => 'Ambil Ruang Kerja Gratis Saya',
         'support-locals' => [
             'title'       => 'Dukung Produk Lokal',
             'description' => 'Kami adalah tim lokal yang berbasis di Asia Tenggara',

@@ -44,7 +44,7 @@ return [
                 'description' => '您专心做生意，安全交给我们。我们打造的一切都遵循行业标准规范。',
             ],
         ],
-        'start-now'   => '免费开始',
+        'start-now'   => '看看实际效果',
         'learn-more'  => '了解更多',
         'guarantee'   => '所有基本功能永久免费！',
     ],

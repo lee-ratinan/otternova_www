@@ -44,7 +44,7 @@ return [
                 'description' => 'Focus on your business and leave the security to us. Everything we build follows industry-standard practices.',
             ],
         ],
-        'start-now'   => 'Start for Free',
+        'start-now'   => 'See it in action',
         'learn-more'  => 'Learn More',
         'guarantee'   => 'All basic features are free, forever!',
     ],

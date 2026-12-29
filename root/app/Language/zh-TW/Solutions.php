@@ -36,7 +36,7 @@ return [
                 'description' => '透過詳細的報表追蹤預約、員工可用時段與課程紀錄。非常適合計算抽成、規劃事業，以及了解推動營收的關鍵。',
             ],
         ],
-        'create-account' => '建立免費帳號',
+        'create-account' => '領取我的免費工作區',
         'support-locals' => [
             'title'       => '支持在地',
             'description' => '我們是一支立足東南亞的在地團隊',

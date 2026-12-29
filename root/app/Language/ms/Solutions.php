@@ -36,7 +36,7 @@ return [
                 'description' => 'Jejaki tempahan, ketersediaan kakitangan dan sejarah sesi dengan laporan terperinci. Sesuai untuk mengira komisen, merancang perniagaan dan memahami apa yang memacu pendapatan anda.',
             ],
         ],
-        'create-account' => 'Cipta Akaun Percuma Anda',
+        'create-account' => 'Dapatkan Ruang Kerja Percuma Saya',
         'support-locals' => [
             'title'       => 'Sokong Tempatan',
             'description' => 'Kami pasukan tempatan yang berpangkalan di Asia Tenggara',

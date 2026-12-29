@@ -44,7 +44,7 @@ return [
                 'description' => 'Fokus pada perniagaan anda dan serahkan soal keselamatan kepada kami. Semua yang kami bina mematuhi amalan standard industri.',
             ],
         ],
-        'start-now'   => 'Mula Secara Percuma',
+        'start-now'   => 'Lihat Cara Ia Berfungsi',
         'learn-more'  => 'Ketahui Lebih Lanjut',
         'guarantee'   => 'Semua ciri asas percuma, selama-lamanya!',
     ],

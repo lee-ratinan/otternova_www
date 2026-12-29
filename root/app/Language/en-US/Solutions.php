@@ -36,7 +36,7 @@ return [
                 'description' => 'Track bookings, staff availability, and session history with detailed reports. Ideal for calculating commissions, planning your business, and understanding what drives your revenue.',
             ],
         ],
-        'create-account' => 'Create Your Free Account',
+        'create-account' => 'Claim my free workspace',
         'support-locals' => [
             'title'       => 'Support Local',
             'description' => 'We’re a team of locals based in Southeast Asia',

@@ -12,7 +12,7 @@ return [
     'per-month'           => '/月',
     'per-year'            => '/年',
     'forever'             => '永久', // Free forever
-    'buy-now'             => '立即開始',
+    'buy-now'             => '免費開始',
     'saving'              => '<small>低至</small> {0}{1} <small>(-{2}%)</small>',
     'contact-sales'       => '聯絡業務',
     'tax-info'            => '無須繳稅。OtterNova 並非已登記營業稅（VAT）的單位。',

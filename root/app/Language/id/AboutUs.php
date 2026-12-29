@@ -44,7 +44,7 @@ return [
                 'description' => 'Fokuslah pada bisnis Anda dan serahkan urusan keamanan kepada kami. Semua yang kami bangun mengikuti praktik standar industri.',
             ],
         ],
-        'start-now'   => 'Mulai Gratis',
+        'start-now'   => 'Lihat Cara Kerjanya',
         'learn-more'  => 'Pelajari Lebih Lanjut',
         'guarantee'   => 'Semua fitur dasar gratis, selamanya!',
     ],

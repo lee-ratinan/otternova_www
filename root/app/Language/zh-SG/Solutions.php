@@ -36,7 +36,7 @@ return [
                 'description' => '通过详细的报告追踪预约、员工空档和课程记录。非常适合计算佣金、规划业务，以及了解推动收入的因素。',
             ],
         ],
-        'create-account' => '创建免费账号',
+        'create-account' => '领取我的免费工作区',
         'support-locals' => [
             'title'       => '支持本地',
             'description' => '我们是一支扎根东南亚的本地团队',
