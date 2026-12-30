@@ -1,6 +1,6 @@
 <?php
 /**
- * Contact page: a "find a quick answer" box over the help center, then the contact form; see App\Controllers\Home::contact()
+ * Contact page: a "find a quick answer" box over the help center, then the contact form, hidden until asked for; see App\Controllers\Home::contact()
  * @var string      $locale
  * @var list<array> $helpIndex     help pages to search, from App\Libraries\HelpRepository::searchIndex() with their url
  * @var list<array> $helpTopics    help sections: slug, title
@@ -121,6 +121,13 @@ $this->extend('_layout');
                             <p class="text-center mt-3"><?= lang('Contact.form.disclaimer') ?></p>
                         </form>
                     </div>
+                    <?php /* The form stays hidden until "Still need help?" is clicked. A script hides it, right here so it never
+                       flashes, so it still shows without JavaScript or when there are no help pages to offer first. */ ?>
+                    <?php if ($helpIndex !== []): ?>
+                        <script <?= csp_script_nonce() ?>>
+                            document.getElementById('contact-form').hidden = location.hash !== '#contact-form';
+                        </script>
+                    <?php endif ?>
                 </div>
                 <div class="col-12 col-lg-6">
                     <div class="contact-cards-container">
@@ -377,6 +384,7 @@ $this->extend('_layout');
                 event.preventDefault();
                 setOpen(false);
                 const form = document.getElementById('contact-form');
+                form.hidden = false;
                 form.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
                 document.getElementById('name')?.focus({preventScroll: true});
             });
