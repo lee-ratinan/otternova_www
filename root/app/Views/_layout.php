@@ -284,8 +284,8 @@
             <span>Copyright © 2025-<?= date('Y') ?></span> <strong class="px-1 sitename"><?= lang('Meta.site-title') ?></strong> <span>All Rights Reserved</span> |
             <a href="<?= base_url($locale . '/terms-of-service') ?>"><?= lang('Meta.page-title.terms-of-service') ?></a> | <a href="<?= base_url($locale . '/privacy-policy') ?>"><?= lang('Meta.page-title.privacy-policy') ?></a>
         </p>
-        <p class="small">OtterNova plans to register as a sole proprietor with <abbr title="Department of Business Development Ministry of Commerce">DBD</abbr>, Thailand in early 2027.</p>
-        <p class="small">OtterNova มีการวางแผนไว้ว่าจะจดทะเบียนพาณิชย์กับกรมพัฒนาธุรกิจการค้า ช่วงต้นปี 2570</p>
+        <p class="small">OtterNova plans to register as a business in Thailand and Singapore in 2027.</p>
+        <p class="small">OtterNova มีการวางแผนไว้ว่าจะจดทะเบียนในประเทศไทยและสิงคโปร์ ในปี 2570</p>
     </div>
 </footer>
 <!-- Scroll Top -->
