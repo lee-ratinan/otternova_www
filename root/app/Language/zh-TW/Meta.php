@@ -1,6 +1,6 @@
 <?php
 return [
-    'more-languages-soon' => '更多語言即將推出！',
+    'more-languages-soon'     => '更多語言即將推出！',
     'site-title'              => '歐特諾瓦',
     'change-language'         => '變更語言',
     'page-title'              => [
@@ -13,7 +13,8 @@ return [
         'locale'           => '所有語言和地區',
         'terms-of-service' => '服務條款',
         'privacy-policy'   => '隱私權政策',
-        'help'           => '說明中心',
+        'help'             => '說明中心',
+        'blog'             => '部落格',
     ],
     'description'             => [
         'home'             => '用 AI 建立線上能見度。OtterNova 讓您在一個實惠的平台上推出網站、接受預約並販售商品。免費開始使用。',
@@ -25,7 +26,8 @@ return [
         'locale'           => '為 OtterNova 選擇您偏好的語言，以您選擇的語言瀏覽我們的網站、方案與服務。',
         'terms-of-service' => '閱讀使用 OtterNova 平台時適用的條款，包括網站架設、服務預約與商品販售功能。',
         'privacy-policy'   => '了解 OtterNova 在您使用我們的網站與平台服務時，如何蒐集、使用及保護您的個人資料。',
-        'help'           => '在 OtterNova 上設定並經營業務的逐步指南：網站、預約、商品、付款與方案。',
+        'help'             => '在 OtterNova 上設定並經營業務的逐步指南：網站、預約、商品、付款與方案。',
+        'blog'             => 'OtterNova 團隊帶來的最新消息、產品更新與小型企業經營秘訣。',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, 企業 AI, 線上能見度, 網站架設, 線上預約系統, 電商平台, 小型企業平台, 網路販售商品, 服務預約',
@@ -37,7 +39,8 @@ return [
         'locale'           => '變更語言, 語言設定, 繁體中文, 英文, OtterNova',
         'terms-of-service' => '服務條款, 使用條款, 使用者協議, 平台條款, OtterNova 條款',
         'privacy-policy'   => '隱私權政策, 資料保護, 個人資料, 資料隱私, OtterNova 隱私權',
-        'help'           => 'OtterNova 說明, 說明中心, 使用者指南, 使用方法, 教學, 入門, 常見問題',
+        'help'             => 'OtterNova 說明, 說明中心, 使用者指南, 使用方法, 教學, 入門, 常見問題',
+        'blog'             => 'OtterNova 部落格, 最新消息, 產品更新, 小型企業秘訣, 線上生意',
     ],
     'beta-bar'                => [
         'text'  => '目前處於 Beta 測試階段，即將開放註冊。',
@@ -58,8 +61,8 @@ return [
     'mode'                    => '模式',
     'links'                   => [
         'other-links' => '其他連結',
-        'client'      => '客戶系統',
-        'marketplace' => '市集',
+        'client'      => '客戶綜合中心',
+        'marketplace' => '歐特瑪（市集）',
     ],
     'region'                  => [
         'global'         => '全球',
@@ -70,12 +73,12 @@ return [
         'title'     => '即將推出',
         'paragraph' => '我們的水獺們正在努力為您打造超棒的產品！'
     ],
-    'not-found'            => [
+    'not-found'               => [
         'title'     => '找不到頁面',
         'paragraph' => '我們的水獺們找不到您要的頁面……',
         'action'    => '請檢查網址，或返回<a href="{0}">首頁</a>。',
     ],
-    'errors-message'       => [
+    'errors-message'          => [
         'whoops'     => '咦，好像有點不對勁。',
         'weHitASnag' => '很抱歉！我們的水獺們正在努力搶修，很快就會回來。',
     ],

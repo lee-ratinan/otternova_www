@@ -17,7 +17,9 @@
     }
     $url_part = $canonicalPath ?? (!empty($segments) ? implode('/', $segments) : ($uri ?? $slug));
     // One address per page and language: /th/ and /th/home are the same page, as are / and /home
-    $canonicalUrl = base_url(($hasLocale ? $locale . '/' : '') . $url_part);
+    // A page that exists in one language only (a blog post) names its one address itself, and has no translations to link
+    $hasTranslations = !isset($canonicalUrl);
+    $canonicalUrl  ??= base_url(($hasLocale ? $locale . '/' : '') . $url_part);
     ?>
     <title><?= $metaTitle ?> | <?= lang('Meta.site-title') ?></title>
     <meta name="description" content="<?= $metaDescription ?>">
@@ -73,10 +75,12 @@
         .skip-link:focus { top: 1rem; }
     </style>
     <!-- Link Languages -->
+    <?php if ($hasTranslations): ?>
     <?php foreach ($languages as $key => $value): ?>
         <link rel="alternate" hreflang="<?= esc($key) ?>" href="<?= esc(base_url($key . '/' . $url_part)) ?>">
     <?php endforeach; ?>
     <link rel="alternate" hreflang="x-default" href="<?= esc(base_url($url_part)) ?>">
+    <?php endif; ?>
     <link rel="canonical" href="<?= esc($canonicalUrl) ?>">
     <!-- =======================================================
     * Template Name: Passion
@@ -194,6 +198,7 @@
                     <li><a href="<?= base_url($locale . '/about-us') ?>" <?= ('about-us' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.about-us') ?></a></li>
                     <li><a href="<?= base_url($locale . '/help') ?>" <?= ('help' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.help') ?></a></li>
                     <li><a href="<?= base_url($locale . '/contact') ?>" <?= ('contact' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.contact') ?></a></li>
+                    <li><a href="<?= base_url($locale . '/blog') ?>" <?= ('blog' == $slug ? 'class="active"' : '') ?>><?= lang('Meta.page-title.blog') ?></a></li>
                     <li class="dropdown"><a href="<?= base_url($locale . '/locale') ?>"><span><?= lang('Meta.change-language') ?></span> <i class="bi bi-translate toggle-dropdown"></i></a>
                         <ul class="lang-menu">
                             <?php foreach (listLanguagesByCountry(true) as $country): ?>
@@ -257,6 +262,7 @@
                     <li><a href="<?= base_url($locale . '/about-us') ?>"><?= lang('Meta.page-title.about-us') ?></a></li>
                     <li><a href="<?= base_url($locale . '/contact') ?>"><?= lang('Meta.page-title.contact') ?></a></li>
                     <li><a href="<?= base_url($locale . '/help') ?>"><?= lang('Meta.page-title.help') ?></a></li>
+                    <li><a href="<?= base_url($locale . '/blog') ?>"><?= lang('Meta.page-title.blog') ?></a></li>
                     <li><a href="<?= base_url($locale . '/locale') ?>"><?= lang('Meta.change-language') ?></a></li>
                 </ul>
             </div>

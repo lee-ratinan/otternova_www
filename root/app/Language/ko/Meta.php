@@ -1,6 +1,6 @@
 <?php
 return [
-    'more-languages-soon' => '더 많은 언어가 곧 추가됩니다!',
+    'more-languages-soon'     => '더 많은 언어가 곧 추가됩니다!',
     'site-title'              => '오터노바',
     'change-language'         => '언어 변경',
     'page-title'              => [
@@ -13,7 +13,8 @@ return [
         'locale'           => '모든 언어 및 지역',
         'terms-of-service' => '서비스 이용약관',
         'privacy-policy'   => '개인정보 처리방침',
-        'help'           => '고객센터',
+        'help'             => '고객센터',
+        'blog'             => '블로그',
     ],
     'description'             => [
         'home'             => 'AI로 온라인 존재감을 만드세요. OtterNova 하나로 웹사이트 오픈, 예약 접수, 상품 판매를 합리적인 비용에 시작할 수 있습니다. 무료로 시작하세요.',
@@ -25,7 +26,8 @@ return [
         'locale'           => 'OtterNova에서 사용할 언어를 선택하고, 원하는 언어로 웹사이트, 요금제, 서비스를 둘러보세요.',
         'terms-of-service' => '웹사이트 빌더, 서비스 예약, 상품 판매 기능을 포함해 OtterNova 플랫폼을 이용할 때 적용되는 약관을 확인하세요.',
         'privacy-policy'   => '웹사이트와 플랫폼 서비스를 이용할 때 OtterNova가 개인정보를 어떻게 수집, 이용, 보호하는지 알아보세요.',
-        'help'           => 'OtterNova에서 비즈니스를 설정하고 운영하기 위한 단계별 가이드: 웹사이트, 예약, 상품, 결제, 요금제.',
+        'help'             => 'OtterNova에서 비즈니스를 설정하고 운영하기 위한 단계별 가이드: 웹사이트, 예약, 상품, 결제, 요금제.',
+        'blog'             => 'OtterNova 팀이 전하는 소식, 제품 업데이트, 소상공인을 위한 팁.',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, 비즈니스 AI, 온라인 존재감, 홈페이지 제작, 온라인 예약 시스템, 이커머스 플랫폼, 소상공인 플랫폼, 온라인 상품 판매, 서비스 예약',
@@ -37,7 +39,8 @@ return [
         'locale'           => '언어 변경, 언어 설정, 한국어, 영어, OtterNova',
         'terms-of-service' => '서비스 이용약관, 이용약관, 사용자 약관, 플랫폼 약관, OtterNova 약관',
         'privacy-policy'   => '개인정보 처리방침, 데이터 보호, 개인정보, 데이터 프라이버시, OtterNova 개인정보',
-        'help'           => 'OtterNova 도움말, 고객센터, 사용자 가이드, 사용법, 튜토리얼, 시작하기, 자주 묻는 질문',
+        'help'             => 'OtterNova 도움말, 고객센터, 사용자 가이드, 사용법, 튜토리얼, 시작하기, 자주 묻는 질문',
+        'blog'             => 'OtterNova 블로그, 소식, 제품 업데이트, 소상공인 팁, 온라인 비즈니스',
     ],
     'beta-bar'                => [
         'text'  => '현재 베타 테스트 중입니다. 곧 가입이 시작됩니다.',
@@ -58,8 +61,8 @@ return [
     'mode'                    => '모드',
     'links'                   => [
         'other-links' => '기타 링크',
-        'client'      => '클라이언트 시스템',
-        'marketplace' => '마켓플레이스',
+        'client'      => '클라이언트 컴플렉스',
+        'marketplace' => '오터마트 (마켓플레이스)',
     ],
     'region'                  => [
         'global'         => '글로벌',
@@ -70,12 +73,12 @@ return [
         'title'     => '곧 공개됩니다',
         'paragraph' => '저희 수달들이 멋진 제품을 선보이기 위해 열심히 일하고 있어요!'
     ],
-    'not-found'            => [
+    'not-found'               => [
         'title'     => '페이지를 찾을 수 없습니다',
         'paragraph' => '저희 수달들이 찾으시는 페이지를 발견하지 못했어요...',
         'action'    => '주소를 다시 확인하시거나 <a href="{0}">홈</a>으로 돌아가 주세요.',
     ],
-    'errors-message'       => [
+    'errors-message'          => [
         'whoops'     => '어, 뭔가 이상하네요.',
         'weHitASnag' => '불편을 드려 죄송합니다! 저희 수달들이 열심히 고치고 있으니 곧 돌아올게요.',
     ],

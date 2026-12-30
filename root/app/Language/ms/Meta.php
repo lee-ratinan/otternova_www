@@ -1,6 +1,6 @@
 <?php
 return [
-    'more-languages-soon' => 'Lebih banyak bahasa akan datang tidak lama lagi!',
+    'more-languages-soon'     => 'Lebih banyak bahasa akan datang tidak lama lagi!',
     'site-title'              => 'OtterNova',
     'change-language'         => 'Tukar Bahasa',
     'page-title'              => [
@@ -13,7 +13,8 @@ return [
         'locale'           => 'Semua Bahasa & Rantau',
         'terms-of-service' => 'Terma Perkhidmatan',
         'privacy-policy'   => 'Dasar Privasi',
-        'help'           => 'Pusat Bantuan',
+        'help'             => 'Pusat Bantuan',
+        'blog'             => 'Blog',
     ],
     'description'             => [
         'home'             => 'Bina kehadiran dalam talian dengan AI. OtterNova membolehkan anda melancarkan laman web, menerima tempahan dan menjual produk daripada satu platform yang berpatutan. Mula secara percuma.',
@@ -25,7 +26,8 @@ return [
         'locale'           => 'Pilih bahasa pilihan anda untuk OtterNova dan layari laman web, pelan dan perkhidmatan kami dalam bahasa pilihan anda.',
         'terms-of-service' => 'Baca terma yang terpakai apabila anda menggunakan platform OtterNova, termasuk ciri pembina laman web, tempahan perkhidmatan dan jualan produk.',
         'privacy-policy'   => 'Ketahui bagaimana OtterNova mengumpul, menggunakan dan melindungi maklumat peribadi anda apabila anda menggunakan laman web dan perkhidmatan platform kami.',
-        'help'           => 'Panduan langkah demi langkah untuk menyediakan dan menjalankan perniagaan anda di OtterNova: laman web, tempahan, produk, pembayaran dan pelan.',
+        'help'             => 'Panduan langkah demi langkah untuk menyediakan dan menjalankan perniagaan anda di OtterNova: laman web, tempahan, produk, pembayaran dan pelan.',
+        'blog'             => 'Berita, kemas kini produk dan petua untuk perniagaan kecil daripada pasukan OtterNova.',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, AI untuk perniagaan, kehadiran dalam talian, pembina laman web, sistem tempahan dalam talian, platform e-dagang, platform perniagaan kecil, jual produk dalam talian, tempahan perkhidmatan',
@@ -37,7 +39,8 @@ return [
         'locale'           => 'tukar bahasa, tetapan bahasa, Bahasa Melayu, Inggeris, OtterNova',
         'terms-of-service' => 'terma perkhidmatan, terma dan syarat, perjanjian pengguna, terma platform, terma OtterNova',
         'privacy-policy'   => 'dasar privasi, perlindungan data, data peribadi, privasi data, privasi OtterNova',
-        'help'           => 'bantuan OtterNova, pusat bantuan, panduan pengguna, cara, tutorial, bermula, Soalan Lazim',
+        'help'             => 'bantuan OtterNova, pusat bantuan, panduan pengguna, cara, tutorial, bermula, Soalan Lazim',
+        'blog'             => 'blog OtterNova, berita, kemas kini produk, petua perniagaan kecil, perniagaan dalam talian',
     ],
     'beta-bar'                => [
         'text'  => 'Kini dalam fasa beta. Pendaftaran akan dibuka tidak lama lagi.',
@@ -58,8 +61,8 @@ return [
     'mode'                    => 'Mod',
     'links'                   => [
         'other-links' => 'Pautan lain',
-        'client'      => 'Sistem Pelanggan',
-        'marketplace' => 'Pasaran',
+        'client'      => 'Kompleks Pelanggan',
+        'marketplace' => 'OtterMart (pasaran)',
     ],
     'region'                  => [
         'global'         => 'Global',
@@ -70,12 +73,12 @@ return [
         'title'     => 'Akan Datang',
         'paragraph' => 'Memerang kami sedang bertungkus-lumus untuk membawakan produk hebat kepada anda!'
     ],
-    'not-found'            => [
+    'not-found'               => [
         'title'     => 'Halaman Tidak Ditemui',
         'paragraph' => 'Memerang kami tidak dapat menemui halaman yang anda cari...',
         'action'    => 'Sila semak semula alamat atau kembali ke <a href="{0}">laman utama</a>.',
     ],
-    'errors-message'       => [
+    'errors-message'          => [
         'whoops'     => 'Eh, macam ada yang tak kena.',
         'weHitASnag' => 'Maaf ya! Memerang kami sedang membaikinya, dan kami akan kembali tidak lama lagi.',
     ],

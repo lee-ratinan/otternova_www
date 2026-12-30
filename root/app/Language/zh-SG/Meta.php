@@ -1,6 +1,6 @@
 <?php
 return [
-    'more-languages-soon' => '更多语言即将推出！',
+    'more-languages-soon'     => '更多语言即将推出！',
     'site-title'              => '欧特诺瓦',
     'change-language'         => '更改语言',
     'page-title'              => [
@@ -13,7 +13,8 @@ return [
         'locale'           => '所有语言和地区',
         'terms-of-service' => '服务条款',
         'privacy-policy'   => '隐私政策',
-        'help'           => '帮助中心',
+        'help'             => '帮助中心',
+        'blog'             => '博客',
     ],
     'description'             => [
         'home'             => '用AI建立网上曝光。OtterNova让您在一个实惠的平台上推出网站、接受预约和销售产品。免费开始。',
@@ -25,7 +26,8 @@ return [
         'locale'           => '为OtterNova选择您偏好的语言，以您选择的语言浏览我们的网站、配套和服务。',
         'terms-of-service' => '阅读使用OtterNova平台时适用的条款，包括网站建设、服务预约和产品销售功能。',
         'privacy-policy'   => '了解OtterNova在您使用我们的网站和平台服务时，如何收集、使用和保护您的个人资料。',
-        'help'           => '在 OtterNova 上设置和经营业务的分步指南：网站、预约、产品、付款和方案。',
+        'help'             => '在 OtterNova 上设置和经营业务的分步指南：网站、预约、产品、付款和方案。',
+        'blog'             => 'OtterNova团队带来的最新消息、产品更新和小型企业经营贴士。',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, 企业AI, 网上曝光, 网站建设, 网上预约系统, 电子商务平台, 小型企业平台, 网上卖产品, 服务预约',
@@ -37,7 +39,8 @@ return [
         'locale'           => '更改语言, 语言设置, 华语, 中文, 英语, OtterNova',
         'terms-of-service' => '服务条款, 条款与条件, 用户协议, 平台条款, OtterNova条款',
         'privacy-policy'   => '隐私政策, 数据保护, 个人资料, 数据隐私, OtterNova隐私',
-        'help'           => 'OtterNova 帮助, 帮助中心, 用户指南, 使用方法, 教程, 入门, 常见问题',
+        'help'             => 'OtterNova 帮助, 帮助中心, 用户指南, 使用方法, 教程, 入门, 常见问题',
+        'blog'             => 'OtterNova博客, 最新消息, 产品更新, 小型企业贴士, 网上生意',
     ],
     'beta-bar'                => [
         'text'  => '目前处于Beta测试阶段，即将开放注册。',
@@ -58,8 +61,8 @@ return [
     'mode'                    => '模式',
     'links'                   => [
         'other-links' => '其他链接',
-        'client'      => '客户系统',
-        'marketplace' => '商城',
+        'client'      => '客户综合中心',
+        'marketplace' => '欧特玛（商城）',
     ],
     'region'                  => [
         'global'         => '全球',
@@ -70,12 +73,12 @@ return [
         'title'     => '即将推出',
         'paragraph' => '我们的水獭们正在努力为您打造出色的产品！'
     ],
-    'not-found'            => [
+    'not-found'               => [
         'title'     => '找不到页面',
         'paragraph' => '我们的水獭们找不到您要的页面……',
         'action'    => '请检查网址，或返回<a href="{0}">首页</a>。',
     ],
-    'errors-message'       => [
+    'errors-message'          => [
         'whoops'     => '咦，好像有点不对劲。',
         'weHitASnag' => '很抱歉！我们的水獭们正在努力抢修，很快就会回来。',
     ],

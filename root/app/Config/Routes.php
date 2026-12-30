@@ -18,6 +18,8 @@ $routes->get('/privacy-policy/v/(:segment)', 'Home::privacyPolicy/$1');
 $routes->get('/help', 'Help::index');
 $routes->get('/help/(:segment)', 'Help::show/$1');
 $routes->get('/help/(:segment)/(:segment)', 'Help::show/$1/$2');
+$routes->get('/blog', 'Blog::index');
+$routes->get('/blog/(:segment)', 'Blog::show/$1');
 $routes->get('/sitemap.xml', 'Home::siteMap');
 
 // POST
@@ -40,6 +42,8 @@ $routes->group('{locale}', ['filter' => 'localeGuard'], static function($routes)
     $routes->get('help', 'Help::index');
     $routes->get('help/(:segment)', 'Help::show/$1');
     $routes->get('help/(:segment)/(:segment)', 'Help::show/$1/$2');
+    $routes->get('blog', 'Blog::index');
+    $routes->get('blog/(:segment)', 'Blog::show/$1');
     $routes->get('/', 'Home::index');
 });
 $routes->get('/', 'Home::index');

@@ -13,7 +13,8 @@ return [
         'locale'           => 'All Locales',
         'terms-of-service' => 'Terms of Service',
         'privacy-policy'   => 'Privacy Policy',
-        'help'           => 'Help Center',
+        'help'             => 'Help Center',
+        'blog'             => 'Blog',
     ],
     'description'             => [
         'home'             => 'Build your online presence with AI. OtterNova lets you launch a website, take bookings, and sell products from one affordable platform. Start for free.',
@@ -26,6 +27,7 @@ return [
         'terms-of-service' => 'Read the terms that apply when you use OtterNova’s platform, including the website builder, service booking, and product-selling features.',
         'privacy-policy'   => 'Learn how OtterNova collects, uses, and protects your personal information when you use our website and platform services.',
         'help'           => 'Step-by-step guides to setting up and running your business on OtterNova: your website, bookings, products, payments and plans.',
+        'blog'             => 'News, product updates, and tips for small businesses from the OtterNova team.',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, AI for business, online presence, website builder, online booking system, e-commerce platform, small business platform, sell products online, service booking',
@@ -38,6 +40,7 @@ return [
         'terms-of-service' => 'terms of service, terms and conditions, user agreement, platform terms, OtterNova terms',
         'privacy-policy'   => 'privacy policy, data protection, personal data, data privacy, OtterNova privacy',
         'help'           => 'OtterNova help, help center, user guide, how to, tutorials, getting started, FAQ',
+        'blog'             => 'OtterNova blog, news, product updates, small business tips, online business',
     ],
     'beta-bar'                => [
         'text'  => 'Now in beta. Sign-ups open soon.',
@@ -58,8 +61,8 @@ return [
     'mode'                    => 'Mode',
     'links'                   => [
         'other-links' => 'Other links',
-        'client'      => 'Client System',
-        'marketplace' => 'Marketplace',
+        'client'      => 'Client Complex',
+        'marketplace' => 'OtterMart (marketplace)',
     ],
     'region'                  => [
         'global'         => 'Global',

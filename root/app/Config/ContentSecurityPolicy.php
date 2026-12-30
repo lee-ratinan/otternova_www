@@ -228,6 +228,7 @@ class ContentSecurityPolicy extends BaseConfig
 
         $assets = self::origin(getenv('LINK_ASSETS'));
         $api    = self::origin(getenv('LINK_API'));
+        $blog   = self::origin(getenv('LINK_BLOG')); // the pictures and videos in blog posts
         $own    = static fn (array $sources): array => array_values(array_unique(array_filter($sources)));
 
         $this->defaultSrc     = 'self';
@@ -237,11 +238,11 @@ class ContentSecurityPolicy extends BaseConfig
         $this->styleSrc       = $own(['self', $assets, 'https://fonts.googleapis.com', 'unsafe-inline']);
         $this->styleSrcElem   = []; // falls back to style-src
         $this->styleSrcAttr   = [];
-        $this->imageSrc       = $own(['self', $assets, 'data:']);
+        $this->imageSrc       = $own(['self', $assets, $blog, 'data:']);
         $this->fontSrc        = $own(['self', $assets, 'https://fonts.gstatic.com', 'data:']);
         // the assets server too: DevTools fetches the vendor scripts' source maps (*.js.map) from it
         $this->connectSrc     = $own(['self', $assets, $api]);
-        $this->mediaSrc       = $own(['self', $assets]);
+        $this->mediaSrc       = $own(['self', $assets, $blog]);
         $this->frameSrc       = ['https://www.youtube.com', 'https://www.youtube-nocookie.com']; // the demo video (GLightbox)
         $this->childSrc       = 'self';
         $this->workerSrc      = [];

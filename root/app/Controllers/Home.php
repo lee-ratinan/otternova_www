@@ -450,6 +450,7 @@ class Home extends BaseController
             ['terms-of-service', '2026-10-28', 'monthly', '0.5'],
             ['privacy-policy', '2026-10-28', 'monthly', '0.5'],
             ['help', null, 'weekly', '0.7'],
+            ['blog', null, 'weekly', '0.7'],
         ];
         // help sections and articles: the same addresses in every language (an untranslated one shows the English copy)
         foreach (service('helpRepository')->navigation(config('App')->defaultLocale) as $section) {

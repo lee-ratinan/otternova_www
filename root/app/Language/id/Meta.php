@@ -1,6 +1,6 @@
 <?php
 return [
-    'more-languages-soon' => 'Lebih banyak bahasa akan segera hadir!',
+    'more-languages-soon'     => 'Lebih banyak bahasa akan segera hadir!',
     'site-title'              => 'OtterNova',
     'change-language'         => 'Ganti Bahasa',
     'page-title'              => [
@@ -13,7 +13,8 @@ return [
         'locale'           => 'Semua Bahasa & Wilayah',
         'terms-of-service' => 'Ketentuan Layanan',
         'privacy-policy'   => 'Kebijakan Privasi',
-        'help'           => 'Pusat Bantuan',
+        'help'             => 'Pusat Bantuan',
+        'blog'             => 'Blog',
     ],
     'description'             => [
         'home'             => 'Bangun kehadiran online dengan AI. OtterNova memungkinkan Anda meluncurkan situs web, menerima pemesanan, dan menjual produk dari satu platform yang terjangkau. Mulai gratis.',
@@ -25,7 +26,8 @@ return [
         'locale'           => 'Pilih bahasa yang Anda inginkan untuk OtterNova dan jelajahi situs web, paket, dan layanan kami dalam bahasa pilihan Anda.',
         'terms-of-service' => 'Baca ketentuan yang berlaku saat Anda menggunakan platform OtterNova, termasuk fitur pembuat situs web, pemesanan layanan, dan penjualan produk.',
         'privacy-policy'   => 'Pelajari bagaimana OtterNova mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda saat Anda menggunakan situs web dan layanan platform kami.',
-        'help'           => 'Panduan langkah demi langkah untuk menyiapkan dan menjalankan bisnis Anda di OtterNova: situs web, pemesanan, produk, pembayaran, dan paket.',
+        'help'             => 'Panduan langkah demi langkah untuk menyiapkan dan menjalankan bisnis Anda di OtterNova: situs web, pemesanan, produk, pembayaran, dan paket.',
+        'blog'             => 'Berita, pembaruan produk, dan tips untuk usaha kecil dari tim OtterNova.',
     ],
     'keywords'                => [
         'home'             => 'OtterNova, AI untuk bisnis, kehadiran online, pembuat situs web, sistem pemesanan online, platform e-commerce, platform usaha kecil, jual produk online, pemesanan layanan',
@@ -37,7 +39,8 @@ return [
         'locale'           => 'ganti bahasa, pengaturan bahasa, Bahasa Indonesia, Inggris, OtterNova',
         'terms-of-service' => 'ketentuan layanan, syarat dan ketentuan, perjanjian pengguna, ketentuan platform, ketentuan OtterNova',
         'privacy-policy'   => 'kebijakan privasi, perlindungan data, data pribadi, privasi data, privasi OtterNova',
-        'help'           => 'bantuan OtterNova, pusat bantuan, panduan pengguna, cara, tutorial, memulai, FAQ',
+        'help'             => 'bantuan OtterNova, pusat bantuan, panduan pengguna, cara, tutorial, memulai, FAQ',
+        'blog'             => 'blog OtterNova, berita, pembaruan produk, tips usaha kecil, bisnis online',
     ],
     'beta-bar'                => [
         'text'  => 'Kini dalam tahap beta. Pendaftaran segera dibuka.',
@@ -58,8 +61,8 @@ return [
     'mode'                    => 'Mode',
     'links'                   => [
         'other-links' => 'Tautan lainnya',
-        'client'      => 'Sistem Klien',
-        'marketplace' => 'Marketplace',
+        'client'      => 'Kompleks Klien',
+        'marketplace' => 'OtterMart (marketplace)',
     ],
     'region'                  => [
         'global'         => 'Global',
@@ -70,12 +73,12 @@ return [
         'title'     => 'Segera Hadir',
         'paragraph' => 'Para otter kami sedang bekerja keras untuk menghadirkan produk terbaik untuk Anda!'
     ],
-    'not-found'            => [
+    'not-found'               => [
         'title'     => 'Halaman Tidak Ditemukan',
         'paragraph' => 'Para otter kami tidak dapat menemukan halaman yang Anda cari...',
         'action'    => 'Silakan periksa kembali alamatnya atau kembali ke <a href="{0}">beranda</a>.',
     ],
-    'errors-message'       => [
+    'errors-message'          => [
         'whoops'     => 'Eh, sepertinya ada yang tidak beres.',
         'weHitASnag' => 'Maaf ya! Para otter kami sedang memperbaikinya, dan kami akan segera kembali.',
     ],
