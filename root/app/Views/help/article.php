@@ -38,18 +38,6 @@ $sidebar = static function () use ($nav, $locale, $section, $page): void { ?>
 <?php };
 ?>
 <?= $this->section('content') ?>
-    <style>
-        .help-article h2, .help-article h3, .help-article h4 { scroll-margin-top: 110px; margin-top: 2rem; }
-        .help-article .heading-anchor { margin-left: .4rem; opacity: 0; text-decoration: none; font-weight: normal; }
-        .help-article :is(h2, h3, h4):hover .heading-anchor, .help-article .heading-anchor:focus { opacity: .6; }
-        .help-article img { max-width: 100%; height: auto; border-radius: .5rem; }
-        .help-article table { width: 100%; margin-bottom: 1rem; border-collapse: collapse; }
-        .help-article th, .help-article td { border: 1px solid var(--bs-border-color); padding: .4rem .6rem; }
-        .help-article blockquote:not(.callout) { border-left: 4px solid var(--bs-border-color); padding-left: 1rem; color: var(--bs-secondary-color); }
-        .help-article .callout > :last-child { margin-bottom: 0; }
-        .help-nav summary { cursor: pointer; }
-        .help-sticky { position: sticky; top: 110px; }
-    </style>
     <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img-' . $locale . '.webp') ?>);">
         <div class="container position-relative">
             <h1><?= esc($pageTitle) ?></h1>

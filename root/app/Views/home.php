@@ -147,10 +147,6 @@
             </div>
         </div>
     </section>
-    <style>
-        .faq-question { background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; text-align: inherit; cursor: pointer; }
-        .faq-question:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 4px; }
-    </style>
     <script <?= csp_script_nonce() ?>>
         // main.js opens and closes an answer on a click on its header; say so to screen readers
         document.querySelector('.faq-wrapper').addEventListener('click', () => {

@@ -180,25 +180,6 @@ $this->extend('_layout');
         </div>
     </section>
     <script src="<?= assets_url('vendor/php-email-form/validate.js') ?>"></script>
-    <style>
-        .help-finder .help-topics { display: flex; flex-wrap: wrap; gap: .5rem; }
-        .help-finder .help-topic { display: inline-block; padding: .3rem .8rem; border: 1px solid color-mix(in srgb, var(--default-color, #333), transparent 75%); border-radius: 50rem; font-size: .875rem; color: var(--default-color, #333); text-decoration: none; }
-        .help-finder .help-topic:hover, .help-finder .help-topic:focus-visible, .help-finder .help-topic[aria-pressed="true"] { border-color: var(--accent-color, #0d6efd); color: var(--accent-color, #0d6efd); }
-        .help-finder .help-questions li { margin-bottom: .35rem; }
-        .help-finder .help-finder-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
-        .help-finder.is-collapsed .help-finder-head h2 { margin-bottom: 0; }
-        .help-finder .help-finder-intro { font-size: 15px; line-height: 1.6; margin-bottom: 25px; }
-        .help-finder .help-finder-toggle { flex: none; width: 2.25rem; height: 2.25rem; display: inline-flex; align-items: center; justify-content: center; padding: 0; border: 1px solid color-mix(in srgb, var(--default-color, #333), transparent 75%); border-radius: 50%; background: none; color: var(--default-color, #333); font-size: 1.1rem; }
-        .help-finder .help-finder-toggle:hover, .help-finder .help-finder-toggle:focus-visible { border-color: var(--accent-color, #0d6efd); color: var(--accent-color, #0d6efd); }
-        #contact-form { scroll-margin-top: 100px; }
-        .help-results ul { margin: 0; }
-        .help-results li { padding: .6rem 0; border-bottom: 1px solid color-mix(in srgb, var(--default-color, #333), transparent 88%); }
-        .help-results li:last-child { border-bottom: 0; }
-        .help-results .help-result-meta { display: block; font-size: .8rem; opacity: .7; }
-        .help-results .help-result-desc { display: block; font-size: .875rem; opacity: .85; }
-        #help-results:not(:empty) { margin-top: 1rem; }
-        .help-results-message { padding: .75rem 1rem; border-radius: .5rem; background: color-mix(in srgb, var(--accent-color, #0d6efd), transparent 92%); }
-    </style>
     <script type="application/json" id="help-index"><?= json_encode(array_map(static fn (array $e) => [
         's' => $e['section'], 'p' => $e['page'], 'u' => $e['url'], 't' => $e['title'], 'd' => $e['description'],
         'st' => $e['sectionTitle'], 'k' => $e['keywords'], 'h' => $e['headings'],
