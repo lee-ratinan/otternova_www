@@ -467,12 +467,10 @@ class Home extends BaseController
                 $alternates .= '<xhtml:link rel="alternate" hreflang="' . esc($lang) . '" href="' . esc(base_url($lang . '/' . $path)) . '"/>';
             }
             $alternates .= '<xhtml:link rel="alternate" hreflang="x-default" href="' . esc(base_url($path)) . '"/>';
-            foreach ($languages as $lang => $value) {
-                $xml .= '<url><loc>' . esc(base_url($lang . '/' . $path)) . '</loc>'
-                    . ($lastmod !== null ? '<lastmod>' . $lastmod . '</lastmod>' : '')
-                    . '<changefreq>' . $changefreq . '</changefreq><priority>' . $priority . '</priority>'
-                    . $alternates . '</url>';
-            }
+            $xml .= '<url><loc>' . esc(base_url($path)) . '</loc>'
+                . ($lastmod !== null ? '<lastmod>' . $lastmod . '</lastmod>' : '')
+                . '<changefreq>' . $changefreq . '</changefreq><priority>' . $priority . '</priority>'
+                . $alternates . '</url>';
         }
         $xml .= '</urlset>';
         return $this->response->setXML($xml);
