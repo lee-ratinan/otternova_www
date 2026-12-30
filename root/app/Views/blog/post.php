@@ -9,7 +9,6 @@ use App\Controllers\Blog;
 $this->extend('_layout');
 ?>
 <?= $this->section('content') ?>
-    <?= $this->include('blog/_style') ?>
     <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img-' . $locale . '.webp') ?>);">
         <div class="container position-relative">
             <h1 lang="<?= esc($post['locale'], 'attr') ?>"><?= esc($post['title']) ?></h1>

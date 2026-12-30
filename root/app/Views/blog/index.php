@@ -15,7 +15,6 @@ $tagId = $tag['id'] ?? 0;
 $numbers = array_values(array_unique(array_filter([1, $page - 1, $page, $page + 1, $pages], static fn (int $n) => $n >= 1 && $n <= $pages)));
 ?>
 <?= $this->section('content') ?>
-    <?= $this->include('blog/_style') ?>
     <div class="page-title dark-background" style="background-image: url(<?= assets_url('img/website/hero-img-' . $locale . '.webp') ?>);">
         <div class="container position-relative">
             <h1><?= lang('Meta.page-title.blog') ?></h1>
