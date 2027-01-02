@@ -187,7 +187,7 @@
     <div class="branding d-flex align-items-center">
         <div class="container position-relative d-flex align-items-center justify-content-between">
             <a href="<?= base_url($locale . '/home') ?>" class="logo d-flex align-items-center">
-                <img src="<?= assets_url('img/logo') ?>" alt="<?= esc(lang('Meta.site-title')) ?>">
+                <img src="<?= assets_url('img/logo/?locale=' . rawurlencode($locale)) ?>" alt="<?= esc(lang('Meta.site-title')) ?>">
                 <span class="sitename"><img src="<?= assets_url('img/otternova-text-logo-white.webp') ?>" alt="<?= esc(lang('Meta.site-title')) ?>" width="2000" height="400"></span>
             </a>
             <nav id="navmenu" class="navmenu">
