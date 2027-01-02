@@ -1,6 +1,6 @@
 <?php
 return [
-    'more-languages-soon' => 'More languages coming soon!',
+    'more-languages-soon'     => 'More languages coming soon!',
     'site-title'              => 'OtterNova',
     'change-language'         => 'Change Language',
     'page-title'              => [
@@ -26,7 +26,7 @@ return [
         'locale'           => 'Choose your preferred language for OtterNova and browse our website, plans, and services in the language of your choice.',
         'terms-of-service' => 'Read the terms that apply when you use OtterNova’s platform, including the website builder, service booking, and product-selling features.',
         'privacy-policy'   => 'Learn how OtterNova collects, uses, and protects your personal information when you use our website and platform services.',
-        'help'           => 'Step-by-step guides to setting up and running your business on OtterNova: your website, bookings, products, payments and plans.',
+        'help'             => 'Step-by-step guides to setting up and running your business on OtterNova: your website, bookings, products, payments and plans.',
         'blog'             => 'News, product updates, and tips for small businesses from the OtterNova team.',
     ],
     'keywords'                => [
@@ -39,7 +39,7 @@ return [
         'locale'           => 'change language, language settings, English, Thai, OtterNova',
         'terms-of-service' => 'terms of service, terms and conditions, user agreement, platform terms, OtterNova terms',
         'privacy-policy'   => 'privacy policy, data protection, personal data, data privacy, OtterNova privacy',
-        'help'           => 'OtterNova help, help center, user guide, how to, tutorials, getting started, FAQ',
+        'help'             => 'OtterNova help, help center, user guide, how to, tutorials, getting started, FAQ',
         'blog'             => 'OtterNova blog, news, product updates, small business tips, online business',
     ],
     'beta-bar'                => [
@@ -69,16 +69,16 @@ return [
         'southeast-asia' => 'Southeast Asia',
         'east-asia'      => 'East Asia',
     ],
-    'coming-soon'          => [
+    'coming-soon'             => [
         'title'     => 'Coming Soon',
         'paragraph' => 'Our otters are working hard to bring you the great product!'
     ],
-    'not-found'            => [
+    'not-found'               => [
         'title'     => 'Page Not Found',
         'paragraph' => 'Our otters could not find the page you are looking for...',
         'action'    => 'Please check the address or go back to the <a href="{0}">home page</a>.',
     ],
-    'errors-message'       => [
+    'errors-message'          => [
         'whoops'     => 'Eh, something is not looking good.',
         'weHitASnag' => 'Sorry about that! Our otters are already fixing it, and we will be back soon.',
     ],

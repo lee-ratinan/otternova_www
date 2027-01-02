@@ -41,8 +41,8 @@
     <meta name="twitter:card" content="summary"><?php /* the image is square; the large card crops to 2:1 */ ?>
     <link href="<?= assets_url() ?>" rel="preconnect">
     <!-- Favicons -->
-    <link href="<?= assets_url('img/logo.webp') ?>" rel="icon">
-    <link href="<?= assets_url('img/logo.webp') ?>" rel="apple-touch-icon">
+    <link href="<?= assets_url('img/logo/logo.webp') ?>" rel="icon">
+    <link href="<?= assets_url('img/logo/logo.webp') ?>" rel="apple-touch-icon">
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>

@@ -6,8 +6,8 @@
     <title><?= lang('Meta.not-found.title') ?> | OtterNova</title>
     <meta name="robots" content="noindex">
     <!-- Favicons -->
-    <link href="<?= assets_url('img/logo.webp') ?>" rel="icon">
-    <link href="<?= assets_url('img/logo.webp') ?>" rel="apple-touch-icon">
+    <link href="<?= assets_url('img/logo/logo.webp') ?>" rel="icon">
+    <link href="<?= assets_url('img/logo/logo.webp') ?>" rel="apple-touch-icon">
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
